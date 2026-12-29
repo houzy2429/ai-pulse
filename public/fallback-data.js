@@ -1131,8 +1131,34 @@ window.__AI_PULSE_DATA__ = {
       "homepage": "https://www.youtube.com/@NVIDIA"
     }
   ],
-  "liveUpdatedAt": "2026-12-29T11:29:32.633Z",
+  "liveUpdatedAt": "2026-12-29T11:32:39.549Z",
   "liveItems": [
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "英国最大招聘公司掌门人：AI 正“吞噬”就业岗位，毕业生岗位四年暴跌近八成",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "model",
+      "date": "2026-12-29",
+      "summary": "IT之家 12 月 29 日消息，据英国《卫报》当地时间 12 月 29 日报道，英国最大招聘公司 Reed 掌门人警告称，随着人工智能（AI）颠覆劳动力市场，英国的就业岗位正被这项技术“吞噬”。 Reed 首席执行官兼董事长詹姆斯・里德（James Reed）发出了面临“大规模调整”的预警。这家总部位于伦敦的公司报告称， 过去四年其网站上发布的毕业生岗…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "国内快讯"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/049/359.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2026-12-29T11:32:39.549Z"
+    },
     {
       "id": "live-verge-ai-aHR0cHM6Ly93d3",
       "title": "Anthropic removes Claude feature that silently scanned your devices",
@@ -2614,6 +2640,32 @@ window.__AI_PULSE_DATA__ = {
       "isLive": true,
       "visualTheme": "indigo",
       "firstSeenAt": "2026-12-29T11:12:31.232Z"
+    },
+    {
+      "id": "live-verge-ai-aHR0cHM6Ly93d3",
+      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+      "subtitle": "The Verge AI 实时快讯",
+      "company": "Anthropic",
+      "region": "global",
+      "category": "safety",
+      "date": "2026-12-23",
+      "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of r…",
+      "bullets": [
+        "信源：The Verge AI（实时抓取）",
+        "归类：海外 · Anthropic",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "The Verge AI",
+        "Anthropic"
+      ],
+      "sourceName": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "terracotta",
+      "firstSeenAt": "2026-12-29T11:32:39.549Z"
     },
     {
       "id": "live-techcrunch-ai-aHR0cHM6Ly90ZW",
@@ -7172,10 +7224,10 @@ window.__AI_PULSE_DATA__ = {
   ],
   "autoPromos": [],
   "growth": {
-    "runCount": 1,
-    "addedLastRun": 149,
-    "addedLast24h": 197,
-    "totalArchivedItems": 197,
+    "runCount": 2,
+    "addedLastRun": 2,
+    "addedLast24h": 199,
+    "totalArchivedItems": 199,
     "totalArchivedVideos": 48,
     "firstArchiveDate": "2025-01-24",
     "dailyStats": [
@@ -7209,7 +7261,7 @@ window.__AI_PULSE_DATA__ = {
       },
       {
         "date": "2026-12-23",
-        "count": 9
+        "count": 10
       },
       {
         "date": "2026-12-24",
@@ -7233,7 +7285,7 @@ window.__AI_PULSE_DATA__ = {
       },
       {
         "date": "2026-12-29",
-        "count": 16
+        "count": 17
       }
     ]
   },
@@ -7247,9 +7299,9 @@ window.__AI_PULSE_DATA__ = {
       "url": "https://openai.com/news/rss.xml",
       "state": "ok",
       "count": 25,
-      "latencyMs": 1334,
+      "latencyMs": 132,
       "error": null,
-      "checkedAt": "2026-12-29T11:29:33.972Z"
+      "checkedAt": "2026-12-29T11:32:39.685Z"
     },
     {
       "id": "google-ai-rss",
@@ -7260,9 +7312,9 @@ window.__AI_PULSE_DATA__ = {
       "url": "https://blog.google/technology/ai/rss/",
       "state": "ok",
       "count": 20,
-      "latencyMs": 2328,
+      "latencyMs": 1042,
       "error": null,
-      "checkedAt": "2026-12-29T11:29:34.988Z"
+      "checkedAt": "2026-12-29T11:32:40.609Z"
     },
     {
       "id": "github-changelog",
@@ -7273,9 +7325,9 @@ window.__AI_PULSE_DATA__ = {
       "url": "https://github.blog/changelog/feed/",
       "state": "ok",
       "count": 4,
-      "latencyMs": 1768,
+      "latencyMs": 986,
       "error": null,
-      "checkedAt": "2026-12-29T11:29:34.430Z"
+      "checkedAt": "2026-12-29T11:32:40.554Z"
     },
     {
       "id": "hf-blog-rss",
@@ -7286,9 +7338,9 @@ window.__AI_PULSE_DATA__ = {
       "url": "https://huggingface.co/blog/feed.xml",
       "state": "ok",
       "count": 25,
-      "latencyMs": 942,
+      "latencyMs": 145,
       "error": null,
-      "checkedAt": "2026-12-29T11:29:33.605Z"
+      "checkedAt": "2026-12-29T11:32:39.713Z"
     },
     {
       "id": "hn-ai-json",
@@ -7299,9 +7351,9 @@ window.__AI_PULSE_DATA__ = {
       "url": "https://hn.algolia.com/api/v1/search_by_date?query=OpenAI%20OR%20Anthropic%20OR%20Gemini%20OR%20DeepSeek%20OR%20Claude&tags=story&hitsPerPage=15",
       "state": "ok",
       "count": 6,
-      "latencyMs": 1957,
+      "latencyMs": 667,
       "error": null,
-      "checkedAt": "2026-12-29T11:29:34.621Z"
+      "checkedAt": "2026-12-29T11:32:40.236Z"
     },
     {
       "id": "qbitai-rss",
@@ -7312,9 +7364,9 @@ window.__AI_PULSE_DATA__ = {
       "url": "https://www.qbitai.com/feed",
       "state": "ok",
       "count": 10,
-      "latencyMs": 161,
+      "latencyMs": 2624,
       "error": null,
-      "checkedAt": "2026-12-29T11:29:32.826Z"
+      "checkedAt": "2026-12-29T11:32:42.194Z"
     },
     {
       "id": "yt-openai",
@@ -7325,9 +7377,9 @@ window.__AI_PULSE_DATA__ = {
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A",
       "state": "ok",
       "count": 8,
-      "latencyMs": 413,
+      "latencyMs": 171,
       "error": null,
-      "checkedAt": "2026-12-29T11:29:33.079Z"
+      "checkedAt": "2026-12-29T11:32:39.742Z"
     },
     {
       "id": "yt-google-devs",
@@ -7338,9 +7390,9 @@ window.__AI_PULSE_DATA__ = {
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_x5XG1OV2P6uZZ5FSM9Ttw",
       "state": "ok",
       "count": 8,
-      "latencyMs": 607,
+      "latencyMs": 177,
       "error": null,
-      "checkedAt": "2026-12-29T11:29:33.273Z"
+      "checkedAt": "2026-12-29T11:32:39.749Z"
     },
     {
       "id": "yt-deepmind",
@@ -7351,9 +7403,9 @@ window.__AI_PULSE_DATA__ = {
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A",
       "state": "ok",
       "count": 8,
-      "latencyMs": 711,
+      "latencyMs": 169,
       "error": null,
-      "checkedAt": "2026-12-29T11:29:33.377Z"
+      "checkedAt": "2026-12-29T11:32:39.741Z"
     },
     {
       "id": "yt-anthropic",
@@ -7364,9 +7416,9 @@ window.__AI_PULSE_DATA__ = {
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCrDwWp7EBBv4NwvScIpBDOA",
       "state": "ok",
       "count": 8,
-      "latencyMs": 621,
+      "latencyMs": 174,
       "error": null,
-      "checkedAt": "2026-12-29T11:29:33.288Z"
+      "checkedAt": "2026-12-29T11:32:39.748Z"
     },
     {
       "id": "deepmind-blog",
@@ -7377,9 +7429,9 @@ window.__AI_PULSE_DATA__ = {
       "url": "https://deepmind.google/blog/rss.xml",
       "state": "ok",
       "count": 25,
-      "latencyMs": 1544,
+      "latencyMs": 256,
       "error": null,
-      "checkedAt": "2026-12-29T11:29:34.211Z"
+      "checkedAt": "2026-12-29T11:32:39.830Z"
     },
     {
       "id": "techcrunch-ai",
@@ -7390,9 +7442,9 @@ window.__AI_PULSE_DATA__ = {
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "state": "ok",
       "count": 20,
-      "latencyMs": 802,
+      "latencyMs": 262,
       "error": null,
-      "checkedAt": "2026-12-29T11:29:33.469Z"
+      "checkedAt": "2026-12-29T11:32:39.837Z"
     },
     {
       "id": "verge-ai",
@@ -7403,9 +7455,9 @@ window.__AI_PULSE_DATA__ = {
       "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
       "state": "ok",
       "count": 10,
-      "latencyMs": 859,
+      "latencyMs": 297,
       "error": null,
-      "checkedAt": "2026-12-29T11:29:33.527Z"
+      "checkedAt": "2026-12-29T11:32:39.872Z"
     },
     {
       "id": "simon-willison",
@@ -7416,9 +7468,9 @@ window.__AI_PULSE_DATA__ = {
       "url": "https://simonwillison.net/atom/everything/",
       "state": "ok",
       "count": 8,
-      "latencyMs": 857,
+      "latencyMs": 368,
       "error": null,
-      "checkedAt": "2026-12-29T11:29:33.526Z"
+      "checkedAt": "2026-12-29T11:32:39.944Z"
     },
     {
       "id": "mit-tr-ai",
@@ -7429,9 +7481,9 @@ window.__AI_PULSE_DATA__ = {
       "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
       "state": "ok",
       "count": 10,
-      "latencyMs": 1172,
+      "latencyMs": 361,
       "error": null,
-      "checkedAt": "2026-12-29T11:29:33.841Z"
+      "checkedAt": "2026-12-29T11:32:39.937Z"
     },
     {
       "id": "nvidia-blog",
@@ -7442,9 +7494,9 @@ window.__AI_PULSE_DATA__ = {
       "url": "https://blogs.nvidia.com/feed/",
       "state": "ok",
       "count": 18,
-      "latencyMs": 2402,
+      "latencyMs": 412,
       "error": null,
-      "checkedAt": "2026-12-29T11:29:35.071Z"
+      "checkedAt": "2026-12-29T11:32:39.989Z"
     },
     {
       "id": "ithome-ai",
@@ -7455,9 +7507,9 @@ window.__AI_PULSE_DATA__ = {
       "url": "https://www.ithome.com/rss/",
       "state": "ok",
       "count": 7,
-      "latencyMs": 120,
+      "latencyMs": 937,
       "error": null,
-      "checkedAt": "2026-12-29T11:29:32.790Z"
+      "checkedAt": "2026-12-29T11:32:40.514Z"
     },
     {
       "id": "solidot-ai",
@@ -7468,9 +7520,9 @@ window.__AI_PULSE_DATA__ = {
       "url": "https://www.solidot.org/index.rss",
       "state": "ok",
       "count": 7,
-      "latencyMs": 324,
+      "latencyMs": 2237,
       "error": null,
-      "checkedAt": "2026-12-29T11:29:32.994Z"
+      "checkedAt": "2026-12-29T11:32:41.814Z"
     },
     {
       "id": "sspai-ai",
@@ -7481,9 +7533,9 @@ window.__AI_PULSE_DATA__ = {
       "url": "https://sspai.com/feed",
       "state": "ok",
       "count": 4,
-      "latencyMs": 246,
+      "latencyMs": 2213,
       "error": null,
-      "checkedAt": "2026-12-29T11:29:32.917Z"
+      "checkedAt": "2026-12-29T11:32:41.792Z"
     },
     {
       "id": "yt-huggingface",
@@ -7494,9 +7546,9 @@ window.__AI_PULSE_DATA__ = {
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHlNU7kIZhRgSbhHvFoy72w",
       "state": "ok",
       "count": 8,
-      "latencyMs": 695,
+      "latencyMs": 936,
       "error": null,
-      "checkedAt": "2026-12-29T11:29:33.366Z"
+      "checkedAt": "2026-12-29T11:32:40.515Z"
     },
     {
       "id": "yt-nvidia",
@@ -7507,9 +7559,9 @@ window.__AI_PULSE_DATA__ = {
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHuiy8bXnmK5nisYHUd1J5g",
       "state": "ok",
       "count": 8,
-      "latencyMs": 694,
+      "latencyMs": 932,
       "error": null,
-      "checkedAt": "2026-12-29T11:29:33.365Z"
+      "checkedAt": "2026-12-29T11:32:40.512Z"
     }
   ]
 };
