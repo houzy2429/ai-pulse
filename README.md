@@ -28,10 +28,11 @@ node server.mjs
 ```
 浏览器打开：<http://127.0.0.1:3456>
 
-### 方式三：GitHub Pages 自动构建与 6 小时定时同步
+### 方式三：GitHub Pages 自主成长引擎（每 3 小时增量归档）
 项目内置 `.github/workflows/deploy-pages.yml` 工作流：
-- 推送到 `main` 分支、每 6 小时（UTC `0 */6 * * *`）或手动点击 Actions `Run workflow` 时，会自动运行 `node scripts/build_static_snapshot.mjs` 拉取全部 10 个海内外信源，生成 `public/data/latest.json` 与 `public/fallback-data.js`，并重新发布到 GitHub Pages。
-- 在云端静态站点点击右上角「刷新」会直接拉取最新生成的云端快照，无后端报错。
+- 每 **3 小时**（UTC `0 */3 * * *`）、代码推送到 `main`（已配置 `paths-ignore` 避免自动提交循环）或手动点击 Actions `Run workflow` 时，自动并行采集 **21 个海内外权威图文与官方 YouTube 视频信源**。
+- 自动去重并增量写入持久化存档 `data/archive.json`（保留最多 1,500 条图文与 300 个官方视频，记录 `firstSeenAt` 入库时间、近 14 天收录趋势及自动捕获的额度/重置/降价信号 `autoPromos`），并由 `github-actions[bot]` 回写 `main` 分支后重新发布 GitHub Pages。
+- 前端支持 **自定义关注关键词（Watchlist，本地持久化）**、**时间窗口筛选（24h / 7d / 30d）**、**分页加载更多**、**14 天成长趋势图** 与 **自动雷达信号区**。
 
 ## 目录结构
 - `server.mjs` — 零依赖 Node.js ESM 服务（静态资源托管 + HTTP `Range` 视频流 + `/api/health` + `/api/data` + `/api/refresh`）

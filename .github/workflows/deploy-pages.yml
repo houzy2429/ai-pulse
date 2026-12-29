@@ -4,12 +4,17 @@ on:
   push:
     branches:
       - main
+    paths-ignore:
+      - 'data/archive.json'
+      - 'data/live_cache.json'
+      - 'public/data/latest.json'
+      - 'public/fallback-data.js'
   schedule:
-    - cron: '0 */6 * * *'
+    - cron: '0 */3 * * *'
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 
@@ -23,14 +28,28 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
           node-version: 22
 
-      - name: Build static AI news & video snapshot
+      - name: Incrementally collect feeds & build archive snapshot
         run: node scripts/build_static_snapshot.mjs
+
+      - name: Auto-commit updated AI archive to main
+        run: |
+          if [ -n "$(git status --porcelain data/archive.json public/data/latest.json public/fallback-data.js)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/archive.json public/data/latest.json public/fallback-data.js
+            git commit -m "chore(archive): auto-sync AI news & videos [skip ci]"
+            git push origin HEAD:main
+          else
+            echo "No archive changes to commit."
+          fi
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5

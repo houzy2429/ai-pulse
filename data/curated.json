@@ -873,6 +873,7 @@
       "type": "rss",
       "region": "global",
       "defaultCompany": "GitHub",
+      "filterAi": true,
       "url": "https://github.blog/changelog/feed/",
       "homepage": "https://github.blog/changelog/"
     },
@@ -942,6 +943,112 @@
       "fallbackImage": "./media/images/spot-anthropic-claude.png",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCrDwWp7EBBv4NwvScIpBDOA",
       "homepage": "https://www.youtube.com/@anthropic-ai"
+    },
+    {
+      "id": "deepmind-blog",
+      "name": "DeepMind Blog",
+      "type": "rss",
+      "region": "global",
+      "defaultCompany": "Google",
+      "url": "https://deepmind.google/blog/rss.xml",
+      "homepage": "https://deepmind.google/blog/"
+    },
+    {
+      "id": "techcrunch-ai",
+      "name": "TechCrunch AI",
+      "type": "rss",
+      "region": "global",
+      "defaultCompany": "海外媒体",
+      "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "homepage": "https://techcrunch.com/category/artificial-intelligence/"
+    },
+    {
+      "id": "verge-ai",
+      "name": "The Verge AI",
+      "type": "rss",
+      "region": "global",
+      "defaultCompany": "海外媒体",
+      "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "homepage": "https://www.theverge.com/ai-artificial-intelligence"
+    },
+    {
+      "id": "simon-willison",
+      "name": "Simon Willison",
+      "type": "rss",
+      "region": "global",
+      "defaultCompany": "AI 观察",
+      "filterAi": true,
+      "url": "https://simonwillison.net/atom/everything/",
+      "homepage": "https://simonwillison.net/"
+    },
+    {
+      "id": "mit-tr-ai",
+      "name": "MIT Tech Review AI",
+      "type": "rss",
+      "region": "global",
+      "defaultCompany": "海外媒体",
+      "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+      "homepage": "https://www.technologyreview.com/topic/artificial-intelligence/"
+    },
+    {
+      "id": "nvidia-blog",
+      "name": "NVIDIA Blog",
+      "type": "rss",
+      "region": "global",
+      "defaultCompany": "NVIDIA",
+      "filterAi": true,
+      "url": "https://blogs.nvidia.com/feed/",
+      "homepage": "https://blogs.nvidia.com/"
+    },
+    {
+      "id": "ithome-ai",
+      "name": "IT之家 · AI",
+      "type": "rss",
+      "region": "china",
+      "defaultCompany": "国内快讯",
+      "filterAi": true,
+      "url": "https://www.ithome.com/rss/",
+      "homepage": "https://www.ithome.com/"
+    },
+    {
+      "id": "solidot-ai",
+      "name": "Solidot 奇客 · AI",
+      "type": "rss",
+      "region": "china",
+      "defaultCompany": "国内快讯",
+      "filterAi": true,
+      "url": "https://www.solidot.org/index.rss",
+      "homepage": "https://www.solidot.org/"
+    },
+    {
+      "id": "sspai-ai",
+      "name": "少数派 · AI",
+      "type": "rss",
+      "region": "china",
+      "defaultCompany": "国内快讯",
+      "filterAi": true,
+      "url": "https://sspai.com/feed",
+      "homepage": "https://sspai.com/"
+    },
+    {
+      "id": "yt-huggingface",
+      "name": "Hugging Face YT",
+      "type": "youtube_atom",
+      "region": "global",
+      "defaultCompany": "Hugging Face",
+      "fallbackImage": "./media/images/editorial-opensource.png",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHlNU7kIZhRgSbhHvFoy72w",
+      "homepage": "https://www.youtube.com/@HuggingFace"
+    },
+    {
+      "id": "yt-nvidia",
+      "name": "NVIDIA YouTube",
+      "type": "youtube_atom",
+      "region": "global",
+      "defaultCompany": "NVIDIA",
+      "fallbackImage": "./media/images/spot-china-ai.png",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHuiy8bXnmK5nisYHUd1J5g",
+      "homepage": "https://www.youtube.com/@NVIDIA"
     }
   ]
 }

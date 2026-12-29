@@ -16,9 +16,11 @@ async function main() {
     merged = await refreshAllFeeds();
     const okCount = (merged.feedStatus || []).filter((s) => s.state === 'ok').length;
     const total = (merged.feedStatus || []).length;
+    const g = merged.growth || {};
     console.log(
-      `[build_static_snapshot] Live refresh done: ${okCount}/${total} feeds ok, ` +
-        `${(merged.liveItems || []).length} live items, ${(merged.liveVideos || []).length} live videos.`
+      `[build_static_snapshot] Run #${g.runCount || 1}: ${okCount}/${total} feeds ok | ` +
+        `+${g.addedLastRun || 0} new | archive=${g.totalArchivedItems || 0} items, ` +
+        `${g.totalArchivedVideos || 0} videos | autoPromos=${(merged.autoPromos || []).length}`
     );
   } catch (err) {
     console.warn('[build_static_snapshot] Live refresh failed, falling back to merged local data:', err?.message || err);

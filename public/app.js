@@ -7,14 +7,43 @@ const CATEGORY_LABELS = {
   safety: '安全与政策'
 };
 
+const PAGE_SIZE = 18;
+const WATCHLIST_KEY = 'ai-pulse-watchlist';
+const DEFAULT_WATCHLIST = ['重置', 'Gemini', 'GPT-6', 'Claude', 'DeepSeek', '降价', '开源'];
+
+function loadWatchlist() {
+  try {
+    const raw = localStorage.getItem(WATCHLIST_KEY);
+    const parsed = raw ? JSON.parse(raw) : null;
+    if (Array.isArray(parsed) && parsed.length > 0) {
+      return parsed.map((s) => String(s).trim()).filter(Boolean).slice(0, 16);
+    }
+  } catch {
+    // ignore storage errors
+  }
+  return [...DEFAULT_WATCHLIST];
+}
+
+function saveWatchlist(list) {
+  try {
+    localStorage.setItem(WATCHLIST_KEY, JSON.stringify(list));
+  } catch {
+    // ignore storage errors
+  }
+}
+
 const state = {
   data: null,
   region: 'all',
   category: 'all',
   vendor: 'all',
+  days: 'all',
   query: '',
   showLive: true,
+  visibleCount: PAGE_SIZE,
+  watchlist: loadWatchlist(),
   videoFilter: 'all',
+  sourceFilter: 'all',
   compareRegion: 'all',
   refreshing: false
 };
@@ -25,9 +54,10 @@ const els = {
   heroRefreshBtn: document.getElementById('heroRefreshBtn'),
   sourcesRefreshBtn: document.getElementById('sourcesRefreshBtn'),
   heroEdition: document.getElementById('heroEdition'),
-  metricActivePromos: document.getElementById('metricActivePromos'),
   metricTotalNews: document.getElementById('metricTotalNews'),
-  metricTotalModels: document.getElementById('metricTotalModels'),
+  metricAdded24h: document.getElementById('metricAdded24h'),
+  metricFeedCount: document.getElementById('metricFeedCount'),
+  metricTotalVideos: document.getElementById('metricTotalVideos'),
   metricUpdated: document.getElementById('metricUpdated'),
   metricLiveLabel: document.getElementById('metricLiveLabel'),
   heroAmbientVideo: document.getElementById('heroAmbientVideo'),
@@ -35,11 +65,17 @@ const els = {
   heroVideoToggleText: document.getElementById('heroVideoToggleText'),
   heroVideoExpandBtn: document.getElementById('heroVideoExpandBtn'),
   promoGrid: document.getElementById('promoGrid'),
+  autoPromoStrip: document.getElementById('autoPromoStrip'),
+  autoPromoGrid: document.getElementById('autoPromoGrid'),
   bentoGrid: document.getElementById('bentoGrid'),
   videoFilterTabs: document.getElementById('videoFilterTabs'),
   videoGrid: document.getElementById('videoGrid'),
   regionTabs: document.getElementById('regionTabs'),
   categoryPills: document.getElementById('categoryPills'),
+  timeframePills: document.getElementById('timeframePills'),
+  watchlistChips: document.getElementById('watchlistChips'),
+  watchlistForm: document.getElementById('watchlistForm'),
+  watchlistInput: document.getElementById('watchlistInput'),
   vendorChips: document.getElementById('vendorChips'),
   searchInput: document.getElementById('searchInput'),
   showLiveToggle: document.getElementById('showLiveToggle'),
@@ -47,10 +83,19 @@ const els = {
   resultsCount: document.getElementById('resultsCount'),
   clearFiltersBtn: document.getElementById('clearFiltersBtn'),
   newsGrid: document.getElementById('newsGrid'),
+  loadMoreWrap: document.getElementById('loadMoreWrap'),
+  loadMoreMeta: document.getElementById('loadMoreMeta'),
+  loadMoreBtn: document.getElementById('loadMoreBtn'),
   emptyState: document.getElementById('emptyState'),
   emptyResetBtn: document.getElementById('emptyResetBtn'),
   compareRegionTabs: document.getElementById('compareRegionTabs'),
   compareTableBody: document.getElementById('compareTableBody'),
+  growthRunCount: document.getElementById('growthRunCount'),
+  growthAddedRun: document.getElementById('growthAddedRun'),
+  growthTotalItems: document.getElementById('growthTotalItems'),
+  growthArchiveSince: document.getElementById('growthArchiveSince'),
+  growthChart: document.getElementById('growthChart'),
+  sourceFilterTabs: document.getElementById('sourceFilterTabs'),
   sourcesGrid: document.getElementById('sourcesGrid'),
   sourcesSyncMeta: document.getElementById('sourcesSyncMeta'),
   footerUpdatedAt: document.getElementById('footerUpdatedAt'),
@@ -243,20 +288,68 @@ function getAllNewsItems() {
 function renderMetrics() {
   const d = state.data;
   if (!d) return;
-  els.heroEdition.textContent = `${d.meta?.edition || '2026 年末特别版'} · 海内外同步追踪`;
-  els.metricActivePromos.textContent = String((d.promos || []).length);
-  els.metricTotalNews.textContent = String((d.news || []).length + (d.liveItems || []).length);
-  els.metricTotalModels.textContent = String((d.models || []).length);
+  const totalNews = (d.news || []).length + (d.liveItems || []).length;
+  const totalVideos = getAllVideos().length;
+  const added24h = Number(d.growth?.addedLast24h || 0);
+  els.heroEdition.textContent = `${d.meta?.edition || '2026 年末特别版'} · 21 信源自动成长归档`;
+  if (els.metricTotalNews) els.metricTotalNews.textContent = String(totalNews);
+  if (els.metricAdded24h) {
+    els.metricAdded24h.hidden = added24h <= 0;
+    els.metricAdded24h.textContent = `+${added24h} / 24h`;
+  }
+  if (els.metricFeedCount) els.metricFeedCount.textContent = String((d.feeds || []).length);
+  if (els.metricTotalVideos) els.metricTotalVideos.textContent = String(totalVideos);
   els.liveCountBadge.textContent = String((d.liveItems || []).length);
 
   if (d.liveUpdatedAt) {
     els.metricUpdated.textContent = formatShortTime(d.liveUpdatedAt);
-    els.metricLiveLabel.textContent = '最近联网同步';
+    els.metricLiveLabel.textContent = '最近自动采集';
   } else {
     els.metricUpdated.textContent = formatShortTime(d.meta?.updatedAt);
-    els.metricLiveLabel.textContent = '基线核验时间';
+    els.metricLiveLabel.textContent = '每 3 小时自动成长';
   }
-  els.footerUpdatedAt.textContent = `${formatShortTime(d.meta?.updatedAt)} (UTC+8)`;
+  els.footerUpdatedAt.textContent = `${formatShortTime(d.liveUpdatedAt || d.meta?.updatedAt)} (UTC+8)`;
+}
+
+function renderAutoPromos() {
+  if (!els.autoPromoStrip || !els.autoPromoGrid) return;
+  const list = Array.isArray(state.data?.autoPromos) ? state.data.autoPromos : [];
+  if (list.length === 0) {
+    els.autoPromoStrip.hidden = true;
+    return;
+  }
+  els.autoPromoStrip.hidden = false;
+  els.autoPromoGrid.innerHTML = list
+    .map(
+      (p) => `
+      <button type="button" class="auto-promo-card" data-auto-news-id="${esc(p.newsId)}">
+        <span class="auto-promo-meta">${esc(p.company)} · ${esc(p.sourceName)} · ${esc(p.date)}</span>
+        <h4 class="auto-promo-title">${esc(p.title)}</h4>
+      </button>
+    `
+    )
+    .join('');
+
+  els.autoPromoGrid.querySelectorAll('.auto-promo-card').forEach((card) => {
+    card.addEventListener('click', () => {
+      const targetId = card.dataset.autoNewsId;
+      const found = getAllNewsItems().find((n) => n.id === targetId);
+      if (found) {
+        openNewsModal(found);
+      } else {
+        const promo = list.find((p) => p.newsId === targetId);
+        if (promo) {
+          openNewsModal({
+            ...promo,
+            category: 'quota',
+            subtitle: `${promo.sourceName} 自动捕获信号`,
+            bullets: ['由自动雷达从 21 个信源关键词匹配捕获', '点击下方「阅读官方原文」核验最新条款。'],
+            tags: ['自动捕获', promo.company, promo.sourceName]
+          });
+        }
+      }
+    });
+  });
 }
 
 function renderPromos() {
@@ -471,12 +564,62 @@ function renderVendorChips() {
   });
 }
 
+function matchesWatchlist(item) {
+  if (!state.watchlist.length) return [];
+  const hay = `${item.title || ''} ${item.subtitle || ''} ${item.summary || ''} ${item.company || ''} ${(item.tags || []).join(' ')}`.toLowerCase();
+  return state.watchlist.filter((kw) => kw && hay.includes(kw.toLowerCase()));
+}
+
+function renderWatchlist() {
+  if (!els.watchlistChips) return;
+  const activeQ = state.query.trim().toLowerCase();
+  els.watchlistChips.innerHTML = state.watchlist
+    .map((kw) => {
+      const isActive = activeQ === kw.toLowerCase();
+      return `
+        <span class="watch-chip ${isActive ? 'active' : ''}" data-watch-kw="${esc(kw)}" role="button" tabindex="0">
+          <span>${esc(kw)}</span>
+          <span class="watch-remove" data-remove-kw="${esc(kw)}" title="移除关注" aria-label="移除 ${esc(kw)}">×</span>
+        </span>
+      `;
+    })
+    .join('');
+
+  els.watchlistChips.querySelectorAll('.watch-chip').forEach((chip) => {
+    chip.addEventListener('click', (e) => {
+      const rem = e.target.closest('.watch-remove');
+      if (rem) {
+        e.stopPropagation();
+        const kw = rem.dataset.removeKw;
+        state.watchlist = state.watchlist.filter((k) => k !== kw);
+        saveWatchlist(state.watchlist);
+        renderWatchlist();
+        renderNews();
+        return;
+      }
+      const kw = chip.dataset.watchKw;
+      const next = state.query.trim().toLowerCase() === kw.toLowerCase() ? '' : kw;
+      state.query = next;
+      els.searchInput.value = next;
+      state.visibleCount = PAGE_SIZE;
+      renderWatchlist();
+      renderNews();
+    });
+  });
+}
+
 function getFilteredNews() {
   const q = state.query.trim().toLowerCase();
+  const daysLimit = state.days === 'all' ? null : Number(state.days);
+  const cutoffMs = daysLimit ? Date.now() - daysLimit * 86400 * 1000 : null;
   const items = getAllNewsItems().filter((item) => {
     if (state.region !== 'all' && item.region !== state.region) return false;
     if (state.category !== 'all' && item.category !== state.category) return false;
     if (state.vendor !== 'all' && item.company !== state.vendor) return false;
+    if (cutoffMs !== null) {
+      const ts = Date.parse(item.date || item.firstSeenAt || '');
+      if (Number.isNaN(ts) || ts < cutoffMs) return false;
+    }
     if (q) {
       const hay = `${item.title} ${item.subtitle} ${item.summary} ${item.company} ${(item.tags || []).join(' ')} ${item.sourceName}`.toLowerCase();
       if (!hay.includes(q)) return false;
@@ -485,36 +628,44 @@ function getFilteredNews() {
   });
 
   // Sort featured curated first when unfiltered, otherwise newest first
-  const unfiltered = state.region === 'all' && state.category === 'all' && state.vendor === 'all' && !q;
+  const unfiltered = state.region === 'all' && state.category === 'all' && state.vendor === 'all' && state.days === 'all' && !q;
   items.sort((a, b) => {
     if (unfiltered && Boolean(a.featured) !== Boolean(b.featured)) {
       return a.featured ? -1 : 1;
     }
-    return String(b.date || '').localeCompare(String(a.date || ''));
+    return String(b.date || '').localeCompare(String(a.date || '')) || String(b.firstSeenAt || '').localeCompare(String(a.firstSeenAt || ''));
   });
   return items;
 }
 
 function renderNews() {
   const filtered = getFilteredNews();
-  const isFiltered = state.region !== 'all' || state.category !== 'all' || state.vendor !== 'all' || state.query.trim() !== '';
-  els.resultsCount.textContent = `共显示 ${filtered.length} 条动态${state.showLive ? '' : '（已隐藏实时快讯）'}`;
+  const isFiltered =
+    state.region !== 'all' ||
+    state.category !== 'all' ||
+    state.vendor !== 'all' ||
+    state.days !== 'all' ||
+    state.query.trim() !== '';
+  const visible = filtered.slice(0, state.visibleCount);
+  els.resultsCount.textContent = `共匹配 ${filtered.length} 条情报${filtered.length > visible.length ? ` · 当前显示前 ${visible.length} 条` : ''}${state.showLive ? '' : '（已隐藏实时快讯）'}`;
   els.clearFiltersBtn.hidden = !isFiltered;
 
   if (filtered.length === 0) {
     els.newsGrid.innerHTML = '';
     els.emptyState.hidden = false;
+    if (els.loadMoreWrap) els.loadMoreWrap.hidden = true;
     return;
   }
 
   els.emptyState.hidden = true;
-  els.newsGrid.innerHTML = filtered
+  els.newsGrid.innerHTML = visible
     .map((item, idx) => {
       const featuredClass = idx === 0 && !isFiltered ? 'is-featured' : '';
       const catLabel = CATEGORY_LABELS[item.category] || '动态';
       const regionLabel = item.region === 'china' ? '国内' : '海外';
       const theme = item.visualTheme || 'slate';
       const coverImg = getFallbackEditorialImage(item);
+      const watchHits = matchesWatchlist(item);
       return `
         <button type="button" class="news-card ${featuredClass}" data-news-id="${esc(item.id)}">
           <div class="news-visual visual-${esc(theme)}">
@@ -531,6 +682,7 @@ function renderNews() {
               <span>·</span>
               <span>${esc(item.sourceName)}</span>
               ${item.isLive ? '<span class="live-dot-badge">LIVE</span>' : ''}
+              ${watchHits.length ? `<span class="watch-hit-badge">★ 关注</span>` : ''}
             </div>
             <h3 class="news-title">${esc(item.title)}</h3>
             <p class="news-summary">${esc(item.summary)}</p>
@@ -550,6 +702,14 @@ function renderNews() {
       if (item) openNewsModal(item);
     });
   });
+
+  if (els.loadMoreWrap && els.loadMoreMeta) {
+    const remaining = filtered.length - visible.length;
+    els.loadMoreWrap.hidden = remaining <= 0;
+    if (remaining > 0) {
+      els.loadMoreMeta.textContent = `已显示 ${visible.length} / ${filtered.length} 条，还有 ${remaining} 条历史归档`;
+    }
+  }
 }
 
 function renderCompareTable() {
@@ -576,9 +736,64 @@ function renderCompareTable() {
     .join('');
 }
 
+function renderGrowthPulse() {
+  const g = state.data?.growth || {};
+  if (els.growthRunCount) els.growthRunCount.textContent = String(g.runCount || 1);
+  if (els.growthAddedRun) els.growthAddedRun.textContent = `+${g.addedLastRun || 0}`;
+  if (els.growthTotalItems) els.growthTotalItems.textContent = String((g.totalArchivedItems || (state.data?.liveItems || []).length) + (state.data?.news || []).length);
+  if (els.growthArchiveSince) els.growthArchiveSince.textContent = `存档起点：${g.firstArchiveDate || '—'}`;
+
+  if (!els.growthChart) return;
+  const stats = Array.isArray(g.dailyStats) ? g.dailyStats : [];
+  if (!stats.length) {
+    els.growthChart.innerHTML = '';
+    return;
+  }
+  const maxVal = Math.max(1, ...stats.map((s) => s.count || 0));
+  const w = 640;
+  const h = 128;
+  const padX = 10;
+  const padTop = 20;
+  const padBot = 24;
+  const chartW = w - padX * 2;
+  const chartH = h - padTop - padBot;
+  const gap = 8;
+  const barW = Math.max(12, (chartW - gap * (stats.length - 1)) / stats.length);
+
+  const bars = stats
+    .map((s, i) => {
+      const val = s.count || 0;
+      const bh = val > 0 ? Math.max(6, (val / maxVal) * chartH) : 3;
+      const x = padX + i * (barW + gap);
+      const y = padTop + chartH - bh;
+      const label = (s.date || '').slice(5);
+      const fill = val > 0 ? 'var(--accent)' : 'var(--border-strong)';
+      return `
+        <g>
+          <rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${barW.toFixed(1)}" height="${bh.toFixed(1)}" rx="5" fill="${fill}" opacity="${val > 0 ? 0.92 : 0.45}">
+            <title>${esc(s.date)}: ${val} 条</title>
+          </rect>
+          ${val > 0 ? `<text x="${(x + barW / 2).toFixed(1)}" y="${(y - 5).toFixed(1)}" text-anchor="middle" fill="var(--text-secondary)" font-size="10" font-weight="600">${val}</text>` : ''}
+          ${i % 2 === 0 || i === stats.length - 1 ? `<text x="${(x + barW / 2).toFixed(1)}" y="${h - 6}" text-anchor="middle" fill="var(--text-tertiary)" font-size="10">${esc(label)}</text>` : ''}
+        </g>
+      `;
+    })
+    .join('');
+
+  els.growthChart.innerHTML = `<svg viewBox="0 0 ${w} ${h}" role="img" aria-label="近 14 天情报收录趋势图">${bars}</svg>`;
+}
+
 function renderSources() {
-  const feeds = state.data?.feeds || [];
+  renderGrowthPulse();
+  const allFeeds = state.data?.feeds || [];
   const statusMap = new Map((state.data?.feedStatus || []).map((s) => [s.id, s]));
+  const feeds = allFeeds.filter((f) => {
+    if (state.sourceFilter === 'all') return true;
+    if (state.sourceFilter === 'video') return f.type === 'youtube_atom';
+    if (state.sourceFilter === 'china_text') return f.type !== 'youtube_atom' && f.region === 'china';
+    if (state.sourceFilter === 'global_text') return f.type !== 'youtube_atom' && f.region === 'global';
+    return true;
+  });
 
   els.sourcesGrid.innerHTML = feeds
     .map((f) => {
@@ -586,14 +801,15 @@ function renderSources() {
       const stateCls = st ? st.state : 'idle';
       const stateLabel = st
         ? st.state === 'ok'
-          ? `已同步 · ${st.count} 条`
+          ? `已同步 · ${st.count} ${f.type === 'youtube_atom' ? '视频' : '条'}`
           : st.state === 'timeout'
             ? '超时'
             : '连接受限'
         : '待同步';
+      const kindLabel = f.type === 'youtube_atom' ? 'YouTube' : f.type === 'hn_json' ? 'JSON API' : 'RSS / Atom';
       const metaText = st
-        ? `${f.region === 'china' ? '国内' : '海外'} · ${st.latencyMs} ms${st.error ? ` · ${st.error}` : ''}`
-        : `${f.region === 'china' ? '国内' : '海外'} · ${f.type === 'hn_json' ? 'JSON API' : 'RSS / Atom'}`;
+        ? `${f.region === 'china' ? '国内' : '海外'} · ${kindLabel} · ${st.latencyMs} ms${st.error ? ` · ${st.error}` : ''}`
+        : `${f.region === 'china' ? '国内' : '海外'} · ${kindLabel}`;
       return `
         <div class="source-card">
           <div class="source-card-head">
@@ -611,7 +827,7 @@ function renderSources() {
 
   if (state.data?.liveUpdatedAt) {
     const okCount = (state.data.feedStatus || []).filter((s) => s.state === 'ok').length;
-    els.sourcesSyncMeta.textContent = `上次联网同步：${new Date(state.data.liveUpdatedAt).toLocaleString('zh-CN')} · 成功 ${okCount}/${feeds.length} 个信源 · 共聚合 ${(state.data.liveItems || []).length} 条最新快讯。`;
+    els.sourcesSyncMeta.textContent = `上次联网同步：${new Date(state.data.liveUpdatedAt).toLocaleString('zh-CN')} · 成功 ${okCount}/${allFeeds.length} 个信源 · 归档 ${(state.data.liveItems || []).length} 条快讯与 ${(state.data.liveVideos || []).length} 个官方视频。`;
   }
 }
 
@@ -720,7 +936,9 @@ function resetFilters() {
   state.region = 'all';
   state.category = 'all';
   state.vendor = 'all';
+  state.days = 'all';
   state.query = '';
+  state.visibleCount = PAGE_SIZE;
   els.searchInput.value = '';
   els.regionTabs.querySelectorAll('.seg-btn').forEach((b) => {
     const active = b.dataset.region === 'all';
@@ -730,6 +948,12 @@ function resetFilters() {
   els.categoryPills.querySelectorAll('.pill').forEach((p) => {
     p.classList.toggle('active', p.dataset.category === 'all');
   });
+  if (els.timeframePills) {
+    els.timeframePills.querySelectorAll('.pill').forEach((p) => {
+      p.classList.toggle('active', p.dataset.days === 'all');
+    });
+  }
+  renderWatchlist();
   renderVendorChips();
   renderNews();
 }
@@ -774,7 +998,7 @@ async function handleRefresh() {
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     state.data = await res.json();
     renderAll();
-    showToast('已从云端最新快照刷新（GitHub Actions 每 6 小时自动同步海内外信源）');
+    showToast('已从云端最新快照刷新（GitHub Actions 每 3 小时自动采集并归档）');
   } catch {
     showToast('当前为离线静态模式，已保留内置精选数据。');
   } finally {
@@ -831,6 +1055,7 @@ function bindEvents() {
   els.regionTabs.querySelectorAll('.seg-btn').forEach((btn) => {
     btn.addEventListener('click', () => {
       state.region = btn.dataset.region;
+      state.visibleCount = PAGE_SIZE;
       els.regionTabs.querySelectorAll('.seg-btn').forEach((b) => {
         const active = b === btn;
         b.classList.toggle('active', active);
@@ -843,12 +1068,64 @@ function bindEvents() {
   els.categoryPills.querySelectorAll('.pill').forEach((pill) => {
     pill.addEventListener('click', () => {
       state.category = pill.dataset.category;
+      state.visibleCount = PAGE_SIZE;
       els.categoryPills.querySelectorAll('.pill').forEach((p) => {
         p.classList.toggle('active', p === pill);
       });
       renderNews();
     });
   });
+
+  if (els.timeframePills) {
+    els.timeframePills.querySelectorAll('.pill').forEach((pill) => {
+      pill.addEventListener('click', () => {
+        state.days = pill.dataset.days;
+        state.visibleCount = PAGE_SIZE;
+        els.timeframePills.querySelectorAll('.pill').forEach((p) => {
+          p.classList.toggle('active', p === pill);
+        });
+        renderNews();
+      });
+    });
+  }
+
+  if (els.watchlistForm && els.watchlistInput) {
+    els.watchlistForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const kw = els.watchlistInput.value.trim();
+      if (!kw) return;
+      if (!state.watchlist.some((k) => k.toLowerCase() === kw.toLowerCase())) {
+        state.watchlist.push(kw);
+        if (state.watchlist.length > 16) state.watchlist.shift();
+        saveWatchlist(state.watchlist);
+      }
+      els.watchlistInput.value = '';
+      renderWatchlist();
+      renderNews();
+      showToast(`已添加关注关键词「${kw}」`);
+    });
+  }
+
+  if (els.loadMoreBtn) {
+    els.loadMoreBtn.addEventListener('click', () => {
+      state.visibleCount += PAGE_SIZE;
+      renderNews();
+    });
+  }
+
+  if (els.sourceFilterTabs) {
+    els.sourceFilterTabs.querySelectorAll('.seg-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        state.sourceFilter = btn.dataset.sourceFilter;
+        els.sourceFilterTabs.querySelectorAll('.seg-btn').forEach((b) => {
+          const active = b === btn;
+          b.classList.toggle('active', active);
+          b.setAttribute('aria-selected', String(active));
+        });
+        renderSources();
+      });
+    });
+  }
 
   els.compareRegionTabs.querySelectorAll('.seg-btn').forEach((btn) => {
     btn.addEventListener('click', () => {
@@ -864,11 +1141,14 @@ function bindEvents() {
 
   els.searchInput.addEventListener('input', (e) => {
     state.query = e.target.value;
+    state.visibleCount = PAGE_SIZE;
+    renderWatchlist();
     renderNews();
   });
 
   els.showLiveToggle.addEventListener('change', (e) => {
     state.showLive = e.target.checked;
+    state.visibleCount = PAGE_SIZE;
     renderVendorChips();
     renderNews();
   });
@@ -943,8 +1223,10 @@ function bindEvents() {
 function renderAll() {
   renderMetrics();
   renderPromos();
+  renderAutoPromos();
   renderSpotlights();
   renderVideos();
+  renderWatchlist();
   renderVendorChips();
   renderNews();
   renderCompareTable();

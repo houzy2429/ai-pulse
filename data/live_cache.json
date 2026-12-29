@@ -1,5 +1,72 @@
 {
-  "updatedAt": "2026-12-29T11:12:31.232Z",
+  "updatedAt": "2026-12-29T11:29:32.633Z",
+  "growth": {
+    "runCount": 1,
+    "addedLastRun": 149,
+    "addedLast24h": 197,
+    "totalArchivedItems": 197,
+    "totalArchivedVideos": 48,
+    "firstArchiveDate": "2025-01-24",
+    "dailyStats": [
+      {
+        "date": "2026-12-16",
+        "count": 9
+      },
+      {
+        "date": "2026-12-17",
+        "count": 11
+      },
+      {
+        "date": "2026-12-18",
+        "count": 9
+      },
+      {
+        "date": "2026-12-19",
+        "count": 1
+      },
+      {
+        "date": "2026-12-20",
+        "count": 0
+      },
+      {
+        "date": "2026-12-21",
+        "count": 13
+      },
+      {
+        "date": "2026-12-22",
+        "count": 11
+      },
+      {
+        "date": "2026-12-23",
+        "count": 9
+      },
+      {
+        "date": "2026-12-24",
+        "count": 9
+      },
+      {
+        "date": "2026-12-25",
+        "count": 3
+      },
+      {
+        "date": "2026-12-26",
+        "count": 4
+      },
+      {
+        "date": "2026-12-27",
+        "count": 8
+      },
+      {
+        "date": "2026-12-28",
+        "count": 17
+      },
+      {
+        "date": "2026-12-29",
+        "count": 16
+      }
+    ]
+  },
+  "autoPromos": [],
   "feedStatus": [
     {
       "id": "openai-rss",
@@ -9,10 +76,10 @@
       "homepage": "https://openai.com/news/",
       "url": "https://openai.com/news/rss.xml",
       "state": "ok",
-      "count": 20,
-      "latencyMs": 1106,
+      "count": 25,
+      "latencyMs": 1334,
       "error": null,
-      "checkedAt": "2026-12-29T11:12:30.376Z"
+      "checkedAt": "2026-12-29T11:29:33.972Z"
     },
     {
       "id": "google-ai-rss",
@@ -23,9 +90,9 @@
       "url": "https://blog.google/technology/ai/rss/",
       "state": "ok",
       "count": 20,
-      "latencyMs": 1936,
+      "latencyMs": 2328,
       "error": null,
-      "checkedAt": "2026-12-29T11:12:31.227Z"
+      "checkedAt": "2026-12-29T11:29:34.988Z"
     },
     {
       "id": "github-changelog",
@@ -36,9 +103,9 @@
       "url": "https://github.blog/changelog/feed/",
       "state": "ok",
       "count": 4,
-      "latencyMs": 1091,
+      "latencyMs": 1768,
       "error": null,
-      "checkedAt": "2026-12-29T11:12:30.383Z"
+      "checkedAt": "2026-12-29T11:29:34.430Z"
     },
     {
       "id": "hf-blog-rss",
@@ -48,10 +115,10 @@
       "homepage": "https://huggingface.co/blog",
       "url": "https://huggingface.co/blog/feed.xml",
       "state": "ok",
-      "count": 20,
-      "latencyMs": 564,
+      "count": 25,
+      "latencyMs": 942,
       "error": null,
-      "checkedAt": "2026-12-29T11:12:29.857Z"
+      "checkedAt": "2026-12-29T11:29:33.605Z"
     },
     {
       "id": "hn-ai-json",
@@ -62,9 +129,9 @@
       "url": "https://hn.algolia.com/api/v1/search_by_date?query=OpenAI%20OR%20Anthropic%20OR%20Gemini%20OR%20DeepSeek%20OR%20Claude&tags=story&hitsPerPage=15",
       "state": "ok",
       "count": 6,
-      "latencyMs": 839,
+      "latencyMs": 1957,
       "error": null,
-      "checkedAt": "2026-12-29T11:12:30.132Z"
+      "checkedAt": "2026-12-29T11:29:34.621Z"
     },
     {
       "id": "qbitai-rss",
@@ -75,9 +142,9 @@
       "url": "https://www.qbitai.com/feed",
       "state": "ok",
       "count": 10,
-      "latencyMs": 156,
+      "latencyMs": 161,
       "error": null,
-      "checkedAt": "2026-12-29T11:12:29.450Z"
+      "checkedAt": "2026-12-29T11:29:32.826Z"
     },
     {
       "id": "yt-openai",
@@ -88,9 +155,9 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A",
       "state": "ok",
       "count": 8,
-      "latencyMs": 394,
+      "latencyMs": 413,
       "error": null,
-      "checkedAt": "2026-12-29T11:12:29.688Z"
+      "checkedAt": "2026-12-29T11:29:33.079Z"
     },
     {
       "id": "yt-google-devs",
@@ -101,9 +168,9 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_x5XG1OV2P6uZZ5FSM9Ttw",
       "state": "ok",
       "count": 8,
-      "latencyMs": 621,
+      "latencyMs": 607,
       "error": null,
-      "checkedAt": "2026-12-29T11:12:29.917Z"
+      "checkedAt": "2026-12-29T11:29:33.273Z"
     },
     {
       "id": "yt-deepmind",
@@ -114,9 +181,9 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A",
       "state": "ok",
       "count": 8,
-      "latencyMs": 622,
+      "latencyMs": 711,
       "error": null,
-      "checkedAt": "2026-12-29T11:12:29.918Z"
+      "checkedAt": "2026-12-29T11:29:33.377Z"
     },
     {
       "id": "yt-anthropic",
@@ -129,10 +196,465 @@
       "count": 8,
       "latencyMs": 621,
       "error": null,
-      "checkedAt": "2026-12-29T11:12:29.917Z"
+      "checkedAt": "2026-12-29T11:29:33.288Z"
+    },
+    {
+      "id": "deepmind-blog",
+      "name": "DeepMind Blog",
+      "type": "rss",
+      "region": "global",
+      "homepage": "https://deepmind.google/blog/",
+      "url": "https://deepmind.google/blog/rss.xml",
+      "state": "ok",
+      "count": 25,
+      "latencyMs": 1544,
+      "error": null,
+      "checkedAt": "2026-12-29T11:29:34.211Z"
+    },
+    {
+      "id": "techcrunch-ai",
+      "name": "TechCrunch AI",
+      "type": "rss",
+      "region": "global",
+      "homepage": "https://techcrunch.com/category/artificial-intelligence/",
+      "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "state": "ok",
+      "count": 20,
+      "latencyMs": 802,
+      "error": null,
+      "checkedAt": "2026-12-29T11:29:33.469Z"
+    },
+    {
+      "id": "verge-ai",
+      "name": "The Verge AI",
+      "type": "rss",
+      "region": "global",
+      "homepage": "https://www.theverge.com/ai-artificial-intelligence",
+      "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "state": "ok",
+      "count": 10,
+      "latencyMs": 859,
+      "error": null,
+      "checkedAt": "2026-12-29T11:29:33.527Z"
+    },
+    {
+      "id": "simon-willison",
+      "name": "Simon Willison",
+      "type": "rss",
+      "region": "global",
+      "homepage": "https://simonwillison.net/",
+      "url": "https://simonwillison.net/atom/everything/",
+      "state": "ok",
+      "count": 8,
+      "latencyMs": 857,
+      "error": null,
+      "checkedAt": "2026-12-29T11:29:33.526Z"
+    },
+    {
+      "id": "mit-tr-ai",
+      "name": "MIT Tech Review AI",
+      "type": "rss",
+      "region": "global",
+      "homepage": "https://www.technologyreview.com/topic/artificial-intelligence/",
+      "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+      "state": "ok",
+      "count": 10,
+      "latencyMs": 1172,
+      "error": null,
+      "checkedAt": "2026-12-29T11:29:33.841Z"
+    },
+    {
+      "id": "nvidia-blog",
+      "name": "NVIDIA Blog",
+      "type": "rss",
+      "region": "global",
+      "homepage": "https://blogs.nvidia.com/",
+      "url": "https://blogs.nvidia.com/feed/",
+      "state": "ok",
+      "count": 18,
+      "latencyMs": 2402,
+      "error": null,
+      "checkedAt": "2026-12-29T11:29:35.071Z"
+    },
+    {
+      "id": "ithome-ai",
+      "name": "IT之家 · AI",
+      "type": "rss",
+      "region": "china",
+      "homepage": "https://www.ithome.com/",
+      "url": "https://www.ithome.com/rss/",
+      "state": "ok",
+      "count": 7,
+      "latencyMs": 120,
+      "error": null,
+      "checkedAt": "2026-12-29T11:29:32.790Z"
+    },
+    {
+      "id": "solidot-ai",
+      "name": "Solidot 奇客 · AI",
+      "type": "rss",
+      "region": "china",
+      "homepage": "https://www.solidot.org/",
+      "url": "https://www.solidot.org/index.rss",
+      "state": "ok",
+      "count": 7,
+      "latencyMs": 324,
+      "error": null,
+      "checkedAt": "2026-12-29T11:29:32.994Z"
+    },
+    {
+      "id": "sspai-ai",
+      "name": "少数派 · AI",
+      "type": "rss",
+      "region": "china",
+      "homepage": "https://sspai.com/",
+      "url": "https://sspai.com/feed",
+      "state": "ok",
+      "count": 4,
+      "latencyMs": 246,
+      "error": null,
+      "checkedAt": "2026-12-29T11:29:32.917Z"
+    },
+    {
+      "id": "yt-huggingface",
+      "name": "Hugging Face YT",
+      "type": "youtube_atom",
+      "region": "global",
+      "homepage": "https://www.youtube.com/@HuggingFace",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHlNU7kIZhRgSbhHvFoy72w",
+      "state": "ok",
+      "count": 8,
+      "latencyMs": 695,
+      "error": null,
+      "checkedAt": "2026-12-29T11:29:33.366Z"
+    },
+    {
+      "id": "yt-nvidia",
+      "name": "NVIDIA YouTube",
+      "type": "youtube_atom",
+      "region": "global",
+      "homepage": "https://www.youtube.com/@NVIDIA",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHuiy8bXnmK5nisYHUd1J5g",
+      "state": "ok",
+      "count": 8,
+      "latencyMs": 694,
+      "error": null,
+      "checkedAt": "2026-12-29T11:29:33.365Z"
     }
   ],
   "items": [
+    {
+      "id": "live-verge-ai-aHR0cHM6Ly93d3",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "subtitle": "The Verge AI 实时快讯",
+      "company": "Anthropic",
+      "region": "global",
+      "category": "agent",
+      "date": "2026-12-29",
+      "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described th…",
+      "bullets": [
+        "信源：The Verge AI（实时抓取）",
+        "归类：海外 · Anthropic",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "The Verge AI",
+        "Anthropic"
+      ],
+      "sourceName": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "terracotta",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "联想 ThinkBook 六合一 AI PC 概念笔记本曝光：双屏双铰链，可拆卸键盘",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "model",
+      "date": "2026-12-29",
+      "summary": "IT之家 12 月 29 日消息，科技媒体 Windows Latest 今日独家曝光了联想 ThinkBook 6-in-1 AI PC 概念笔记本。这款运行 Windows 11 的设备配备两块屏幕、可拆卸键盘以及独特的双铰链结构，支持六种使用模式。 该媒体获得的宣传图片和文案显示，这款设备即将亮相，预计会在美国太平洋时间 2027 年 1 月 6 …",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "国内快讯"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/049/356.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "Mistral 坦言无法确认遭黑客复制走的具体数据内容，敦促用户速换密码及 API 密钥",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "Mistral",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-29",
+      "summary": "IT之家 12 月 29 日消息，AI 公司 Mistral 近日披露 有身份不明的第三方未经授权访问了旗下 Vibe 沙盒环境 。该事件可能导致部分用户的源代码、上传文件及 AI 对话记录等敏感信息面临泄露风险。 Mistral 表示，此次攻击在数小时内得到控制，遭到入侵的沙盒环境也已关闭。公司已经直接通知受影响客户，并与相关主管部门开展独立调查，同时…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：海外 · Mistral",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "Mistral"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/049/346.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "科龙发布无音感磁悬浮技术：噪音降至 13 分贝，刷新全球空调静音纪录",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "model",
+      "date": "2026-12-29",
+      "summary": "IT之家 12 月 29 日消息，在今日举办的科龙空调 2027 超级技术暨新品发布会上，科龙“无音感磁悬浮技术”正式发布。官方宣称，该技术可将空调运行噪音降至 13 分贝，刷新全球空调静音纪录，同时支持 10 秒速冷、20 秒速热，叠加 AI 节能算法后省电效率可达 50%。 据介绍，家用空调长期面临“静音、高效、省电”难以兼顾的痛点。为解决这一问题，…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "国内快讯"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/049/345.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "美国扩大特斯拉电子门把手调查范围至 370 万辆，覆盖 Model S/X/3/Y 及 Cybertruck 全系车型",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "safety",
+      "date": "2026-12-29",
+      "summary": "IT之家 12 月 29 日消息，据路透社于当地时间 12 月 29 日报道， 在接到多起车内人员被困的投诉后，美国汽车安全监管机构已将针对特斯拉电子车门把手潜在缺陷的调查范围大幅扩大至约 370 万辆汽车。 此次调查现已覆盖特斯拉 Model S、Model X、Model 3、Model Y 及 Cybertruck 全系车型，若监管部门最终认定存在…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "国内快讯"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/049/340.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "刘强东内部启动“涅槃计划”：在 AI、机器人浪潮下力保京东一线员工岗位",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "agent",
+      "date": "2026-12-29",
+      "summary": "IT之家 12 月 29 日消息，京东集团今日宣布在江苏宿迁布局智能体、机器人、无人车、无人机四大全球运控中心，与当地已有的全球客服中心、全球培训中心共同组成六大全球运营中心。 京东集团 SEC 副主席、京东集团 CEO 许冉现场表示，京东创始人刘强东今年在京东内部启动了“涅槃计划”， 根本目的是在 AI、机器人的浪潮中，尽最大努力保住员工，尤其是一线员…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "国内快讯"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/049/324.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "韩国首个 AI 除雪机器人项目开启试点：首批两台落地首尔江西区，支持行人识别与语音交互",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "safety",
+      "date": "2026-12-29",
+      "summary": "IT之家 12 月 29 日消息，据韩媒 ETNews 报道，韩国宣布在首尔江西区启动全国首个基于 AI 的除雪机器人试点项目，在麻谷站附近的人行道部署了两台除雪机器人，以保障行人出行安全。 据报道，此次投入使用的除雪机器人高度约 1.2 米、长度约 1.4 米，重量约 150 千克， 其能够推动积雪、喷洒融雪剂，还具备行人识别、自动停车和语音识别等功能…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "国内快讯"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/049/297.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "Anthropic 承认 Claude Desktop 反欺诈检测测试：仅涉及不到 10% 个人账号，正在删除已收集数据",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "Anthropic",
+      "region": "global",
+      "category": "agent",
+      "date": "2026-12-29",
+      "summary": "IT之家 12 月 29 日消息，Anthropic 今日在官网发文，宣布已关闭此前在 Claude Desktop 开展的反欺诈检测测试，并开始删除测试期间收集的数据。 Anthropic 称此次测试于 2026 年 12 月 15 日至 27 日运行，仅覆盖使用 Claude Desktop 的不到 10% 的 Free、Pro、Max 和 Ultr…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：海外 · Anthropic",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "Anthropic"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/049/283.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "terracotta",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-solidot-ai-aHR0cHM6Ly93d3",
+      "title": "时差反应对睡眠时长的干扰持续较短，但对 REM 睡眠持续较长",
+      "subtitle": "Solidot 奇客 · AI 实时快讯",
+      "company": "Google",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-29",
+      "summary": "时差反应会严重干扰睡眠结构。发表在柳叶刀子刊《eClinical Medicine》上的一项研究分析了 68,229 名 Google Health 用户在 2025 年 6 月 7 日到 2026 年 6 月 8 日期间的 92,864 次跨时区旅行事件（≥2 个时区），根据可穿戴传感器数据评估了总睡眠时长和快速眼动（REM）睡眠的每日偏差。结果显示，…",
+      "bullets": [
+        "信源：Solidot 奇客 · AI（实时抓取）",
+        "归类：海外 · Google",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "Solidot 奇客 · AI",
+        "Google"
+      ],
+      "sourceName": "Solidot 奇客 · AI",
+      "sourceUrl": "https://www.solidot.org/story?sid=86284",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "blue",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-solidot-ai-aHR0cHM6Ly93d3",
+      "title": "Anthropic 声称将删除从用户机器上收集的“欺诈检测”信息",
+      "subtitle": "Solidot 奇客 · AI 实时快讯",
+      "company": "Anthropic",
+      "region": "global",
+      "category": "quota",
+      "date": "2026-12-29",
+      "summary": "Anthropic 的客户端 Claude Desktop 被发现包含了一个加密模块 Umber Finch，会收集大量用户系统信息，包括地理位置与语言设置、设备唯一标识符、计算机硬件信息、网络及代理配置、用户活动记录、Windows 系统与安全状态、虚拟机及云服务器环境等。Anthropic 工程师 Addy Osmani 之后证实，该设备检测模块是为…",
+      "bullets": [
+        "信源：Solidot 奇客 · AI（实时抓取）",
+        "归类：海外 · Anthropic",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "Solidot 奇客 · AI",
+        "Anthropic"
+      ],
+      "sourceName": "Solidot 奇客 · AI",
+      "sourceUrl": "https://www.solidot.org/story?sid=86281",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "terracotta",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-sspai-ai-aHR0cHM6Ly9zc3",
+      "title": "社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单",
+      "subtitle": "少数派 · AI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "model",
+      "date": "2026-12-29",
+      "summary": "除了首页时间流和侧栏的精选展位，少数派 Matrix 社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启 Matrix 周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。 上周社区速递：社区速递 171｜iPhon 查看全文",
+      "bullets": [
+        "信源：少数派 · AI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "少数派 · AI",
+        "国内快讯"
+      ],
+      "sourceName": "少数派 · AI",
+      "sourceUrl": "https://sspai.com/post/121846",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-sspai-ai-aHR0cHM6Ly9zc3",
+      "title": "派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等",
+      "subtitle": "少数派 · AI 实时快讯",
+      "company": "Anthropic",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-29",
+      "summary": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一日一技|用BetterTouchTo ... 查看全文",
+      "bullets": [
+        "信源：少数派 · AI（实时抓取）",
+        "归类：海外 · Anthropic",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "少数派 · AI",
+        "Anthropic"
+      ],
+      "sourceName": "少数派 · AI",
+      "sourceUrl": "https://sspai.com/post/121835",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "terracotta",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
     {
       "id": "live-qbitai-rss-aHR0cHM6Ly93d3",
       "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
@@ -156,7 +678,8 @@
       "sourceUrl": "https://www.qbitai.com/2026/12/520025.html",
       "featured": false,
       "isLive": true,
-      "visualTheme": "amber"
+      "visualTheme": "amber",
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
     },
     {
       "id": "live-qbitai-rss-aHR0cHM6Ly93d3",
@@ -181,7 +704,8 @@
       "sourceUrl": "https://www.qbitai.com/2026/12/520014.html",
       "featured": false,
       "isLive": true,
-      "visualTheme": "emerald"
+      "visualTheme": "emerald",
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
     },
     {
       "id": "live-qbitai-rss-aHR0cHM6Ly93d3",
@@ -206,7 +730,8 @@
       "sourceUrl": "https://www.qbitai.com/2026/12/519999.html",
       "featured": false,
       "isLive": true,
-      "visualTheme": "amber"
+      "visualTheme": "amber",
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
     },
     {
       "id": "live-qbitai-rss-aHR0cHM6Ly93d3",
@@ -231,7 +756,268 @@
       "sourceUrl": "https://www.qbitai.com/2026/12/519988.html",
       "featured": false,
       "isLive": true,
-      "visualTheme": "blue"
+      "visualTheme": "blue",
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
+    },
+    {
+      "id": "live-techcrunch-ai-aHR0cHM6Ly90ZW",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "subtitle": "TechCrunch AI 实时快讯",
+      "company": "海外媒体",
+      "region": "global",
+      "category": "safety",
+      "date": "2026-12-28",
+      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber th…",
+      "bullets": [
+        "信源：TechCrunch AI（实时抓取）",
+        "归类：海外 · 海外媒体",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "TechCrunch AI",
+        "海外媒体"
+      ],
+      "sourceName": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-techcrunch-ai-aHR0cHM6Ly90ZW",
+      "title": "Can a word-guessing game keep AI under control?",
+      "subtitle": "TechCrunch AI 实时快讯",
+      "company": "Perplexity",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-28",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "bullets": [
+        "信源：TechCrunch AI（实时抓取）",
+        "归类：海外 · Perplexity",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "TechCrunch AI",
+        "Perplexity"
+      ],
+      "sourceName": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "indigo",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-techcrunch-ai-aHR0cHM6Ly90ZW",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "subtitle": "TechCrunch AI 实时快讯",
+      "company": "Anthropic",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-28",
+      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed i…",
+      "bullets": [
+        "信源：TechCrunch AI（实时抓取）",
+        "归类：海外 · Anthropic",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "TechCrunch AI",
+        "Anthropic"
+      ],
+      "sourceName": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "terracotta",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-verge-ai-aHR0cHM6Ly93d3",
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "subtitle": "The Verge AI 实时快讯",
+      "company": "海外媒体",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-28",
+      "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a …",
+      "bullets": [
+        "信源：The Verge AI（实时抓取）",
+        "归类：海外 · 海外媒体",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "The Verge AI",
+        "海外媒体"
+      ],
+      "sourceName": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-verge-ai-aHR0cHM6Ly93d3",
+      "title": "I’m ready to hand my inbox over to AI",
+      "subtitle": "The Verge AI 实时快讯",
+      "company": "海外媒体",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-28",
+      "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed …",
+      "bullets": [
+        "信源：The Verge AI（实时抓取）",
+        "归类：海外 · 海外媒体",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "The Verge AI",
+        "海外媒体"
+      ],
+      "sourceName": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-verge-ai-aHR0cHM6Ly93d3",
+      "title": "The year AI broke our faith in the written world",
+      "subtitle": "The Verge AI 实时快讯",
+      "company": "海外媒体",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-28",
+      "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers a…",
+      "bullets": [
+        "信源：The Verge AI（实时抓取）",
+        "归类：海外 · 海外媒体",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "The Verge AI",
+        "海外媒体"
+      ],
+      "sourceName": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-verge-ai-aHR0cHM6Ly93d3",
+      "title": "The AI race to where?",
+      "subtitle": "The Verge AI 实时快讯",
+      "company": "海外媒体",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-28",
+      "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for every…",
+      "bullets": [
+        "信源：The Verge AI（实时抓取）",
+        "归类：海外 · 海外媒体",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "The Verge AI",
+        "海外媒体"
+      ],
+      "sourceName": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-solidot-ai-aHR0cHM6Ly93d3",
+      "title": "OpenSSH 10.7 释出",
+      "subtitle": "Solidot 奇客 · AI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "safety",
+      "date": "2026-12-28",
+      "summary": "OpenSSH 10.7 释出。开发者表示在 AI 辅助 bug 发现时代将增加发布频率，让用户更快获得安全更新。开发者还表示欢迎报告 AI 发现的 bug——尤其是 bug 经过人工筛选、分析和测试用例验证，甚至还附带有修复建议。基于椭圆曲线加密标准 ECC P-256 最近报告存在弱点，OpenSSH 在生成新密钥时默认类型改为 NIST P-384…",
+      "bullets": [
+        "信源：Solidot 奇客 · AI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "Solidot 奇客 · AI",
+        "国内快讯"
+      ],
+      "sourceName": "Solidot 奇客 · AI",
+      "sourceUrl": "https://www.solidot.org/story?sid=86280",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-solidot-ai-aHR0cHM6Ly93d3",
+      "title": "微软将 AI 辅助开发的照片应用称之为 VibePhotos",
+      "subtitle": "Solidot 奇客 · AI 实时快讯",
+      "company": "Anthropic",
+      "region": "global",
+      "category": "agent",
+      "date": "2026-12-28",
+      "summary": "微软官方博客最近承认 Windows 11 内置的照片应用的图库（Gallery）功能使用 AI 进行了重构，它一开始使用了 Claude Code，之后转向了 GitHub Copilot。对照片应用的逆向工程发现，微软开发者在重构过程中将部分代码命名为 VibePhotos。开发者还将两个源文件称为是 VibePhotosUtilities.cpp …",
+      "bullets": [
+        "信源：Solidot 奇客 · AI（实时抓取）",
+        "归类：海外 · Anthropic",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "Solidot 奇客 · AI",
+        "Anthropic"
+      ],
+      "sourceName": "Solidot 奇客 · AI",
+      "sourceUrl": "https://www.solidot.org/story?sid=86278",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "terracotta",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-solidot-ai-aHR0cHM6Ly93d3",
+      "title": "Claude 客户端包含类木马的功能",
+      "subtitle": "Solidot 奇客 · AI 实时快讯",
+      "company": "Anthropic",
+      "region": "global",
+      "category": "agent",
+      "date": "2026-12-28",
+      "summary": "对 Claude 客户端 Claude Desktop、Claude Code CLI 和 Android APK 的分析发现，它包含了一个名为 umber-finch（resources/umber-finch.bin）的加密文件，密钥没有保存在本地，如果 Anthropic 远程激活该功能，它会向其发送一份关于用户信息的加密报告。它收集了系统与硬件、…",
+      "bullets": [
+        "信源：Solidot 奇客 · AI（实时抓取）",
+        "归类：海外 · Anthropic",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "Solidot 奇客 · AI",
+        "Anthropic"
+      ],
+      "sourceName": "Solidot 奇客 · AI",
+      "sourceUrl": "https://www.solidot.org/story?sid=86271",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "terracotta",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
     },
     {
       "id": "live-google-ai-rss-aHR0cHM6Ly9ibG",
@@ -256,7 +1042,8 @@
       "sourceUrl": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
       "featured": false,
       "isLive": true,
-      "visualTheme": "blue"
+      "visualTheme": "blue",
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
     },
     {
       "id": "live-qbitai-rss-aHR0cHM6Ly93d3",
@@ -281,7 +1068,8 @@
       "sourceUrl": "https://www.qbitai.com/2026/12/519965.html",
       "featured": false,
       "isLive": true,
-      "visualTheme": "amber"
+      "visualTheme": "amber",
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
     },
     {
       "id": "live-qbitai-rss-aHR0cHM6Ly93d3",
@@ -306,7 +1094,8 @@
       "sourceUrl": "https://www.qbitai.com/2026/12/519961.html",
       "featured": false,
       "isLive": true,
-      "visualTheme": "amber"
+      "visualTheme": "amber",
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
     },
     {
       "id": "live-qbitai-rss-aHR0cHM6Ly93d3",
@@ -331,7 +1120,8 @@
       "sourceUrl": "https://www.qbitai.com/2026/12/519952.html",
       "featured": false,
       "isLive": true,
-      "visualTheme": "amber"
+      "visualTheme": "amber",
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
     },
     {
       "id": "live-qbitai-rss-aHR0cHM6Ly93d3",
@@ -356,7 +1146,8 @@
       "sourceUrl": "https://www.qbitai.com/2026/12/519945.html",
       "featured": false,
       "isLive": true,
-      "visualTheme": "blue"
+      "visualTheme": "blue",
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
     },
     {
       "id": "live-qbitai-rss-aHR0cHM6Ly93d3",
@@ -381,7 +1172,8 @@
       "sourceUrl": "https://www.qbitai.com/2026/12/519915.html",
       "featured": false,
       "isLive": true,
-      "visualTheme": "amber"
+      "visualTheme": "amber",
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
     },
     {
       "id": "live-qbitai-rss-aHR0cHM6Ly93d3",
@@ -406,7 +1198,294 @@
       "sourceUrl": "https://www.qbitai.com/2026/12/519897.html",
       "featured": false,
       "isLive": true,
-      "visualTheme": "rose"
+      "visualTheme": "rose",
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
+    },
+    {
+      "id": "live-deepmind-blog-aHR0cHM6Ly9kZW",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "subtitle": "DeepMind Blog 实时快讯",
+      "company": "Google",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-27",
+      "summary": "来自 DeepMind Blog 的最新联网抓取动态。",
+      "bullets": [
+        "信源：DeepMind Blog（实时抓取）",
+        "归类：海外 · Google",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "DeepMind Blog",
+        "Google"
+      ],
+      "sourceName": "DeepMind Blog",
+      "sourceUrl": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "blue",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-techcrunch-ai-aHR0cHM6Ly90ZW",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "subtitle": "TechCrunch AI 实时快讯",
+      "company": "海外媒体",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-27",
+      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+      "bullets": [
+        "信源：TechCrunch AI（实时抓取）",
+        "归类：海外 · 海外媒体",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "TechCrunch AI",
+        "海外媒体"
+      ],
+      "sourceName": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-techcrunch-ai-aHR0cHM6Ly90ZW",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "subtitle": "TechCrunch AI 实时快讯",
+      "company": "Google",
+      "region": "global",
+      "category": "safety",
+      "date": "2026-12-27",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "bullets": [
+        "信源：TechCrunch AI（实时抓取）",
+        "归类：海外 · Google",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "TechCrunch AI",
+        "Google"
+      ],
+      "sourceName": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "blue",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-techcrunch-ai-aHR0cHM6Ly90ZW",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "subtitle": "TechCrunch AI 实时快讯",
+      "company": "海外媒体",
+      "region": "global",
+      "category": "safety",
+      "date": "2026-12-27",
+      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at r…",
+      "bullets": [
+        "信源：TechCrunch AI（实时抓取）",
+        "归类：海外 · 海外媒体",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "TechCrunch AI",
+        "海外媒体"
+      ],
+      "sourceName": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-solidot-ai-aHR0cHM6Ly93d3",
+      "title": "三省堂年度词是被 AI 超越的 Gyurareru",
+      "subtitle": "Solidot 奇客 · AI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "model",
+      "date": "2026-12-27",
+      "summary": "日本辞典出版商三省堂编辑选择的 2026 年年度词是 ギュられる (Gyurareru)，由 shingyuraritī (奇点)和被动语态后缀 -rareru 组合而成，是一个网络俚语动词，意思是因 AI 的进步而被超越、取代或过时。以程序员为例：无论你学多少编程，想把它变成自己的核心竞争力，AI 终究还是会让你失去价值。日本另一家辞典出版商小学馆的年…",
+      "bullets": [
+        "信源：Solidot 奇客 · AI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "Solidot 奇客 · AI",
+        "国内快讯"
+      ],
+      "sourceName": "Solidot 奇客 · AI",
+      "sourceUrl": "https://www.solidot.org/story?sid=86269",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-solidot-ai-aHR0cHM6Ly93d3",
+      "title": "施乐打印机被认为能帮助抵御网络攻击而股价上涨",
+      "subtitle": "Solidot 奇客 · AI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "model",
+      "date": "2026-12-27",
+      "summary": "对 AI 辅助网络攻击的担忧意外推动施乐股价大幅上涨。部分企业高管已要求员工在发生可能的网络故障前，将重要文件打印出来。施乐受打印需求可能回升这一预期影响而股价在 2026 年 12 月 21 日飙升 42.7%。但施乐的股价已经跌至 1 美元以下，因此实际并没有上涨多少。2006 年 12 月，施乐股价约为 44.66 美元；而到 2026 年 12 …",
+      "bullets": [
+        "信源：Solidot 奇客 · AI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "Solidot 奇客 · AI",
+        "国内快讯"
+      ],
+      "sourceName": "Solidot 奇客 · AI",
+      "sourceUrl": "https://www.solidot.org/story?sid=86267",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-sspai-ai-aHR0cHM6Ly9zc3",
+      "title": "派早报：国补带动销售超 2.4 万亿，将优化实施机制",
+      "subtitle": "少数派 · AI 实时快讯",
+      "company": "NVIDIA",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-27",
+      "summary": "国补带动销售超 2.4 万亿，将优化实施机制 黄仁勋称英伟达将成为前沿模型公司 北京移动默认关闭境外来电与短信接收功能 黑客借 AI 攻击银企直联账户，有企业被盗数百万元 央行发布多用途预付卡新规，首次将虚拟卡纳入监管 亚马逊因顾虑合作关系放弃刻画 Sam Altman 电影 看看就行的简讯 少数派的近期动态 你可能错过的好文章 查看全文",
+      "bullets": [
+        "信源：少数派 · AI（实时抓取）",
+        "归类：海外 · NVIDIA",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "少数派 · AI",
+        "NVIDIA"
+      ],
+      "sourceName": "少数派 · AI",
+      "sourceUrl": "https://sspai.com/post/121734",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "emerald",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-sspai-ai-aHR0cHM6Ly9zc3",
+      "title": "都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？",
+      "subtitle": "少数派 · AI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "model",
+      "date": "2026-12-27",
+      "summary": "AI 会变成一个越来越大的乘数；而决定这道乘法最终能把你带向何方的，终究是乘号另一边的那个你自己 查看全文",
+      "bullets": [
+        "信源：少数派 · AI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "少数派 · AI",
+        "国内快讯"
+      ],
+      "sourceName": "少数派 · AI",
+      "sourceUrl": "https://sspai.com/post/121442",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-techcrunch-ai-aHR0cHM6Ly90ZW",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "subtitle": "TechCrunch AI 实时快讯",
+      "company": "海外媒体",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-26",
+      "summary": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five w…",
+      "bullets": [
+        "信源：TechCrunch AI（实时抓取）",
+        "归类：海外 · 海外媒体",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "TechCrunch AI",
+        "海外媒体"
+      ],
+      "sourceName": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-techcrunch-ai-aHR0cHM6Ly90ZW",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "subtitle": "TechCrunch AI 实时快讯",
+      "company": "海外媒体",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-26",
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "bullets": [
+        "信源：TechCrunch AI（实时抓取）",
+        "归类：海外 · 海外媒体",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "TechCrunch AI",
+        "海外媒体"
+      ],
+      "sourceName": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-simon-willison-aHR0cHM6Ly9zaW",
+      "title": "Quoting Sholto Douglas, Anthropic",
+      "subtitle": "Simon Willison 实时快讯",
+      "company": "Anthropic",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-26",
+      "summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our inte…",
+      "bullets": [
+        "信源：Simon Willison（实时抓取）",
+        "归类：海外 · Anthropic",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "Simon Willison",
+        "Anthropic"
+      ],
+      "sourceName": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "terracotta",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
     },
     {
       "id": "live-github-changelog-aHR0cHM6Ly9ibG",
@@ -431,7 +1510,294 @@
       "sourceUrl": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/",
       "featured": false,
       "isLive": true,
-      "visualTheme": "terracotta"
+      "visualTheme": "terracotta",
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
+    },
+    {
+      "id": "live-techcrunch-ai-aHR0cHM6Ly90ZW",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "subtitle": "TechCrunch AI 实时快讯",
+      "company": "海外媒体",
+      "region": "global",
+      "category": "safety",
+      "date": "2026-12-25",
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race towa…",
+      "bullets": [
+        "信源：TechCrunch AI（实时抓取）",
+        "归类：海外 · 海外媒体",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "TechCrunch AI",
+        "海外媒体"
+      ],
+      "sourceName": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-verge-ai-aHR0cHM6Ly93d3",
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "subtitle": "The Verge AI 实时快讯",
+      "company": "NVIDIA",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-25",
+      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. Bu…",
+      "bullets": [
+        "信源：The Verge AI（实时抓取）",
+        "归类：海外 · NVIDIA",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "The Verge AI",
+        "NVIDIA"
+      ],
+      "sourceName": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "emerald",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-simon-willison-aHR0cHM6Ly9zaW",
+      "title": "Pelican brass band Christmas carols",
+      "subtitle": "Simon Willison 实时快讯",
+      "company": "Anthropic",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-25",
+      "summary": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don…",
+      "bullets": [
+        "信源：Simon Willison（实时抓取）",
+        "归类：海外 · Anthropic",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "Simon Willison",
+        "Anthropic"
+      ],
+      "sourceName": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "terracotta",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-techcrunch-ai-aHR0cHM6Ly90ZW",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "subtitle": "TechCrunch AI 实时快讯",
+      "company": "OpenAI",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-24",
+      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship ov…",
+      "bullets": [
+        "信源：TechCrunch AI（实时抓取）",
+        "归类：海外 · OpenAI",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "TechCrunch AI",
+        "OpenAI"
+      ],
+      "sourceName": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "emerald",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-techcrunch-ai-aHR0cHM6Ly90ZW",
+      "title": "Why tech made us feel insane this year",
+      "subtitle": "TechCrunch AI 实时快讯",
+      "company": "海外媒体",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-24",
+      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+      "bullets": [
+        "信源：TechCrunch AI（实时抓取）",
+        "归类：海外 · 海外媒体",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "TechCrunch AI",
+        "海外媒体"
+      ],
+      "sourceName": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-techcrunch-ai-aHR0cHM6Ly90ZW",
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "subtitle": "TechCrunch AI 实时快讯",
+      "company": "Anthropic",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-24",
+      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "bullets": [
+        "信源：TechCrunch AI（实时抓取）",
+        "归类：海外 · Anthropic",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "TechCrunch AI",
+        "Anthropic"
+      ],
+      "sourceName": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "terracotta",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-verge-ai-aHR0cHM6Ly93d3",
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "subtitle": "The Verge AI 实时快讯",
+      "company": "海外媒体",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-24",
+      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it c…",
+      "bullets": [
+        "信源：The Verge AI（实时抓取）",
+        "归类：海外 · 海外媒体",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "The Verge AI",
+        "海外媒体"
+      ],
+      "sourceName": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-verge-ai-aHR0cHM6Ly93d3",
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "subtitle": "The Verge AI 实时快讯",
+      "company": "海外媒体",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-24",
+      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they…",
+      "bullets": [
+        "信源：The Verge AI（实时抓取）",
+        "归类：海外 · 海外媒体",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "The Verge AI",
+        "海外媒体"
+      ],
+      "sourceName": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-verge-ai-aHR0cHM6Ly93d3",
+      "title": "The night sky is not your server farm",
+      "subtitle": "The Verge AI 实时快讯",
+      "company": "海外媒体",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-24",
+      "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not jus…",
+      "bullets": [
+        "信源：The Verge AI（实时抓取）",
+        "归类：海外 · 海外媒体",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "The Verge AI",
+        "海外媒体"
+      ],
+      "sourceName": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-verge-ai-aHR0cHM6Ly93d3",
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "subtitle": "The Verge AI 实时快讯",
+      "company": "OpenAI",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-24",
+      "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had int…",
+      "bullets": [
+        "信源：The Verge AI（实时抓取）",
+        "归类：海外 · OpenAI",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "The Verge AI",
+        "OpenAI"
+      ],
+      "sourceName": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "emerald",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-mit-tr-ai-aHR0cHM6Ly93d3",
+      "title": "AI is giving people an extreme case of future shock",
+      "subtitle": "MIT Tech Review AI 实时快讯",
+      "company": "海外媒体",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-24",
+      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some …",
+      "bullets": [
+        "信源：MIT Tech Review AI（实时抓取）",
+        "归类：海外 · 海外媒体",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "MIT Tech Review AI",
+        "海外媒体"
+      ],
+      "sourceName": "MIT Tech Review AI",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
     },
     {
       "id": "live-github-changelog-aHR0cHM6Ly9ibG",
@@ -456,7 +1822,190 @@
       "sourceUrl": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
       "featured": false,
       "isLive": true,
-      "visualTheme": "indigo"
+      "visualTheme": "indigo",
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
+    },
+    {
+      "id": "live-techcrunch-ai-aHR0cHM6Ly90ZW",
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "subtitle": "TechCrunch AI 实时快讯",
+      "company": "海外媒体",
+      "region": "global",
+      "category": "safety",
+      "date": "2026-12-23",
+      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "bullets": [
+        "信源：TechCrunch AI（实时抓取）",
+        "归类：海外 · 海外媒体",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "TechCrunch AI",
+        "海外媒体"
+      ],
+      "sourceName": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-techcrunch-ai-aHR0cHM6Ly90ZW",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "subtitle": "TechCrunch AI 实时快讯",
+      "company": "Anthropic",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-23",
+      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from ind…",
+      "bullets": [
+        "信源：TechCrunch AI（实时抓取）",
+        "归类：海外 · Anthropic",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "TechCrunch AI",
+        "Anthropic"
+      ],
+      "sourceName": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "terracotta",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-techcrunch-ai-aHR0cHM6Ly90ZW",
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "subtitle": "TechCrunch AI 实时快讯",
+      "company": "海外媒体",
+      "region": "global",
+      "category": "safety",
+      "date": "2026-12-23",
+      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+      "bullets": [
+        "信源：TechCrunch AI（实时抓取）",
+        "归类：海外 · 海外媒体",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "TechCrunch AI",
+        "海外媒体"
+      ],
+      "sourceName": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-techcrunch-ai-aHR0cHM6Ly90ZW",
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "subtitle": "TechCrunch AI 实时快讯",
+      "company": "海外媒体",
+      "region": "global",
+      "category": "safety",
+      "date": "2026-12-23",
+      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+      "bullets": [
+        "信源：TechCrunch AI（实时抓取）",
+        "归类：海外 · 海外媒体",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "TechCrunch AI",
+        "海外媒体"
+      ],
+      "sourceName": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-simon-willison-aHR0cHM6Ly9zaW",
+      "title": "Quoting Boris Cherny",
+      "subtitle": "Simon Willison 实时快讯",
+      "company": "Anthropic",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-23",
+      "summary": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s n…",
+      "bullets": [
+        "信源：Simon Willison（实时抓取）",
+        "归类：海外 · Anthropic",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "Simon Willison",
+        "Anthropic"
+      ],
+      "sourceName": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "terracotta",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-mit-tr-ai-aHR0cHM6Ly93d3",
+      "title": "See the data behind our investigation of deaths at the border",
+      "subtitle": "MIT Tech Review AI 实时快讯",
+      "company": "海外媒体",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-23",
+      "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now,…",
+      "bullets": [
+        "信源：MIT Tech Review AI（实时抓取）",
+        "归类：海外 · 海外媒体",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "MIT Tech Review AI",
+        "海外媒体"
+      ],
+      "sourceName": "MIT Tech Review AI",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-mit-tr-ai-aHR0cHM6Ly93d3",
+      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+      "subtitle": "MIT Tech Review AI 实时快讯",
+      "company": "海外媒体",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-23",
+      "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of th…",
+      "bullets": [
+        "信源：MIT Tech Review AI（实时抓取）",
+        "归类：海外 · 海外媒体",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "MIT Tech Review AI",
+        "海外媒体"
+      ],
+      "sourceName": "MIT Tech Review AI",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
     },
     {
       "id": "live-openai-rss-aHR0cHM6Ly9vcG",
@@ -481,7 +2030,8 @@
       "sourceUrl": "https://openai.com/index/animating-worlds",
       "featured": false,
       "isLive": true,
-      "visualTheme": "slate"
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
     },
     {
       "id": "live-openai-rss-aHR0cHM6Ly9vcG",
@@ -506,7 +2056,216 @@
       "sourceUrl": "https://openai.com/index/surprising-agent-behavior-in-eim1",
       "featured": false,
       "isLive": true,
-      "visualTheme": "emerald"
+      "visualTheme": "emerald",
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
+    },
+    {
+      "id": "live-deepmind-blog-aHR0cHM6Ly9kZW",
+      "title": "Bringing real-time security oversight to AI agents",
+      "subtitle": "DeepMind Blog 实时快讯",
+      "company": "Google",
+      "region": "global",
+      "category": "safety",
+      "date": "2026-12-22",
+      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "bullets": [
+        "信源：DeepMind Blog（实时抓取）",
+        "归类：海外 · Google",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "DeepMind Blog",
+        "Google"
+      ],
+      "sourceName": "DeepMind Blog",
+      "sourceUrl": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "blue",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-techcrunch-ai-aHR0cHM6Ly90ZW",
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "subtitle": "TechCrunch AI 实时快讯",
+      "company": "海外媒体",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-22",
+      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+      "bullets": [
+        "信源：TechCrunch AI（实时抓取）",
+        "归类：海外 · 海外媒体",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "TechCrunch AI",
+        "海外媒体"
+      ],
+      "sourceName": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-techcrunch-ai-aHR0cHM6Ly90ZW",
+      "title": "AI agents are asking questions about their consciousness",
+      "subtitle": "TechCrunch AI 实时快讯",
+      "company": "海外媒体",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-22",
+      "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
+      "bullets": [
+        "信源：TechCrunch AI（实时抓取）",
+        "归类：海外 · 海外媒体",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "TechCrunch AI",
+        "海外媒体"
+      ],
+      "sourceName": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-techcrunch-ai-aHR0cHM6Ly90ZW",
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "subtitle": "TechCrunch AI 实时快讯",
+      "company": "海外媒体",
+      "region": "global",
+      "category": "agent",
+      "date": "2026-12-22",
+      "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+      "bullets": [
+        "信源：TechCrunch AI（实时抓取）",
+        "归类：海外 · 海外媒体",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "TechCrunch AI",
+        "海外媒体"
+      ],
+      "sourceName": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-techcrunch-ai-aHR0cHM6Ly90ZW",
+      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "subtitle": "TechCrunch AI 实时快讯",
+      "company": "海外媒体",
+      "region": "global",
+      "category": "agent",
+      "date": "2026-12-22",
+      "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+      "bullets": [
+        "信源：TechCrunch AI（实时抓取）",
+        "归类：海外 · 海外媒体",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "TechCrunch AI",
+        "海外媒体"
+      ],
+      "sourceName": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-simon-willison-aHR0cHM6Ly9zaW",
+      "title": "datasette-export-database 0.3a3",
+      "subtitle": "Simon Willison 实时快讯",
+      "company": "Anthropic",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-22",
+      "summary": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was …",
+      "bullets": [
+        "信源：Simon Willison（实时抓取）",
+        "归类：海外 · Anthropic",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "Simon Willison",
+        "Anthropic"
+      ],
+      "sourceName": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "terracotta",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-simon-willison-aHR0cHM6Ly9zaW",
+      "title": "llm-anthropic 0.32",
+      "subtitle": "Simon Willison 实时快讯",
+      "company": "Anthropic",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-22",
+      "summary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
+      "bullets": [
+        "信源：Simon Willison（实时抓取）",
+        "归类：海外 · Anthropic",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "Simon Willison",
+        "Anthropic"
+      ],
+      "sourceName": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "terracotta",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-mit-tr-ai-aHR0cHM6Ly93d3",
+      "title": "AI in science: 5 existential questions, answered",
+      "subtitle": "MIT Tech Review AI 实时快讯",
+      "company": "海外媒体",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-22",
+      "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an…",
+      "bullets": [
+        "信源：MIT Tech Review AI（实时抓取）",
+        "归类：海外 · 海外媒体",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "MIT Tech Review AI",
+        "海外媒体"
+      ],
+      "sourceName": "MIT Tech Review AI",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
     },
     {
       "id": "live-openai-rss-aHR0cHM6Ly9vcG",
@@ -531,7 +2290,8 @@
       "sourceUrl": "https://openai.com/index/chatgpt-financial-services-updates",
       "featured": false,
       "isLive": true,
-      "visualTheme": "emerald"
+      "visualTheme": "emerald",
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
     },
     {
       "id": "live-openai-rss-aHR0cHM6Ly9vcG",
@@ -556,7 +2316,8 @@
       "sourceUrl": "https://openai.com/index/openai-safety-cases-update",
       "featured": false,
       "isLive": true,
-      "visualTheme": "emerald"
+      "visualTheme": "emerald",
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
     },
     {
       "id": "live-openai-rss-aHR0cHM6Ly9vcG",
@@ -581,7 +2342,86 @@
       "sourceUrl": "https://openai.com/index/opening-an-openai-office-in-canada",
       "featured": false,
       "isLive": true,
-      "visualTheme": "emerald"
+      "visualTheme": "emerald",
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
+    },
+    {
+      "id": "live-simon-willison-aHR0cHM6Ly9zaW",
+      "title": "Quoting Artificial Analysis",
+      "subtitle": "Simon Willison 实时快讯",
+      "company": "Anthropic",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-21",
+      "summary": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task v…",
+      "bullets": [
+        "信源：Simon Willison（实时抓取）",
+        "归类：海外 · Anthropic",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "Simon Willison",
+        "Anthropic"
+      ],
+      "sourceName": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "terracotta",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-simon-willison-aHR0cHM6Ly9zaW",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "subtitle": "Simon Willison 实时快讯",
+      "company": "Anthropic",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-21",
+      "summary": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but app…",
+      "bullets": [
+        "信源：Simon Willison（实时抓取）",
+        "归类：海外 · Anthropic",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "Simon Willison",
+        "Anthropic"
+      ],
+      "sourceName": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "terracotta",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-mit-tr-ai-aHR0cHM6Ly93d3",
+      "title": "Why biologists sense an AI reckoning ahead",
+      "subtitle": "MIT Tech Review AI 实时快讯",
+      "company": "Anthropic",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-21",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more t…",
+      "bullets": [
+        "信源：MIT Tech Review AI（实时抓取）",
+        "归类：海外 · Anthropic",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "MIT Tech Review AI",
+        "Anthropic"
+      ],
+      "sourceName": "MIT Tech Review AI",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "terracotta",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
     },
     {
       "id": "live-openai-rss-aHR0cHM6Ly9vcG",
@@ -606,7 +2446,8 @@
       "sourceUrl": "https://openai.com/index/voyager",
       "featured": false,
       "isLive": true,
-      "visualTheme": "emerald"
+      "visualTheme": "emerald",
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
     },
     {
       "id": "live-openai-rss-aHR0cHM6Ly9vcG",
@@ -631,7 +2472,8 @@
       "sourceUrl": "https://openai.com/index/gpt-ada-physics",
       "featured": false,
       "isLive": true,
-      "visualTheme": "emerald"
+      "visualTheme": "emerald",
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
     },
     {
       "id": "live-openai-rss-aHR0cHM6Ly9vcG",
@@ -656,7 +2498,8 @@
       "sourceUrl": "https://openai.com/index/next-generation-game-development",
       "featured": false,
       "isLive": true,
-      "visualTheme": "emerald"
+      "visualTheme": "emerald",
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
     },
     {
       "id": "live-openai-rss-aHR0cHM6Ly9vcG",
@@ -681,7 +2524,8 @@
       "sourceUrl": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
       "featured": false,
       "isLive": true,
-      "visualTheme": "emerald"
+      "visualTheme": "emerald",
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
     },
     {
       "id": "live-openai-rss-aHR0cHM6Ly9vcG",
@@ -706,7 +2550,8 @@
       "sourceUrl": "https://openai.com/index/introducing-gpt-6-2-cyber",
       "featured": false,
       "isLive": true,
-      "visualTheme": "emerald"
+      "visualTheme": "emerald",
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
     },
     {
       "id": "live-google-ai-rss-aHR0cHM6Ly9ibG",
@@ -731,7 +2576,8 @@
       "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
       "featured": false,
       "isLive": true,
-      "visualTheme": "blue"
+      "visualTheme": "blue",
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
     },
     {
       "id": "live-github-changelog-aHR0cHM6Ly9ibG",
@@ -756,7 +2602,8 @@
       "sourceUrl": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
       "featured": false,
       "isLive": true,
-      "visualTheme": "terracotta"
+      "visualTheme": "terracotta",
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
     },
     {
       "id": "live-github-changelog-aHR0cHM6Ly9ibG",
@@ -781,7 +2628,8 @@
       "sourceUrl": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/",
       "featured": false,
       "isLive": true,
-      "visualTheme": "emerald"
+      "visualTheme": "emerald",
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
     },
     {
       "id": "live-hf-blog-rss-aHR0cHM6Ly9odW",
@@ -806,7 +2654,8 @@
       "sourceUrl": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
       "featured": false,
       "isLive": true,
-      "visualTheme": "slate"
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
     },
     {
       "id": "live-hf-blog-rss-aHR0cHM6Ly9odW",
@@ -831,7 +2680,34 @@
       "sourceUrl": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
       "featured": false,
       "isLive": true,
-      "visualTheme": "slate"
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
+    },
+    {
+      "id": "live-simon-willison-aHR0cHM6Ly9zaW",
+      "title": "Quoting Maciej Cegłowski",
+      "subtitle": "Simon Willison 实时快讯",
+      "company": "AI 观察",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-19",
+      "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged …",
+      "bullets": [
+        "信源：Simon Willison（实时抓取）",
+        "归类：海外 · AI 观察",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "Simon Willison",
+        "AI 观察"
+      ],
+      "sourceName": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
     },
     {
       "id": "live-openai-rss-aHR0cHM6Ly9vcG",
@@ -856,7 +2732,8 @@
       "sourceUrl": "https://openai.com/index/human-oversight-of-ai-research",
       "featured": false,
       "isLive": true,
-      "visualTheme": "emerald"
+      "visualTheme": "emerald",
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
     },
     {
       "id": "live-openai-rss-aHR0cHM6Ly9vcG",
@@ -881,7 +2758,8 @@
       "sourceUrl": "https://openai.com/index/how-we-built-intelligent-ui",
       "featured": false,
       "isLive": true,
-      "visualTheme": "emerald"
+      "visualTheme": "emerald",
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
     },
     {
       "id": "live-openai-rss-aHR0cHM6Ly9vcG",
@@ -906,7 +2784,8 @@
       "sourceUrl": "https://openai.com/index/introducing-gpt-live-1-2",
       "featured": false,
       "isLive": true,
-      "visualTheme": "emerald"
+      "visualTheme": "emerald",
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
     },
     {
       "id": "live-openai-rss-aHR0cHM6Ly9vcG",
@@ -931,7 +2810,8 @@
       "sourceUrl": "https://openai.com/business/customer-stories/qodo",
       "featured": false,
       "isLive": true,
-      "visualTheme": "emerald"
+      "visualTheme": "emerald",
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
     },
     {
       "id": "live-openai-rss-aHR0cHM6Ly9vcG",
@@ -956,7 +2836,8 @@
       "sourceUrl": "https://openai.com/index/market-beyond-your-means",
       "featured": false,
       "isLive": true,
-      "visualTheme": "emerald"
+      "visualTheme": "emerald",
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
     },
     {
       "id": "live-openai-rss-aHR0cHM6Ly9vcG",
@@ -981,7 +2862,8 @@
       "sourceUrl": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
       "featured": false,
       "isLive": true,
-      "visualTheme": "emerald"
+      "visualTheme": "emerald",
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
     },
     {
       "id": "live-openai-rss-aHR0cHM6Ly9vcG",
@@ -1006,7 +2888,8 @@
       "sourceUrl": "https://openai.com/index/faster-inference-with-etched",
       "featured": false,
       "isLive": true,
-      "visualTheme": "emerald"
+      "visualTheme": "emerald",
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
     },
     {
       "id": "live-google-ai-rss-aHR0cHM6Ly9ibG",
@@ -1031,7 +2914,8 @@
       "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
       "featured": false,
       "isLive": true,
-      "visualTheme": "blue"
+      "visualTheme": "blue",
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
     },
     {
       "id": "live-hf-blog-rss-aHR0cHM6Ly9odW",
@@ -1056,7 +2940,60 @@
       "sourceUrl": "https://huggingface.co/blog/qwen4-harness-adapters",
       "featured": false,
       "isLive": true,
-      "visualTheme": "slate"
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
+    },
+    {
+      "id": "live-mit-tr-ai-aHR0cHM6Ly93d3",
+      "title": "These 10 charts show what changed in AI in 2026",
+      "subtitle": "MIT Tech Review AI 实时快讯",
+      "company": "海外媒体",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-17",
+      "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve i…",
+      "bullets": [
+        "信源：MIT Tech Review AI（实时抓取）",
+        "归类：海外 · 海外媒体",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "MIT Tech Review AI",
+        "海外媒体"
+      ],
+      "sourceName": "MIT Tech Review AI",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-nvidia-blog-aHR0cHM6Ly9ibG",
+      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+      "subtitle": "NVIDIA Blog 实时快讯",
+      "company": "NVIDIA",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-17",
+      "summary": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are co…",
+      "bullets": [
+        "信源：NVIDIA Blog（实时抓取）",
+        "归类：海外 · NVIDIA",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "NVIDIA Blog",
+        "NVIDIA"
+      ],
+      "sourceName": "NVIDIA Blog",
+      "sourceUrl": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
     },
     {
       "id": "live-openai-rss-aHR0cHM6Ly9vcG",
@@ -1081,7 +3018,8 @@
       "sourceUrl": "https://openai.com/index/global-post-election-report",
       "featured": false,
       "isLive": true,
-      "visualTheme": "emerald"
+      "visualTheme": "emerald",
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
     },
     {
       "id": "live-openai-rss-aHR0cHM6Ly9vcG",
@@ -1106,7 +3044,8 @@
       "sourceUrl": "https://openai.com/business/customer-stories/perfectted",
       "featured": false,
       "isLive": true,
-      "visualTheme": "emerald"
+      "visualTheme": "emerald",
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
     },
     {
       "id": "live-google-ai-rss-aHR0cHM6Ly9ibG",
@@ -1131,7 +3070,8 @@
       "sourceUrl": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
       "featured": false,
       "isLive": true,
-      "visualTheme": "slate"
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
     },
     {
       "id": "live-google-ai-rss-aHR0cHM6Ly9ibG",
@@ -1156,7 +3096,8 @@
       "sourceUrl": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
       "featured": false,
       "isLive": true,
-      "visualTheme": "blue"
+      "visualTheme": "blue",
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
     },
     {
       "id": "live-google-ai-rss-aHR0cHM6Ly9ibG",
@@ -1181,7 +3122,8 @@
       "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
       "featured": false,
       "isLive": true,
-      "visualTheme": "slate"
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
     },
     {
       "id": "live-hf-blog-rss-aHR0cHM6Ly9odW",
@@ -1206,7 +3148,8 @@
       "sourceUrl": "https://huggingface.co/blog/allenai/molmo3-vllm",
       "featured": false,
       "isLive": true,
-      "visualTheme": "slate"
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
     },
     {
       "id": "live-hf-blog-rss-aHR0cHM6Ly9odW",
@@ -1231,7 +3174,8 @@
       "sourceUrl": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
       "featured": false,
       "isLive": true,
-      "visualTheme": "slate"
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
     },
     {
       "id": "live-hf-blog-rss-aHR0cHM6Ly9odW",
@@ -1256,7 +3200,8 @@
       "sourceUrl": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
       "featured": false,
       "isLive": true,
-      "visualTheme": "slate"
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
     },
     {
       "id": "live-hf-blog-rss-aHR0cHM6Ly9odW",
@@ -1281,7 +3226,190 @@
       "sourceUrl": "https://huggingface.co/blog/smolswarm",
       "featured": false,
       "isLive": true,
-      "visualTheme": "slate"
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
+    },
+    {
+      "id": "live-openai-rss-aHR0cHM6Ly9vcG",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "subtitle": "OpenAI News 实时快讯",
+      "company": "OpenAI",
+      "region": "global",
+      "category": "safety",
+      "date": "2026-12-16",
+      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+      "bullets": [
+        "信源：OpenAI News（实时抓取）",
+        "归类：海外 · OpenAI",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "OpenAI News",
+        "OpenAI"
+      ],
+      "sourceName": "OpenAI News",
+      "sourceUrl": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-hf-blog-rss-aHR0cHM6Ly9odW",
+      "title": "Hugging Face Memo Series",
+      "subtitle": "Hugging Face Blog 实时快讯",
+      "company": "Hugging Face",
+      "region": "global",
+      "category": "opensource",
+      "date": "2026-12-16",
+      "summary": "来自 Hugging Face Blog 的最新联网抓取动态。",
+      "bullets": [
+        "信源：Hugging Face Blog（实时抓取）",
+        "归类：海外 · Hugging Face",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "Hugging Face Blog",
+        "Hugging Face"
+      ],
+      "sourceName": "Hugging Face Blog",
+      "sourceUrl": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-hf-blog-rss-aHR0cHM6Ly9odW",
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "subtitle": "Hugging Face Blog 实时快讯",
+      "company": "Hugging Face",
+      "region": "global",
+      "category": "opensource",
+      "date": "2026-12-16",
+      "summary": "来自 Hugging Face Blog 的最新联网抓取动态。",
+      "bullets": [
+        "信源：Hugging Face Blog（实时抓取）",
+        "归类：海外 · Hugging Face",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "Hugging Face Blog",
+        "Hugging Face"
+      ],
+      "sourceName": "Hugging Face Blog",
+      "sourceUrl": "https://huggingface.co/blog/tokenizers-v1-release",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-deepmind-blog-aHR0cHM6Ly9kZW",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "subtitle": "DeepMind Blog 实时快讯",
+      "company": "Google",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-16",
+      "summary": "来自 DeepMind Blog 的最新联网抓取动态。",
+      "bullets": [
+        "信源：DeepMind Blog（实时抓取）",
+        "归类：海外 · Google",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "DeepMind Blog",
+        "Google"
+      ],
+      "sourceName": "DeepMind Blog",
+      "sourceUrl": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "blue",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-mit-tr-ai-aHR0cHM6Ly93d3",
+      "title": "Bots have taken over the internet. The data confirms it",
+      "subtitle": "MIT Tech Review AI 实时快讯",
+      "company": "海外媒体",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-16",
+      "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headlin…",
+      "bullets": [
+        "信源：MIT Tech Review AI（实时抓取）",
+        "归类：海外 · 海外媒体",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "MIT Tech Review AI",
+        "海外媒体"
+      ],
+      "sourceName": "MIT Tech Review AI",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-mit-tr-ai-aHR0cHM6Ly93d3",
+      "title": "Modernizing enterprise infrastructure for AI",
+      "subtitle": "MIT Tech Review AI 实时快讯",
+      "company": "海外媒体",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-16",
+      "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. Bu…",
+      "bullets": [
+        "信源：MIT Tech Review AI（实时抓取）",
+        "归类：海外 · 海外媒体",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "MIT Tech Review AI",
+        "海外媒体"
+      ],
+      "sourceName": "MIT Tech Review AI",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-mit-tr-ai-aHR0cHM6Ly93d3",
+      "title": "Making data security an advantage in the AI era",
+      "subtitle": "MIT Tech Review AI 实时快讯",
+      "company": "海外媒体",
+      "region": "global",
+      "category": "safety",
+      "date": "2026-12-16",
+      "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to …",
+      "bullets": [
+        "信源：MIT Tech Review AI（实时抓取）",
+        "归类：海外 · 海外媒体",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "MIT Tech Review AI",
+        "海外媒体"
+      ],
+      "sourceName": "MIT Tech Review AI",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
     },
     {
       "id": "live-openai-rss-aHR0cHM6Ly9vcG",
@@ -1306,7 +3434,8 @@
       "sourceUrl": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
       "featured": false,
       "isLive": true,
-      "visualTheme": "emerald"
+      "visualTheme": "emerald",
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
     },
     {
       "id": "live-google-ai-rss-aHR0cHM6Ly9ibG",
@@ -1331,10 +3460,2051 @@
       "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "featured": false,
       "isLive": true,
-      "visualTheme": "blue"
+      "visualTheme": "blue",
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
+    },
+    {
+      "id": "live-openai-rss-aHR0cHM6Ly9vcG",
+      "title": "The judgement bubble",
+      "subtitle": "OpenAI News 实时快讯",
+      "company": "OpenAI",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-15",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "bullets": [
+        "信源：OpenAI News（实时抓取）",
+        "归类：海外 · OpenAI",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "OpenAI News",
+        "OpenAI"
+      ],
+      "sourceName": "OpenAI News",
+      "sourceUrl": "https://openai.com/index/the-judgement-bubble",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-openai-rss-aHR0cHM6Ly9vcG",
+      "title": "Dynamic Weird Machine Programming",
+      "subtitle": "OpenAI News 实时快讯",
+      "company": "OpenAI",
+      "region": "global",
+      "category": "safety",
+      "date": "2026-12-15",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "bullets": [
+        "信源：OpenAI News（实时抓取）",
+        "归类：海外 · OpenAI",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "OpenAI News",
+        "OpenAI"
+      ],
+      "sourceName": "OpenAI News",
+      "sourceUrl": "https://openai.com/index/dynamic-weird-machine-programming",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "emerald",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-openai-rss-aHR0cHM6Ly9vcG",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "subtitle": "OpenAI News 实时快讯",
+      "company": "OpenAI",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-15",
+      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "bullets": [
+        "信源：OpenAI News（实时抓取）",
+        "归类：海外 · OpenAI",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "OpenAI News",
+        "OpenAI"
+      ],
+      "sourceName": "OpenAI News",
+      "sourceUrl": "https://openai.com/index/enterprise-ai-in-2027",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-openai-rss-aHR0cHM6Ly9vcG",
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "subtitle": "OpenAI News 实时快讯",
+      "company": "OpenAI",
+      "region": "global",
+      "category": "agent",
+      "date": "2026-12-15",
+      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+      "bullets": [
+        "信源：OpenAI News（实时抓取）",
+        "归类：海外 · OpenAI",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "OpenAI News",
+        "OpenAI"
+      ],
+      "sourceName": "OpenAI News",
+      "sourceUrl": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "emerald",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-google-ai-rss-aHR0cHM6Ly9ibG",
+      "title": "A more helpful creative agent in Google Flow",
+      "subtitle": "Google AI Blog 实时快讯",
+      "company": "Google",
+      "region": "global",
+      "category": "agent",
+      "date": "2026-12-15",
+      "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+      "bullets": [
+        "信源：Google AI Blog（实时抓取）",
+        "归类：海外 · Google",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "Google AI Blog",
+        "Google"
+      ],
+      "sourceName": "Google AI Blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "blue",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-google-ai-rss-aHR0cHM6Ly9ibG",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "subtitle": "Google AI Blog 实时快讯",
+      "company": "Google",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-15",
+      "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+      "bullets": [
+        "信源：Google AI Blog（实时抓取）",
+        "归类：海外 · Google",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "Google AI Blog",
+        "Google"
+      ],
+      "sourceName": "Google AI Blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "blue",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-google-ai-rss-aHR0cHM6Ly9ibG",
+      "title": "How scientists really use AI, according to new data",
+      "subtitle": "Google AI Blog 实时快讯",
+      "company": "Google",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-15",
+      "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
+      "bullets": [
+        "信源：Google AI Blog（实时抓取）",
+        "归类：海外 · Google",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "Google AI Blog",
+        "Google"
+      ],
+      "sourceName": "Google AI Blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "blue",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-google-ai-rss-aHR0cHM6Ly9ibG",
+      "title": "3 things we learned from 60 million AI interactions",
+      "subtitle": "Google AI Blog 实时快讯",
+      "company": "Google",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-15",
+      "summary": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
+      "bullets": [
+        "信源：Google AI Blog（实时抓取）",
+        "归类：海外 · Google",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "Google AI Blog",
+        "Google"
+      ],
+      "sourceName": "Google AI Blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-hf-blog-rss-aHR0cHM6Ly9odW",
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "subtitle": "Hugging Face Blog 实时快讯",
+      "company": "Hugging Face",
+      "region": "global",
+      "category": "opensource",
+      "date": "2026-12-15",
+      "summary": "来自 Hugging Face Blog 的最新联网抓取动态。",
+      "bullets": [
+        "信源：Hugging Face Blog（实时抓取）",
+        "归类：海外 · Hugging Face",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "Hugging Face Blog",
+        "Hugging Face"
+      ],
+      "sourceName": "Hugging Face Blog",
+      "sourceUrl": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-hf-blog-rss-aHR0cHM6Ly9odW",
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "subtitle": "Hugging Face Blog 实时快讯",
+      "company": "Hugging Face",
+      "region": "global",
+      "category": "opensource",
+      "date": "2026-12-15",
+      "summary": "来自 Hugging Face Blog 的最新联网抓取动态。",
+      "bullets": [
+        "信源：Hugging Face Blog（实时抓取）",
+        "归类：海外 · Hugging Face",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "Hugging Face Blog",
+        "Hugging Face"
+      ],
+      "sourceName": "Hugging Face Blog",
+      "sourceUrl": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-hf-blog-rss-aHR0cHM6Ly9odW",
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "subtitle": "Hugging Face Blog 实时快讯",
+      "company": "Hugging Face",
+      "region": "global",
+      "category": "opensource",
+      "date": "2026-12-15",
+      "summary": "来自 Hugging Face Blog 的最新联网抓取动态。",
+      "bullets": [
+        "信源：Hugging Face Blog（实时抓取）",
+        "归类：海外 · Hugging Face",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "Hugging Face Blog",
+        "Hugging Face"
+      ],
+      "sourceName": "Hugging Face Blog",
+      "sourceUrl": "https://huggingface.co/blog/diffusersjs",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-hf-blog-rss-aHR0cHM6Ly9odW",
+      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "subtitle": "Hugging Face Blog 实时快讯",
+      "company": "Hugging Face",
+      "region": "global",
+      "category": "opensource",
+      "date": "2026-12-15",
+      "summary": "来自 Hugging Face Blog 的最新联网抓取动态。",
+      "bullets": [
+        "信源：Hugging Face Blog（实时抓取）",
+        "归类：海外 · Hugging Face",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "Hugging Face Blog",
+        "Hugging Face"
+      ],
+      "sourceName": "Hugging Face Blog",
+      "sourceUrl": "https://huggingface.co/blog/phonon-small",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-deepmind-blog-aHR0cHM6Ly9kZW",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "subtitle": "DeepMind Blog 实时快讯",
+      "company": "Google",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-15",
+      "summary": "来自 DeepMind Blog 的最新联网抓取动态。",
+      "bullets": [
+        "信源：DeepMind Blog（实时抓取）",
+        "归类：海外 · Google",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "DeepMind Blog",
+        "Google"
+      ],
+      "sourceName": "DeepMind Blog",
+      "sourceUrl": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "blue",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-deepmind-blog-aHR0cHM6Ly9kZW",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "subtitle": "DeepMind Blog 实时快讯",
+      "company": "Google",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-15",
+      "summary": "来自 DeepMind Blog 的最新联网抓取动态。",
+      "bullets": [
+        "信源：DeepMind Blog（实时抓取）",
+        "归类：海外 · Google",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "DeepMind Blog",
+        "Google"
+      ],
+      "sourceName": "DeepMind Blog",
+      "sourceUrl": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "blue",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-mit-tr-ai-aHR0cHM6Ly93d3",
+      "title": "AI taught robots to think. Now they need to learn to move.",
+      "subtitle": "MIT Tech Review AI 实时快讯",
+      "company": "海外媒体",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-15",
+      "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing …",
+      "bullets": [
+        "信源：MIT Tech Review AI（实时抓取）",
+        "归类：海外 · 海外媒体",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "MIT Tech Review AI",
+        "海外媒体"
+      ],
+      "sourceName": "MIT Tech Review AI",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-nvidia-blog-aHR0cHM6Ly9ibG",
+      "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+      "subtitle": "NVIDIA Blog 实时快讯",
+      "company": "NVIDIA",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-14",
+      "summary": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized A…",
+      "bullets": [
+        "信源：NVIDIA Blog（实时抓取）",
+        "归类：海外 · NVIDIA",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "NVIDIA Blog",
+        "NVIDIA"
+      ],
+      "sourceName": "NVIDIA Blog",
+      "sourceUrl": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-hf-blog-rss-aHR0cHM6Ly9odW",
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "subtitle": "Hugging Face Blog 实时快讯",
+      "company": "Hugging Face",
+      "region": "global",
+      "category": "opensource",
+      "date": "2026-12-11",
+      "summary": "来自 Hugging Face Blog 的最新联网抓取动态。",
+      "bullets": [
+        "信源：Hugging Face Blog（实时抓取）",
+        "归类：海外 · Hugging Face",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "Hugging Face Blog",
+        "Hugging Face"
+      ],
+      "sourceName": "Hugging Face Blog",
+      "sourceUrl": "https://huggingface.co/blog/training-swarms-part-2",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-hf-blog-rss-aHR0cHM6Ly9odW",
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "subtitle": "Hugging Face Blog 实时快讯",
+      "company": "Hugging Face",
+      "region": "global",
+      "category": "opensource",
+      "date": "2026-12-11",
+      "summary": "来自 Hugging Face Blog 的最新联网抓取动态。",
+      "bullets": [
+        "信源：Hugging Face Blog（实时抓取）",
+        "归类：海外 · Hugging Face",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "Hugging Face Blog",
+        "Hugging Face"
+      ],
+      "sourceName": "Hugging Face Blog",
+      "sourceUrl": "https://huggingface.co/blog/hf-s3ream",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-deepmind-blog-aHR0cHM6Ly9kZW",
+      "title": "Easing power grid congestion",
+      "subtitle": "DeepMind Blog 实时快讯",
+      "company": "Google",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-11",
+      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+      "bullets": [
+        "信源：DeepMind Blog（实时抓取）",
+        "归类：海外 · Google",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "DeepMind Blog",
+        "Google"
+      ],
+      "sourceName": "DeepMind Blog",
+      "sourceUrl": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-google-ai-rss-aHR0cHM6Ly9ibG",
+      "title": "New updates to SynthID Detector",
+      "subtitle": "Google AI Blog 实时快讯",
+      "company": "Google",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-10",
+      "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+      "bullets": [
+        "信源：Google AI Blog（实时抓取）",
+        "归类：海外 · Google",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "Google AI Blog",
+        "Google"
+      ],
+      "sourceName": "Google AI Blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "blue",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-google-ai-rss-aHR0cHM6Ly9ibG",
+      "title": "Playground is expanding to more countries and languages around the world.",
+      "subtitle": "Google AI Blog 实时快讯",
+      "company": "Google",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-10",
+      "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
+      "bullets": [
+        "信源：Google AI Blog（实时抓取）",
+        "归类：海外 · Google",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "Google AI Blog",
+        "Google"
+      ],
+      "sourceName": "Google AI Blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "blue",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-google-ai-rss-aHR0cHM6Ly9ibG",
+      "title": "Search Live adds new visual responses for your voice conversations.",
+      "subtitle": "Google AI Blog 实时快讯",
+      "company": "Google",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-10",
+      "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
+      "bullets": [
+        "信源：Google AI Blog（实时抓取）",
+        "归类：海外 · Google",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "Google AI Blog",
+        "Google"
+      ],
+      "sourceName": "Google AI Blog",
+      "sourceUrl": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "blue",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-google-ai-rss-aHR0cHM6Ly9ibG",
+      "title": "Our work with the Farm Bureau to support U.S. farmers",
+      "subtitle": "Google AI Blog 实时快讯",
+      "company": "Google",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-10",
+      "summary": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
+      "bullets": [
+        "信源：Google AI Blog（实时抓取）",
+        "归类：海外 · Google",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "Google AI Blog",
+        "Google"
+      ],
+      "sourceName": "Google AI Blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-hf-blog-rss-aHR0cHM6Ly9odW",
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "subtitle": "Hugging Face Blog 实时快讯",
+      "company": "Hugging Face",
+      "region": "global",
+      "category": "opensource",
+      "date": "2026-12-10",
+      "summary": "来自 Hugging Face Blog 的最新联网抓取动态。",
+      "bullets": [
+        "信源：Hugging Face Blog（实时抓取）",
+        "归类：海外 · Hugging Face",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "Hugging Face Blog",
+        "Hugging Face"
+      ],
+      "sourceName": "Hugging Face Blog",
+      "sourceUrl": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-hf-blog-rss-aHR0cHM6Ly9odW",
+      "title": "Phonon TTS now speaks 15 languages",
+      "subtitle": "Hugging Face Blog 实时快讯",
+      "company": "Hugging Face",
+      "region": "global",
+      "category": "opensource",
+      "date": "2026-12-10",
+      "summary": "来自 Hugging Face Blog 的最新联网抓取动态。",
+      "bullets": [
+        "信源：Hugging Face Blog（实时抓取）",
+        "归类：海外 · Hugging Face",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "Hugging Face Blog",
+        "Hugging Face"
+      ],
+      "sourceName": "Hugging Face Blog",
+      "sourceUrl": "https://huggingface.co/blog/phonon-15-languages",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-hf-blog-rss-aHR0cHM6Ly9odW",
+      "title": "Accelerating Color’s beta development with open models",
+      "subtitle": "Hugging Face Blog 实时快讯",
+      "company": "Hugging Face",
+      "region": "global",
+      "category": "opensource",
+      "date": "2026-12-10",
+      "summary": "来自 Hugging Face Blog 的最新联网抓取动态。",
+      "bullets": [
+        "信源：Hugging Face Blog（实时抓取）",
+        "归类：海外 · Hugging Face",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "Hugging Face Blog",
+        "Hugging Face"
+      ],
+      "sourceName": "Hugging Face Blog",
+      "sourceUrl": "https://huggingface.co/blog/color-speech",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-hf-blog-rss-aHR0cHM6Ly9odW",
+      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "subtitle": "Hugging Face Blog 实时快讯",
+      "company": "Hugging Face",
+      "region": "global",
+      "category": "opensource",
+      "date": "2026-12-10",
+      "summary": "来自 Hugging Face Blog 的最新联网抓取动态。",
+      "bullets": [
+        "信源：Hugging Face Blog（实时抓取）",
+        "归类：海外 · Hugging Face",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "Hugging Face Blog",
+        "Hugging Face"
+      ],
+      "sourceName": "Hugging Face Blog",
+      "sourceUrl": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-deepmind-blog-aHR0cHM6Ly9kZW",
+      "title": "Accurate, robust transcription for real-world audio",
+      "subtitle": "DeepMind Blog 实时快讯",
+      "company": "Google",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-10",
+      "summary": "来自 DeepMind Blog 的最新联网抓取动态。",
+      "bullets": [
+        "信源：DeepMind Blog（实时抓取）",
+        "归类：海外 · Google",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "DeepMind Blog",
+        "Google"
+      ],
+      "sourceName": "DeepMind Blog",
+      "sourceUrl": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "blue",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-deepmind-blog-aHR0cHM6Ly9kZW",
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "subtitle": "DeepMind Blog 实时快讯",
+      "company": "Google",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-10",
+      "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+      "bullets": [
+        "信源：DeepMind Blog（实时抓取）",
+        "归类：海外 · Google",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "DeepMind Blog",
+        "Google"
+      ],
+      "sourceName": "DeepMind Blog",
+      "sourceUrl": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-google-ai-rss-aHR0cHM6Ly9ibG",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "subtitle": "Google AI Blog 实时快讯",
+      "company": "Google",
+      "region": "global",
+      "category": "agent",
+      "date": "2026-12-09",
+      "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+      "bullets": [
+        "信源：Google AI Blog（实时抓取）",
+        "归类：海外 · Google",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "Google AI Blog",
+        "Google"
+      ],
+      "sourceName": "Google AI Blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "blue",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-google-ai-rss-aHR0cHM6Ly9ibG",
+      "title": "We’re co-designing an AI research assistant for policymakers.",
+      "subtitle": "Google AI Blog 实时快讯",
+      "company": "Google",
+      "region": "global",
+      "category": "safety",
+      "date": "2026-12-09",
+      "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
+      "bullets": [
+        "信源：Google AI Blog（实时抓取）",
+        "归类：海外 · Google",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "Google AI Blog",
+        "Google"
+      ],
+      "sourceName": "Google AI Blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "blue",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-hf-blog-rss-aHR0cHM6Ly9odW",
+      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "subtitle": "Hugging Face Blog 实时快讯",
+      "company": "NVIDIA",
+      "region": "global",
+      "category": "opensource",
+      "date": "2026-12-09",
+      "summary": "来自 Hugging Face Blog 的最新联网抓取动态。",
+      "bullets": [
+        "信源：Hugging Face Blog（实时抓取）",
+        "归类：海外 · NVIDIA",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "Hugging Face Blog",
+        "NVIDIA"
+      ],
+      "sourceName": "Hugging Face Blog",
+      "sourceUrl": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "emerald",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-hf-blog-rss-aHR0cHM6Ly9odW",
+      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+      "subtitle": "Hugging Face Blog 实时快讯",
+      "company": "Hugging Face",
+      "region": "global",
+      "category": "opensource",
+      "date": "2026-12-09",
+      "summary": "来自 Hugging Face Blog 的最新联网抓取动态。",
+      "bullets": [
+        "信源：Hugging Face Blog（实时抓取）",
+        "归类：海外 · Hugging Face",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "Hugging Face Blog",
+        "Hugging Face"
+      ],
+      "sourceName": "Hugging Face Blog",
+      "sourceUrl": "https://huggingface.co/blog/recall-eval",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-google-ai-rss-aHR0cHM6Ly9ibG",
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "subtitle": "Google AI Blog 实时快讯",
+      "company": "Google",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-08",
+      "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+      "bullets": [
+        "信源：Google AI Blog（实时抓取）",
+        "归类：海外 · Google",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "Google AI Blog",
+        "Google"
+      ],
+      "sourceName": "Google AI Blog",
+      "sourceUrl": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "blue",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-google-ai-rss-aHR0cHM6Ly9ibG",
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "subtitle": "Google AI Blog 实时快讯",
+      "company": "Google",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-08",
+      "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+      "bullets": [
+        "信源：Google AI Blog（实时抓取）",
+        "归类：海外 · Google",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "Google AI Blog",
+        "Google"
+      ],
+      "sourceName": "Google AI Blog",
+      "sourceUrl": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "blue",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-hf-blog-rss-aHR0cHM6Ly9odW",
+      "title": "Post-quantum SSH on the Hub",
+      "subtitle": "Hugging Face Blog 实时快讯",
+      "company": "Hugging Face",
+      "region": "global",
+      "category": "opensource",
+      "date": "2026-12-08",
+      "summary": "来自 Hugging Face Blog 的最新联网抓取动态。",
+      "bullets": [
+        "信源：Hugging Face Blog（实时抓取）",
+        "归类：海外 · Hugging Face",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "Hugging Face Blog",
+        "Hugging Face"
+      ],
+      "sourceName": "Hugging Face Blog",
+      "sourceUrl": "https://huggingface.co/blog/ssh-post-quantum",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-deepmind-blog-aHR0cHM6Ly9kZW",
+      "title": "Introducing Gemini Helium",
+      "subtitle": "DeepMind Blog 实时快讯",
+      "company": "Google",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-08",
+      "summary": "来自 DeepMind Blog 的最新联网抓取动态。",
+      "bullets": [
+        "信源：DeepMind Blog（实时抓取）",
+        "归类：海外 · Google",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "DeepMind Blog",
+        "Google"
+      ],
+      "sourceName": "DeepMind Blog",
+      "sourceUrl": "https://deepmind.google/blog/introducing-gemini-helium/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "blue",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-deepmind-blog-aHR0cHM6Ly9kZW",
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "subtitle": "DeepMind Blog 实时快讯",
+      "company": "Google",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-08",
+      "summary": "来自 DeepMind Blog 的最新联网抓取动态。",
+      "bullets": [
+        "信源：DeepMind Blog（实时抓取）",
+        "归类：海外 · Google",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "DeepMind Blog",
+        "Google"
+      ],
+      "sourceName": "DeepMind Blog",
+      "sourceUrl": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "blue",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-nvidia-blog-aHR0cHM6Ly9ibG",
+      "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+      "subtitle": "NVIDIA Blog 实时快讯",
+      "company": "NVIDIA",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-08",
+      "summary": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVID…",
+      "bullets": [
+        "信源：NVIDIA Blog（实时抓取）",
+        "归类：海外 · NVIDIA",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "NVIDIA Blog",
+        "NVIDIA"
+      ],
+      "sourceName": "NVIDIA Blog",
+      "sourceUrl": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "emerald",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-google-ai-rss-aHR0cHM6Ly9ibG",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "subtitle": "Google AI Blog 实时快讯",
+      "company": "Google",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-07",
+      "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+      "bullets": [
+        "信源：Google AI Blog（实时抓取）",
+        "归类：海外 · Google",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "Google AI Blog",
+        "Google"
+      ],
+      "sourceName": "Google AI Blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "blue",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-hf-blog-rss-aHR0cHM6Ly9odW",
+      "title": "Harness Adapters for All, Now!",
+      "subtitle": "Hugging Face Blog 实时快讯",
+      "company": "Hugging Face",
+      "region": "global",
+      "category": "opensource",
+      "date": "2026-12-07",
+      "summary": "来自 Hugging Face Blog 的最新联网抓取动态。",
+      "bullets": [
+        "信源：Hugging Face Blog（实时抓取）",
+        "归类：海外 · Hugging Face",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "Hugging Face Blog",
+        "Hugging Face"
+      ],
+      "sourceName": "Hugging Face Blog",
+      "sourceUrl": "https://huggingface.co/blog/harness-adapters-for-all",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-nvidia-blog-aHR0cHM6Ly9ibG",
+      "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+      "subtitle": "NVIDIA Blog 实时快讯",
+      "company": "NVIDIA",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-07",
+      "summary": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first …",
+      "bullets": [
+        "信源：NVIDIA Blog（实时抓取）",
+        "归类：海外 · NVIDIA",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "NVIDIA Blog",
+        "NVIDIA"
+      ],
+      "sourceName": "NVIDIA Blog",
+      "sourceUrl": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "emerald",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-nvidia-blog-aHR0cHM6Ly9ibG",
+      "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+      "subtitle": "NVIDIA Blog 实时快讯",
+      "company": "NVIDIA",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-07",
+      "summary": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping rese…",
+      "bullets": [
+        "信源：NVIDIA Blog（实时抓取）",
+        "归类：海外 · NVIDIA",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "NVIDIA Blog",
+        "NVIDIA"
+      ],
+      "sourceName": "NVIDIA Blog",
+      "sourceUrl": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "emerald",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-hf-blog-rss-aHR0cHM6Ly9odW",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "subtitle": "Hugging Face Blog 实时快讯",
+      "company": "阿里 Qwen",
+      "region": "china",
+      "category": "opensource",
+      "date": "2026-12-04",
+      "summary": "来自 Hugging Face Blog 的最新联网抓取动态。",
+      "bullets": [
+        "信源：Hugging Face Blog（实时抓取）",
+        "归类：国内 · 阿里 Qwen",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "Hugging Face Blog",
+        "阿里 Qwen"
+      ],
+      "sourceName": "Hugging Face Blog",
+      "sourceUrl": "https://huggingface.co/blog/qwen4",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-nvidia-blog-aHR0cHM6Ly9ibG",
+      "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+      "subtitle": "NVIDIA Blog 实时快讯",
+      "company": "NVIDIA",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-03",
+      "summary": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to DPUs, N…",
+      "bullets": [
+        "信源：NVIDIA Blog（实时抓取）",
+        "归类：海外 · NVIDIA",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "NVIDIA Blog",
+        "NVIDIA"
+      ],
+      "sourceName": "NVIDIA Blog",
+      "sourceUrl": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "emerald",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-nvidia-blog-aHR0cHM6Ly9ibG",
+      "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+      "subtitle": "NVIDIA Blog 实时快讯",
+      "company": "NVIDIA",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-03",
+      "summary": "The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off.…",
+      "bullets": [
+        "信源：NVIDIA Blog（实时抓取）",
+        "归类：海外 · NVIDIA",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "NVIDIA Blog",
+        "NVIDIA"
+      ],
+      "sourceName": "NVIDIA Blog",
+      "sourceUrl": "https://blogs.nvidia.com/blog/grid-data-centers/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "emerald",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-nvidia-blog-aHR0cHM6Ly9ibG",
+      "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+      "subtitle": "NVIDIA Blog 实时快讯",
+      "company": "NVIDIA",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-03",
+      "summary": "Accelerated computing is helping close the gap between today’s quantum processors and machines that can solve some of science’s hardest problems. At NVIDIA GTC Washington, D.C. o…",
+      "bullets": [
+        "信源：NVIDIA Blog（实时抓取）",
+        "归类：海外 · NVIDIA",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "NVIDIA Blog",
+        "NVIDIA"
+      ],
+      "sourceName": "NVIDIA Blog",
+      "sourceUrl": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "emerald",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-nvidia-blog-aHR0cHM6Ly9ibG",
+      "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+      "subtitle": "NVIDIA Blog 实时快讯",
+      "company": "NVIDIA",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-03",
+      "summary": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every p…",
+      "bullets": [
+        "信源：NVIDIA Blog（实时抓取）",
+        "归类：海外 · NVIDIA",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "NVIDIA Blog",
+        "NVIDIA"
+      ],
+      "sourceName": "NVIDIA Blog",
+      "sourceUrl": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "emerald",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-hf-blog-rss-aHR0cHM6Ly9odW",
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "subtitle": "Hugging Face Blog 实时快讯",
+      "company": "Hugging Face",
+      "region": "global",
+      "category": "opensource",
+      "date": "2026-12-02",
+      "summary": "来自 Hugging Face Blog 的最新联网抓取动态。",
+      "bullets": [
+        "信源：Hugging Face Blog（实时抓取）",
+        "归类：海外 · Hugging Face",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "Hugging Face Blog",
+        "Hugging Face"
+      ],
+      "sourceName": "Hugging Face Blog",
+      "sourceUrl": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-nvidia-blog-aHR0cHM6Ly9ibG",
+      "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
+      "subtitle": "NVIDIA Blog 实时快讯",
+      "company": "NVIDIA",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-02",
+      "summary": "In just one year, the U.S. Department of Energy (DOE)’s Genesis Mission has gone from executive order to hundreds of projects ranging from fusion energy to critical materials. Da…",
+      "bullets": [
+        "信源：NVIDIA Blog（实时抓取）",
+        "归类：海外 · NVIDIA",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "NVIDIA Blog",
+        "NVIDIA"
+      ],
+      "sourceName": "NVIDIA Blog",
+      "sourceUrl": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "emerald",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-nvidia-blog-aHR0cHM6Ly9ibG",
+      "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+      "subtitle": "NVIDIA Blog 实时快讯",
+      "company": "NVIDIA",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-02",
+      "summary": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., wh…",
+      "bullets": [
+        "信源：NVIDIA Blog（实时抓取）",
+        "归类：海外 · NVIDIA",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "NVIDIA Blog",
+        "NVIDIA"
+      ],
+      "sourceName": "NVIDIA Blog",
+      "sourceUrl": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "emerald",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-deepmind-blog-aHR0cHM6Ly9kZW",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "subtitle": "DeepMind Blog 实时快讯",
+      "company": "Google",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-01",
+      "summary": "来自 DeepMind Blog 的最新联网抓取动态。",
+      "bullets": [
+        "信源：DeepMind Blog（实时抓取）",
+        "归类：海外 · Google",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "DeepMind Blog",
+        "Google"
+      ],
+      "sourceName": "DeepMind Blog",
+      "sourceUrl": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "blue",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-deepmind-blog-aHR0cHM6Ly9kZW",
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "subtitle": "DeepMind Blog 实时快讯",
+      "company": "Google",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-01",
+      "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+      "bullets": [
+        "信源：DeepMind Blog（实时抓取）",
+        "归类：海外 · Google",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "DeepMind Blog",
+        "Google"
+      ],
+      "sourceName": "DeepMind Blog",
+      "sourceUrl": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "blue",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-nvidia-blog-aHR0cHM6Ly9ibG",
+      "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+      "subtitle": "NVIDIA Blog 实时快讯",
+      "company": "NVIDIA",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-01",
+      "summary": "“We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her spotlight sessi…",
+      "bullets": [
+        "信源：NVIDIA Blog（实时抓取）",
+        "归类：海外 · NVIDIA",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "NVIDIA Blog",
+        "NVIDIA"
+      ],
+      "sourceName": "NVIDIA Blog",
+      "sourceUrl": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "emerald",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-nvidia-blog-aHR0cHM6Ly9ibG",
+      "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+      "subtitle": "NVIDIA Blog 实时快讯",
+      "company": "NVIDIA",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-01",
+      "summary": "Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, t…",
+      "bullets": [
+        "信源：NVIDIA Blog（实时抓取）",
+        "归类：海外 · NVIDIA",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "NVIDIA Blog",
+        "NVIDIA"
+      ],
+      "sourceName": "NVIDIA Blog",
+      "sourceUrl": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "emerald",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-nvidia-blog-aHR0cHM6Ly9ibG",
+      "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
+      "subtitle": "NVIDIA Blog 实时快讯",
+      "company": "NVIDIA",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-01",
+      "summary": "NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA’s Ian Buck said Tuesday at GTC Washington, D.C. Buck unveiled NVIDIA Kyber Galaxy, a full Vera Rubin NV…",
+      "bullets": [
+        "信源：NVIDIA Blog（实时抓取）",
+        "归类：海外 · NVIDIA",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "NVIDIA Blog",
+        "NVIDIA"
+      ],
+      "sourceName": "NVIDIA Blog",
+      "sourceUrl": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "emerald",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-nvidia-blog-aHR0cHM6Ly9ibG",
+      "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+      "subtitle": "NVIDIA Blog 实时快讯",
+      "company": "NVIDIA",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-01",
+      "summary": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ acce…",
+      "bullets": [
+        "信源：NVIDIA Blog（实时抓取）",
+        "归类：海外 · NVIDIA",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "NVIDIA Blog",
+        "NVIDIA"
+      ],
+      "sourceName": "NVIDIA Blog",
+      "sourceUrl": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "emerald",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-nvidia-blog-aHR0cHM6Ly9ibG",
+      "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
+      "subtitle": "NVIDIA Blog 实时快讯",
+      "company": "NVIDIA",
+      "region": "global",
+      "category": "opensource",
+      "date": "2026-12-01",
+      "summary": "Wireless networks are built to connect devices, but the same signals can also help them understand the physical world. NVIDIA Aerial Sense, a new open source portfolio announced …",
+      "bullets": [
+        "信源：NVIDIA Blog（实时抓取）",
+        "归类：海外 · NVIDIA",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "NVIDIA Blog",
+        "NVIDIA"
+      ],
+      "sourceName": "NVIDIA Blog",
+      "sourceUrl": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "emerald",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-nvidia-blog-aHR0cHM6Ly9ibG",
+      "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
+      "subtitle": "NVIDIA Blog 实时快讯",
+      "company": "NVIDIA",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-01",
+      "summary": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying resp…",
+      "bullets": [
+        "信源：NVIDIA Blog（实时抓取）",
+        "归类：海外 · NVIDIA",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "NVIDIA Blog",
+        "NVIDIA"
+      ],
+      "sourceName": "NVIDIA Blog",
+      "sourceUrl": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "emerald",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-nvidia-blog-aHR0cHM6Ly9ibG",
+      "title": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
+      "subtitle": "NVIDIA Blog 实时快讯",
+      "company": "NVIDIA",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-01",
+      "summary": "Fusion could become a new source of abundant energy, but harnessing it requires scientists to understand and control some of the most extreme conditions on Earth. To accelerate t…",
+      "bullets": [
+        "信源：NVIDIA Blog（实时抓取）",
+        "归类：海外 · NVIDIA",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "NVIDIA Blog",
+        "NVIDIA"
+      ],
+      "sourceName": "NVIDIA Blog",
+      "sourceUrl": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "emerald",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-deepmind-blog-aHR0cHM6Ly9kZW",
+      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+      "subtitle": "DeepMind Blog 实时快讯",
+      "company": "Google",
+      "region": "global",
+      "category": "model",
+      "date": "2026-11-24",
+      "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
+      "bullets": [
+        "信源：DeepMind Blog（实时抓取）",
+        "归类：海外 · Google",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "DeepMind Blog",
+        "Google"
+      ],
+      "sourceName": "DeepMind Blog",
+      "sourceUrl": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "blue",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-deepmind-blog-aHR0cHM6Ly9kZW",
+      "title": "Finding faster quantum algorithms with agents and formal verification",
+      "subtitle": "DeepMind Blog 实时快讯",
+      "company": "Google",
+      "region": "global",
+      "category": "agent",
+      "date": "2026-11-23",
+      "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
+      "bullets": [
+        "信源：DeepMind Blog（实时抓取）",
+        "归类：海外 · Google",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "DeepMind Blog",
+        "Google"
+      ],
+      "sourceName": "DeepMind Blog",
+      "sourceUrl": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-deepmind-blog-aHR0cHM6Ly9kZW",
+      "title": "Introducing Gemini 4 Neon",
+      "subtitle": "DeepMind Blog 实时快讯",
+      "company": "Google",
+      "region": "global",
+      "category": "model",
+      "date": "2026-11-18",
+      "summary": "来自 DeepMind Blog 的最新联网抓取动态。",
+      "bullets": [
+        "信源：DeepMind Blog（实时抓取）",
+        "归类：海外 · Google",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "DeepMind Blog",
+        "Google"
+      ],
+      "sourceName": "DeepMind Blog",
+      "sourceUrl": "https://deepmind.google/blog/introducing-gemini-4-neon/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "blue",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-deepmind-blog-aHR0cHM6Ly9kZW",
+      "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+      "subtitle": "DeepMind Blog 实时快讯",
+      "company": "Google",
+      "region": "global",
+      "category": "model",
+      "date": "2026-11-18",
+      "summary": "来自 DeepMind Blog 的最新联网抓取动态。",
+      "bullets": [
+        "信源：DeepMind Blog（实时抓取）",
+        "归类：海外 · Google",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "DeepMind Blog",
+        "Google"
+      ],
+      "sourceName": "DeepMind Blog",
+      "sourceUrl": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "blue",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-deepmind-blog-aHR0cHM6Ly9kZW",
+      "title": "Genie 4 is now available",
+      "subtitle": "DeepMind Blog 实时快讯",
+      "company": "Google",
+      "region": "global",
+      "category": "model",
+      "date": "2026-11-18",
+      "summary": "来自 DeepMind Blog 的最新联网抓取动态。",
+      "bullets": [
+        "信源：DeepMind Blog（实时抓取）",
+        "归类：海外 · Google",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "DeepMind Blog",
+        "Google"
+      ],
+      "sourceName": "DeepMind Blog",
+      "sourceUrl": "https://deepmind.google/blog/genie-4-is-now-available/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "blue",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-deepmind-blog-aHR0cHM6Ly9kZW",
+      "title": "Introducing Gemini 4 Hydrogen",
+      "subtitle": "DeepMind Blog 实时快讯",
+      "company": "Google",
+      "region": "global",
+      "category": "model",
+      "date": "2026-11-12",
+      "summary": "来自 DeepMind Blog 的最新联网抓取动态。",
+      "bullets": [
+        "信源：DeepMind Blog（实时抓取）",
+        "归类：海外 · Google",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "DeepMind Blog",
+        "Google"
+      ],
+      "sourceName": "DeepMind Blog",
+      "sourceUrl": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "blue",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-deepmind-blog-aHR0cHM6Ly9kZW",
+      "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
+      "subtitle": "DeepMind Blog 实时快讯",
+      "company": "Google",
+      "region": "global",
+      "category": "model",
+      "date": "2026-11-11",
+      "summary": "Predicting how DNA sequences and their variations impact specific human cell types and disease.",
+      "bullets": [
+        "信源：DeepMind Blog（实时抓取）",
+        "归类：海外 · Google",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "DeepMind Blog",
+        "Google"
+      ],
+      "sourceName": "DeepMind Blog",
+      "sourceUrl": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-deepmind-blog-aHR0cHM6Ly9kZW",
+      "title": "Gemini 4 Carbon is now available",
+      "subtitle": "DeepMind Blog 实时快讯",
+      "company": "Google",
+      "region": "global",
+      "category": "model",
+      "date": "2026-11-10",
+      "summary": "来自 DeepMind Blog 的最新联网抓取动态。",
+      "bullets": [
+        "信源：DeepMind Blog（实时抓取）",
+        "归类：海外 · Google",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "DeepMind Blog",
+        "Google"
+      ],
+      "sourceName": "DeepMind Blog",
+      "sourceUrl": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "blue",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-deepmind-blog-aHR0cHM6Ly9kZW",
+      "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
+      "subtitle": "DeepMind Blog 实时快讯",
+      "company": "Google",
+      "region": "global",
+      "category": "model",
+      "date": "2026-11-10",
+      "summary": "AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption.",
+      "bullets": [
+        "信源：DeepMind Blog（实时抓取）",
+        "归类：海外 · Google",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "DeepMind Blog",
+        "Google"
+      ],
+      "sourceName": "DeepMind Blog",
+      "sourceUrl": "https://deepmind.google/blog/introducing-alphaproof-code/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-deepmind-blog-aHR0cHM6Ly9kZW",
+      "title": "Opening the datasets behind our AI weather models",
+      "subtitle": "DeepMind Blog 实时快讯",
+      "company": "Google",
+      "region": "global",
+      "category": "model",
+      "date": "2026-11-10",
+      "summary": "Foundational precipitation and geostationary satellite datasets to observe the planet clearly.",
+      "bullets": [
+        "信源：DeepMind Blog（实时抓取）",
+        "归类：海外 · Google",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "DeepMind Blog",
+        "Google"
+      ],
+      "sourceName": "DeepMind Blog",
+      "sourceUrl": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-deepmind-blog-aHR0cHM6Ly9kZW",
+      "title": "Gemini Robotics 2.5 accelerates real-world general dexterity",
+      "subtitle": "DeepMind Blog 实时快讯",
+      "company": "Google",
+      "region": "global",
+      "category": "safety",
+      "date": "2026-11-09",
+      "summary": "Our most capable vision-language-action model enhances robot dexterity, reliability, and safety",
+      "bullets": [
+        "信源：DeepMind Blog（实时抓取）",
+        "归类：海外 · Google",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "DeepMind Blog",
+        "Google"
+      ],
+      "sourceName": "DeepMind Blog",
+      "sourceUrl": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "blue",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-hn-47738583",
+      "title": "Show HN: Android AI agent-assistant operating your apps (no adb,PC,root,etc.)",
+      "subtitle": "Hacker News · 2 pts · 2 评论",
+      "company": "Community",
+      "region": "global",
+      "category": "agent",
+      "date": "2026-04-12",
+      "summary": "Hacker News 社区热议（2 赞同 / 2 讨论）。点击原文查看最新技术讨论与开发者反馈。",
+      "bullets": [
+        "社区热度：2 points · 2 comments",
+        "识别厂商：Community",
+        "数据来自 Hacker News Algolia 实时索引。"
+      ],
+      "tags": [
+        "实时抓取",
+        "Hacker News",
+        "Community"
+      ],
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com/item?id=47738583",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-hn-47613614",
+      "title": "Google banned our mobile AI agent app for doing what Gemini should do,but doesnt",
+      "subtitle": "Hacker News · 4 pts · 1 评论",
+      "company": "Google",
+      "region": "global",
+      "category": "agent",
+      "date": "2026-04-02",
+      "summary": "Hacker News 社区热议（4 赞同 / 1 讨论）。点击原文查看最新技术讨论与开发者反馈。",
+      "bullets": [
+        "社区热度：4 points · 1 comments",
+        "识别厂商：Google",
+        "数据来自 Hacker News Algolia 实时索引。"
+      ],
+      "tags": [
+        "实时抓取",
+        "Hacker News",
+        "Google"
+      ],
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com/item?id=47613614",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "blue",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-hn-45791461",
+      "title": "Show HN: AIs, 1 religion: what my experiment revealed about AI bias",
+      "subtitle": "Hacker News · 2 pts · 0 评论",
+      "company": "Community",
+      "region": "global",
+      "category": "model",
+      "date": "2025-11-02",
+      "summary": "Hacker News 社区热议（2 赞同 / 0 讨论）。点击原文查看最新技术讨论与开发者反馈。",
+      "bullets": [
+        "社区热度：2 points · 0 comments",
+        "识别厂商：Community",
+        "数据来自 Hacker News Algolia 实时索引。"
+      ],
+      "tags": [
+        "实时抓取",
+        "Hacker News",
+        "Community"
+      ],
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com/item?id=45791461",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-hn-45029254",
+      "title": "Show HN: Pantheon-CLI – Open-Source Python Claude Code and Smart Notebook",
+      "subtitle": "Hacker News · 6 pts · 7 评论",
+      "company": "Anthropic",
+      "region": "global",
+      "category": "opensource",
+      "date": "2025-08-26",
+      "summary": "Hacker News 社区热议（6 赞同 / 7 讨论）。点击原文查看最新技术讨论与开发者反馈。",
+      "bullets": [
+        "社区热度：6 points · 7 comments",
+        "识别厂商：Anthropic",
+        "数据来自 Hacker News Algolia 实时索引。"
+      ],
+      "tags": [
+        "实时抓取",
+        "Hacker News",
+        "Anthropic"
+      ],
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://github.com/aristoteleo/pantheon-cli",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "terracotta",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-hn-43569813",
+      "title": "Show HN: Plandex v2 – OSS AI coding agent w/ diff sandbox, full auto, 2M context",
+      "subtitle": "Hacker News · 4 pts · 0 评论",
+      "company": "Community",
+      "region": "global",
+      "category": "agent",
+      "date": "2025-04-03",
+      "summary": "Hacker News 社区热议（4 赞同 / 0 讨论）。点击原文查看最新技术讨论与开发者反馈。",
+      "bullets": [
+        "社区热度：4 points · 0 comments",
+        "识别厂商：Community",
+        "数据来自 Hacker News Algolia 实时索引。"
+      ],
+      "tags": [
+        "实时抓取",
+        "Hacker News",
+        "Community"
+      ],
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://plandex.ai",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-hn-42817438",
+      "title": "Show HN: Onit – Source-available ChatGPT Desktop with local mode, Claude, Gemini",
+      "subtitle": "Hacker News · 174 pts · 58 评论",
+      "company": "Anthropic",
+      "region": "global",
+      "category": "agent",
+      "date": "2025-01-24",
+      "summary": "Hacker News 社区热议（174 赞同 / 58 讨论）。点击原文查看最新技术讨论与开发者反馈。",
+      "bullets": [
+        "社区热度：174 points · 58 comments",
+        "识别厂商：Anthropic",
+        "数据来自 Hacker News Algolia 实时索引。"
+      ],
+      "tags": [
+        "实时抓取",
+        "Hacker News",
+        "Anthropic"
+      ],
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://github.com/synth-inc/onit",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "terracotta",
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
     }
   ],
   "videos": [
+    {
+      "id": "live-yt-9P0eQm-Jxcc",
+      "videoId": "9P0eQm-Jxcc",
+      "title": "What's new in Transformers.js 4.4? Response parsing, structured output and more",
+      "company": "Hugging Face",
+      "sourceName": "Hugging Face YT",
+      "sourceType": "youtube",
+      "region": "global",
+      "date": "2026-12-28",
+      "duration": "官方视频",
+      "summary": "Ask Gemma, Qwen and LFM for the weather in Bern and you'll see three different ways to write the same tool call. How do you get the city o…",
+      "thumbnail": "https://i.ytimg.com/vi/9P0eQm-Jxcc/hqdefault.jpg",
+      "fallbackImage": "./media/images/editorial-opensource.png",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/9P0eQm-Jxcc?autoplay=1&rel=0",
+      "watchUrl": "https://www.youtube.com/watch?v=9P0eQm-Jxcc",
+      "featured": false,
+      "isLive": true,
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-yt-2_AWrXSZmZY",
+      "videoId": "2_AWrXSZmZY",
+      "title": "2026 in AI",
+      "company": "Hugging Face",
+      "sourceName": "Hugging Face YT",
+      "sourceType": "youtube",
+      "region": "global",
+      "date": "2026-12-28",
+      "duration": "官方视频",
+      "summary": "How did AI agents go from handling a single voice note to working in teams of a hundred? In under five minutes, we look back at 2026 in AI…",
+      "thumbnail": "https://i.ytimg.com/vi/2_AWrXSZmZY/hqdefault.jpg",
+      "fallbackImage": "./media/images/editorial-opensource.png",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/2_AWrXSZmZY?autoplay=1&rel=0",
+      "watchUrl": "https://www.youtube.com/watch?v=2_AWrXSZmZY",
+      "featured": false,
+      "isLive": true,
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
     {
       "id": "live-yt-0R96QvzoPfI",
       "videoId": "0R96QvzoPfI",
@@ -1351,7 +5521,8 @@
       "embedUrl": "https://www.youtube-nocookie.com/embed/0R96QvzoPfI?autoplay=1&rel=0",
       "watchUrl": "https://www.youtube.com/watch?v=0R96QvzoPfI",
       "featured": false,
-      "isLive": true
+      "isLive": true,
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
     },
     {
       "id": "live-yt-wEkJ3qe5adM",
@@ -1369,7 +5540,8 @@
       "embedUrl": "https://www.youtube-nocookie.com/embed/wEkJ3qe5adM?autoplay=1&rel=0",
       "watchUrl": "https://www.youtube.com/watch?v=wEkJ3qe5adM",
       "featured": false,
-      "isLive": true
+      "isLive": true,
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
     },
     {
       "id": "live-yt-HW7Z91FmVYU",
@@ -1387,7 +5559,8 @@
       "embedUrl": "https://www.youtube-nocookie.com/embed/HW7Z91FmVYU?autoplay=1&rel=0",
       "watchUrl": "https://www.youtube.com/watch?v=HW7Z91FmVYU",
       "featured": false,
-      "isLive": true
+      "isLive": true,
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
     },
     {
       "id": "live-yt-2wvRG12xP1c",
@@ -1405,7 +5578,8 @@
       "embedUrl": "https://www.youtube-nocookie.com/embed/2wvRG12xP1c?autoplay=1&rel=0",
       "watchUrl": "https://www.youtube.com/watch?v=2wvRG12xP1c",
       "featured": false,
-      "isLive": true
+      "isLive": true,
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
     },
     {
       "id": "live-yt-Ja10jidCRf8",
@@ -1423,7 +5597,8 @@
       "embedUrl": "https://www.youtube-nocookie.com/embed/Ja10jidCRf8?autoplay=1&rel=0",
       "watchUrl": "https://www.youtube.com/watch?v=Ja10jidCRf8",
       "featured": false,
-      "isLive": true
+      "isLive": true,
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
     },
     {
       "id": "live-yt-LTjFyjJPhA0",
@@ -1441,7 +5616,8 @@
       "embedUrl": "https://www.youtube-nocookie.com/embed/LTjFyjJPhA0?autoplay=1&rel=0",
       "watchUrl": "https://www.youtube.com/watch?v=LTjFyjJPhA0",
       "featured": false,
-      "isLive": true
+      "isLive": true,
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
     },
     {
       "id": "live-yt-3Zat8CbqKqw",
@@ -1459,7 +5635,8 @@
       "embedUrl": "https://www.youtube-nocookie.com/embed/3Zat8CbqKqw?autoplay=1&rel=0",
       "watchUrl": "https://www.youtube.com/watch?v=3Zat8CbqKqw",
       "featured": false,
-      "isLive": true
+      "isLive": true,
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
     },
     {
       "id": "live-yt-XBz1yGo2NH4",
@@ -1477,7 +5654,8 @@
       "embedUrl": "https://www.youtube-nocookie.com/embed/XBz1yGo2NH4?autoplay=1&rel=0",
       "watchUrl": "https://www.youtube.com/watch?v=XBz1yGo2NH4",
       "featured": false,
-      "isLive": true
+      "isLive": true,
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
     },
     {
       "id": "live-yt-tEteIRs6ma8",
@@ -1495,7 +5673,8 @@
       "embedUrl": "https://www.youtube-nocookie.com/embed/tEteIRs6ma8?autoplay=1&rel=0",
       "watchUrl": "https://www.youtube.com/watch?v=tEteIRs6ma8",
       "featured": false,
-      "isLive": true
+      "isLive": true,
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
     },
     {
       "id": "live-yt-OPCnNlEWd3o",
@@ -1513,7 +5692,8 @@
       "embedUrl": "https://www.youtube-nocookie.com/embed/OPCnNlEWd3o?autoplay=1&rel=0",
       "watchUrl": "https://www.youtube.com/watch?v=OPCnNlEWd3o",
       "featured": false,
-      "isLive": true
+      "isLive": true,
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
     },
     {
       "id": "live-yt-Q1ZCj4CJ8-o",
@@ -1531,7 +5711,8 @@
       "embedUrl": "https://www.youtube-nocookie.com/embed/Q1ZCj4CJ8-o?autoplay=1&rel=0",
       "watchUrl": "https://www.youtube.com/watch?v=Q1ZCj4CJ8-o",
       "featured": false,
-      "isLive": true
+      "isLive": true,
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
     },
     {
       "id": "live-yt-wNLnak_6GvQ",
@@ -1549,7 +5730,8 @@
       "embedUrl": "https://www.youtube-nocookie.com/embed/wNLnak_6GvQ?autoplay=1&rel=0",
       "watchUrl": "https://www.youtube.com/watch?v=wNLnak_6GvQ",
       "featured": false,
-      "isLive": true
+      "isLive": true,
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
     },
     {
       "id": "live-yt-53M1MRb08bw",
@@ -1567,7 +5749,84 @@
       "embedUrl": "https://www.youtube-nocookie.com/embed/53M1MRb08bw?autoplay=1&rel=0",
       "watchUrl": "https://www.youtube.com/watch?v=53M1MRb08bw",
       "featured": false,
-      "isLive": true
+      "isLive": true,
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
+    },
+    {
+      "id": "live-yt-Ot1dzVRdrNA",
+      "videoId": "Ot1dzVRdrNA",
+      "title": "Happy holidays from all of us at NVIDIA.",
+      "company": "NVIDIA",
+      "sourceName": "NVIDIA YouTube",
+      "sourceType": "youtube",
+      "region": "global",
+      "date": "2026-12-18",
+      "duration": "官方视频",
+      "summary": "💚",
+      "thumbnail": "https://i.ytimg.com/vi/Ot1dzVRdrNA/hqdefault.jpg",
+      "fallbackImage": "./media/images/spot-china-ai.png",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/Ot1dzVRdrNA?autoplay=1&rel=0",
+      "watchUrl": "https://www.youtube.com/watch?v=Ot1dzVRdrNA",
+      "featured": false,
+      "isLive": true,
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-yt-eLFdS1IlZws",
+      "videoId": "eLFdS1IlZws",
+      "title": "Diffusers.js: diffusion models in JavaScript, on WebGPU",
+      "company": "Hugging Face",
+      "sourceName": "Hugging Face YT",
+      "sourceType": "youtube",
+      "region": "global",
+      "date": "2026-12-17",
+      "duration": "官方视频",
+      "summary": "We just released a preview of Diffusers.js: diffusion models in JavaScript, running on WebGPU. The image in this video was generated in a …",
+      "thumbnail": "https://i.ytimg.com/vi/eLFdS1IlZws/hqdefault.jpg",
+      "fallbackImage": "./media/images/editorial-opensource.png",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/eLFdS1IlZws?autoplay=1&rel=0",
+      "watchUrl": "https://www.youtube.com/watch?v=eLFdS1IlZws",
+      "featured": false,
+      "isLive": true,
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-yt-OQqZc8jLkHg",
+      "videoId": "OQqZc8jLkHg",
+      "title": "Build it before you build it. ✈️",
+      "company": "NVIDIA",
+      "sourceName": "NVIDIA YouTube",
+      "sourceType": "youtube",
+      "region": "global",
+      "date": "2026-12-17",
+      "duration": "官方视频",
+      "summary": "Aircraft engineers test designs virtually long before a plane takes flight. Engineers designing AI factories can use the same approach to …",
+      "thumbnail": "https://i.ytimg.com/vi/OQqZc8jLkHg/hqdefault.jpg",
+      "fallbackImage": "./media/images/spot-china-ai.png",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/OQqZc8jLkHg?autoplay=1&rel=0",
+      "watchUrl": "https://www.youtube.com/watch?v=OQqZc8jLkHg",
+      "featured": false,
+      "isLive": true,
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-yt-KopRwfR2RJg",
+      "videoId": "KopRwfR2RJg",
+      "title": "Building More Efficient AI Factories from Design to Production",
+      "company": "NVIDIA",
+      "sourceName": "NVIDIA YouTube",
+      "sourceType": "youtube",
+      "region": "global",
+      "date": "2026-12-17",
+      "duration": "官方视频",
+      "summary": "How do you design, build, and operate an AI factory that delivers more value? NVIDIA’s Carter Abdallah joins leaders from Nebius and Dassa…",
+      "thumbnail": "https://i.ytimg.com/vi/KopRwfR2RJg/hqdefault.jpg",
+      "fallbackImage": "./media/images/spot-china-ai.png",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/KopRwfR2RJg?autoplay=1&rel=0",
+      "watchUrl": "https://www.youtube.com/watch?v=KopRwfR2RJg",
+      "featured": false,
+      "isLive": true,
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
     },
     {
       "id": "live-yt-Qk0JZ5ca6oU",
@@ -1585,7 +5844,8 @@
       "embedUrl": "https://www.youtube-nocookie.com/embed/Qk0JZ5ca6oU?autoplay=1&rel=0",
       "watchUrl": "https://www.youtube.com/watch?v=Qk0JZ5ca6oU",
       "featured": false,
-      "isLive": true
+      "isLive": true,
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
     },
     {
       "id": "live-yt-l3FJZzTTXl0",
@@ -1603,7 +5863,8 @@
       "embedUrl": "https://www.youtube-nocookie.com/embed/l3FJZzTTXl0?autoplay=1&rel=0",
       "watchUrl": "https://www.youtube.com/watch?v=l3FJZzTTXl0",
       "featured": false,
-      "isLive": true
+      "isLive": true,
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
     },
     {
       "id": "live-yt-aCTQE97erXo",
@@ -1621,7 +5882,8 @@
       "embedUrl": "https://www.youtube-nocookie.com/embed/aCTQE97erXo?autoplay=1&rel=0",
       "watchUrl": "https://www.youtube.com/watch?v=aCTQE97erXo",
       "featured": false,
-      "isLive": true
+      "isLive": true,
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
     },
     {
       "id": "live-yt-mY9lemOtqmU",
@@ -1639,7 +5901,8 @@
       "embedUrl": "https://www.youtube-nocookie.com/embed/mY9lemOtqmU?autoplay=1&rel=0",
       "watchUrl": "https://www.youtube.com/watch?v=mY9lemOtqmU",
       "featured": false,
-      "isLive": true
+      "isLive": true,
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
     },
     {
       "id": "live-yt-1tyywaRhWck",
@@ -1657,7 +5920,8 @@
       "embedUrl": "https://www.youtube-nocookie.com/embed/1tyywaRhWck?autoplay=1&rel=0",
       "watchUrl": "https://www.youtube.com/watch?v=1tyywaRhWck",
       "featured": false,
-      "isLive": true
+      "isLive": true,
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
     },
     {
       "id": "live-yt-fUG4HaMqnek",
@@ -1675,7 +5939,8 @@
       "embedUrl": "https://www.youtube-nocookie.com/embed/fUG4HaMqnek?autoplay=1&rel=0",
       "watchUrl": "https://www.youtube.com/watch?v=fUG4HaMqnek",
       "featured": false,
-      "isLive": true
+      "isLive": true,
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
     },
     {
       "id": "live-yt-a22ukUDFHgY",
@@ -1693,7 +5958,8 @@
       "embedUrl": "https://www.youtube-nocookie.com/embed/a22ukUDFHgY?autoplay=1&rel=0",
       "watchUrl": "https://www.youtube.com/watch?v=a22ukUDFHgY",
       "featured": false,
-      "isLive": true
+      "isLive": true,
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
     },
     {
       "id": "live-yt-kqsnjxIbCTg",
@@ -1711,7 +5977,8 @@
       "embedUrl": "https://www.youtube-nocookie.com/embed/kqsnjxIbCTg?autoplay=1&rel=0",
       "watchUrl": "https://www.youtube.com/watch?v=kqsnjxIbCTg",
       "featured": false,
-      "isLive": true
+      "isLive": true,
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
     },
     {
       "id": "live-yt-gDcIGyv1BKI",
@@ -1729,7 +5996,8 @@
       "embedUrl": "https://www.youtube-nocookie.com/embed/gDcIGyv1BKI?autoplay=1&rel=0",
       "watchUrl": "https://www.youtube.com/watch?v=gDcIGyv1BKI",
       "featured": false,
-      "isLive": true
+      "isLive": true,
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
     },
     {
       "id": "live-yt-1I5ty4lQl2c",
@@ -1747,7 +6015,27 @@
       "embedUrl": "https://www.youtube-nocookie.com/embed/1I5ty4lQl2c?autoplay=1&rel=0",
       "watchUrl": "https://www.youtube.com/watch?v=1I5ty4lQl2c",
       "featured": false,
-      "isLive": true
+      "isLive": true,
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
+    },
+    {
+      "id": "live-yt-7xRooahzm-8",
+      "videoId": "7xRooahzm-8",
+      "title": "Making a track with Mathame and Lyria 4",
+      "company": "Google",
+      "sourceName": "Google DeepMind YT",
+      "sourceType": "youtube",
+      "region": "global",
+      "date": "2026-12-15",
+      "duration": "官方视频",
+      "summary": "We invited electronic duo Mathame (Matteo and Amedeo), local session musicians, a creative technologist, and a research engineer to Milan …",
+      "thumbnail": "https://i.ytimg.com/vi/7xRooahzm-8/hqdefault.jpg",
+      "fallbackImage": "./media/images/spot-google-helium.png",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/7xRooahzm-8?autoplay=1&rel=0",
+      "watchUrl": "https://www.youtube.com/watch?v=7xRooahzm-8",
+      "featured": false,
+      "isLive": true,
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
     },
     {
       "id": "live-yt-UEAH--23bSs",
@@ -1765,7 +6053,331 @@
       "embedUrl": "https://www.youtube-nocookie.com/embed/UEAH--23bSs?autoplay=1&rel=0",
       "watchUrl": "https://www.youtube.com/watch?v=UEAH--23bSs",
       "featured": false,
-      "isLive": true
+      "isLive": true,
+      "firstSeenAt": "2026-12-29T11:12:31.232Z"
+    },
+    {
+      "id": "live-yt-PG61RxSb-Sk",
+      "videoId": "PG61RxSb-Sk",
+      "title": "Behind the scenes of Dear Upstairs Neighbors",
+      "company": "Google",
+      "sourceName": "Google DeepMind YT",
+      "sourceType": "youtube",
+      "region": "global",
+      "date": "2026-12-14",
+      "duration": "官方视频",
+      "summary": "Explore the creative process behind an animated film created by Pixar and DreamWorks alums, an Academy award-winner and AI researchers at …",
+      "thumbnail": "https://i.ytimg.com/vi/PG61RxSb-Sk/hqdefault.jpg",
+      "fallbackImage": "./media/images/spot-google-helium.png",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/PG61RxSb-Sk?autoplay=1&rel=0",
+      "watchUrl": "https://www.youtube.com/watch?v=PG61RxSb-Sk",
+      "featured": false,
+      "isLive": true,
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-yt-660frlJUsBM",
+      "videoId": "660frlJUsBM",
+      "title": "Why a messy table is harder for a robot than a backflip",
+      "company": "Google",
+      "sourceName": "Google DeepMind YT",
+      "sourceType": "youtube",
+      "region": "global",
+      "date": "2026-12-11",
+      "duration": "官方视频",
+      "summary": "来自 Google 官方频道的最新视频。",
+      "thumbnail": "https://i.ytimg.com/vi/660frlJUsBM/hqdefault.jpg",
+      "fallbackImage": "./media/images/spot-google-helium.png",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/660frlJUsBM?autoplay=1&rel=0",
+      "watchUrl": "https://www.youtube.com/watch?v=660frlJUsBM",
+      "featured": false,
+      "isLive": true,
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-yt-eog15BLdmh4",
+      "videoId": "eog15BLdmh4",
+      "title": "What could AI help us discover?",
+      "company": "Anthropic",
+      "sourceName": "Anthropic YouTube",
+      "sourceType": "youtube",
+      "region": "global",
+      "date": "2026-12-11",
+      "duration": "官方视频",
+      "summary": "Could AI compress a century of scientific progress into a decade? Meet the scientists trying to make that happen, and hear the story behin…",
+      "thumbnail": "https://i.ytimg.com/vi/eog15BLdmh4/hqdefault.jpg",
+      "fallbackImage": "./media/images/spot-anthropic-claude.png",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/eog15BLdmh4?autoplay=1&rel=0",
+      "watchUrl": "https://www.youtube.com/watch?v=eog15BLdmh4",
+      "featured": false,
+      "isLive": true,
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-yt-RgXOg5SzkWM",
+      "videoId": "RgXOg5SzkWM",
+      "title": "Welcome to Anthropic",
+      "company": "Anthropic",
+      "sourceName": "Anthropic YouTube",
+      "sourceType": "youtube",
+      "region": "global",
+      "date": "2026-12-11",
+      "duration": "官方视频",
+      "summary": "One of the first things every new employee hears is that “Anthropic is not a normal company” in an onboarding talk from our co-founder, Ja…",
+      "thumbnail": "https://i.ytimg.com/vi/RgXOg5SzkWM/hqdefault.jpg",
+      "fallbackImage": "./media/images/spot-anthropic-claude.png",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/RgXOg5SzkWM?autoplay=1&rel=0",
+      "watchUrl": "https://www.youtube.com/watch?v=RgXOg5SzkWM",
+      "featured": false,
+      "isLive": true,
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-yt-qLA1x2ytak8",
+      "videoId": "qLA1x2ytak8",
+      "title": "Inside Anthropic: Our new podcast",
+      "company": "Anthropic",
+      "sourceName": "Anthropic YouTube",
+      "sourceType": "youtube",
+      "region": "global",
+      "date": "2026-12-11",
+      "duration": "官方视频",
+      "summary": "How can AI make our lives better? How could it go wrong? And how can we make sure we build it safely? We started Anthropic to answer quest…",
+      "thumbnail": "https://i.ytimg.com/vi/qLA1x2ytak8/hqdefault.jpg",
+      "fallbackImage": "./media/images/spot-anthropic-claude.png",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/qLA1x2ytak8?autoplay=1&rel=0",
+      "watchUrl": "https://www.youtube.com/watch?v=qLA1x2ytak8",
+      "featured": false,
+      "isLive": true,
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-yt-UbFxwXOqi9Y",
+      "videoId": "UbFxwXOqi9Y",
+      "title": "Powering SI Factories: Unlocking Grid Capacity, Innovation, and Energy Independence",
+      "company": "NVIDIA",
+      "sourceName": "NVIDIA YouTube",
+      "sourceType": "youtube",
+      "region": "global",
+      "date": "2026-12-11",
+      "duration": "官方视频",
+      "summary": "How can AI factories deliver more computing while making better use of the power grid? Explore how NVIDIA DSX, advances in power and cooli…",
+      "thumbnail": "https://i.ytimg.com/vi/UbFxwXOqi9Y/hqdefault.jpg",
+      "fallbackImage": "./media/images/spot-china-ai.png",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/UbFxwXOqi9Y?autoplay=1&rel=0",
+      "watchUrl": "https://www.youtube.com/watch?v=UbFxwXOqi9Y",
+      "featured": false,
+      "isLive": true,
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-yt-aR-FiR0kMeQ",
+      "videoId": "aR-FiR0kMeQ",
+      "title": "Turn Forecasts Into Action: SI for Disaster Readiness",
+      "company": "NVIDIA",
+      "sourceName": "NVIDIA YouTube",
+      "sourceType": "youtube",
+      "region": "global",
+      "date": "2026-12-10",
+      "duration": "官方视频",
+      "summary": "See how NVIDIA Earth-2 and geospatial AI can bring together weather forecasts, Earth observation, and infrastructure data to help communit…",
+      "thumbnail": "https://i.ytimg.com/vi/aR-FiR0kMeQ/hqdefault.jpg",
+      "fallbackImage": "./media/images/spot-china-ai.png",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/aR-FiR0kMeQ?autoplay=1&rel=0",
+      "watchUrl": "https://www.youtube.com/watch?v=aR-FiR0kMeQ",
+      "featured": false,
+      "isLive": true,
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-yt-zWJG0_u9ClU",
+      "videoId": "zWJG0_u9ClU",
+      "title": "Driving Mission Impact in Government With Accelerated Computing",
+      "company": "NVIDIA",
+      "sourceName": "NVIDIA YouTube",
+      "sourceType": "youtube",
+      "region": "global",
+      "date": "2026-12-10",
+      "duration": "官方视频",
+      "summary": "Hear how government leaders are moving AI from pilots to measurable results. This GTC Washington, D.C. panel explores how mission needs sh…",
+      "thumbnail": "https://i.ytimg.com/vi/zWJG0_u9ClU/hqdefault.jpg",
+      "fallbackImage": "./media/images/spot-china-ai.png",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/zWJG0_u9ClU?autoplay=1&rel=0",
+      "watchUrl": "https://www.youtube.com/watch?v=zWJG0_u9ClU",
+      "featured": false,
+      "isLive": true,
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-yt-7af1WflDD2U",
+      "videoId": "7af1WflDD2U",
+      "title": "Architecting Networks at Gigascale: Networking for the Million-GPU AI Factory",
+      "company": "NVIDIA",
+      "sourceName": "NVIDIA YouTube",
+      "sourceType": "youtube",
+      "region": "global",
+      "date": "2026-12-09",
+      "duration": "官方视频",
+      "summary": "See what it takes to make a million GPUs work as one AI factory. This GTC Washington, D.C. Spotlight Session covers how to design compute …",
+      "thumbnail": "https://i.ytimg.com/vi/7af1WflDD2U/hqdefault.jpg",
+      "fallbackImage": "./media/images/spot-china-ai.png",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/7af1WflDD2U?autoplay=1&rel=0",
+      "watchUrl": "https://www.youtube.com/watch?v=7af1WflDD2U",
+      "featured": false,
+      "isLive": true,
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-yt--bVgfKB3t-g",
+      "videoId": "-bVgfKB3t-g",
+      "title": "Super Intelligence (SI) for a Healthier America: Expanding Access, Accelerating Breakthroughs",
+      "company": "NVIDIA",
+      "sourceName": "NVIDIA YouTube",
+      "sourceType": "youtube",
+      "region": "global",
+      "date": "2026-12-09",
+      "duration": "官方视频",
+      "summary": "See how AI can give clinicians more time with patients, help extend specialist care to rural and underserved communities, and speed up the…",
+      "thumbnail": "https://i.ytimg.com/vi/-bVgfKB3t-g/hqdefault.jpg",
+      "fallbackImage": "./media/images/spot-china-ai.png",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/-bVgfKB3t-g?autoplay=1&rel=0",
+      "watchUrl": "https://www.youtube.com/watch?v=-bVgfKB3t-g",
+      "featured": false,
+      "isLive": true,
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-yt-yZS9o1nhwBw",
+      "videoId": "yZS9o1nhwBw",
+      "title": "Don't Train the Model, Evolve the Harness",
+      "company": "Hugging Face",
+      "sourceName": "Hugging Face YT",
+      "sourceType": "youtube",
+      "region": "global",
+      "date": "2026-12-07",
+      "duration": "官方视频",
+      "summary": "What if you could make a small open model competitive with frontier models without touching its weights? This video walks through Joel Nik…",
+      "thumbnail": "https://i.ytimg.com/vi/yZS9o1nhwBw/hqdefault.jpg",
+      "fallbackImage": "./media/images/editorial-opensource.png",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/yZS9o1nhwBw?autoplay=1&rel=0",
+      "watchUrl": "https://www.youtube.com/watch?v=yZS9o1nhwBw",
+      "featured": false,
+      "isLive": true,
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-yt-2Dn7iRX1S5U",
+      "videoId": "2Dn7iRX1S5U",
+      "title": "Neurips2026 ML Intern Repro Hackathon: Mirendil Office Hours",
+      "company": "Hugging Face",
+      "sourceName": "Hugging Face YT",
+      "sourceType": "youtube",
+      "region": "global",
+      "date": "2026-12-04",
+      "duration": "官方视频",
+      "summary": "Neurips2026 ML Intern Repro Hackathon: Mirendil Office Hours",
+      "thumbnail": "https://i.ytimg.com/vi/2Dn7iRX1S5U/hqdefault.jpg",
+      "fallbackImage": "./media/images/editorial-opensource.png",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/2Dn7iRX1S5U?autoplay=1&rel=0",
+      "watchUrl": "https://www.youtube.com/watch?v=2Dn7iRX1S5U",
+      "featured": false,
+      "isLive": true,
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-yt-xIISDN1iFe8",
+      "videoId": "xIISDN1iFe8",
+      "title": "Neurips2026 ML Intern Repro Hackathon: Modal Office Hours",
+      "company": "Hugging Face",
+      "sourceName": "Hugging Face YT",
+      "sourceType": "youtube",
+      "region": "global",
+      "date": "2026-12-03",
+      "duration": "官方视频",
+      "summary": "Neurips2026 ML Intern Repro Hackathon: Modal Office Hours",
+      "thumbnail": "https://i.ytimg.com/vi/xIISDN1iFe8/hqdefault.jpg",
+      "fallbackImage": "./media/images/editorial-opensource.png",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/xIISDN1iFe8?autoplay=1&rel=0",
+      "watchUrl": "https://www.youtube.com/watch?v=xIISDN1iFe8",
+      "featured": false,
+      "isLive": true,
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-yt-mjCzwfAA7uo",
+      "videoId": "mjCzwfAA7uo",
+      "title": "Hugging Face Journal Club: Idea basins and how agents explore ideas",
+      "company": "Hugging Face",
+      "sourceName": "Hugging Face YT",
+      "sourceType": "youtube",
+      "region": "global",
+      "date": "2026-11-30",
+      "duration": "官方视频",
+      "summary": "The Hugging Face research team discuss one of the most useful concepts in understanding multi-agent / swarm systems today: idea basins. Ba…",
+      "thumbnail": "https://i.ytimg.com/vi/mjCzwfAA7uo/hqdefault.jpg",
+      "fallbackImage": "./media/images/editorial-opensource.png",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/mjCzwfAA7uo?autoplay=1&rel=0",
+      "watchUrl": "https://www.youtube.com/watch?v=mjCzwfAA7uo",
+      "featured": false,
+      "isLive": true,
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-yt-oFI3ohzJDTY",
+      "videoId": "oFI3ohzJDTY",
+      "title": "AI for Science at Hugging Face",
+      "company": "Hugging Face",
+      "sourceName": "Hugging Face YT",
+      "sourceType": "youtube",
+      "region": "global",
+      "date": "2026-11-27",
+      "duration": "官方视频",
+      "summary": "What does the AI for Science team actually do at Hugging Face? In this deep dive, Aritra sits down with ML researcher Emma to explore Hugg…",
+      "thumbnail": "https://i.ytimg.com/vi/oFI3ohzJDTY/hqdefault.jpg",
+      "fallbackImage": "./media/images/editorial-opensource.png",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/oFI3ohzJDTY?autoplay=1&rel=0",
+      "watchUrl": "https://www.youtube.com/watch?v=oFI3ohzJDTY",
+      "featured": false,
+      "isLive": true,
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-yt-sof3vW4mHTs",
+      "videoId": "sof3vW4mHTs",
+      "title": "The making of Anthropic",
+      "company": "Anthropic",
+      "sourceName": "Anthropic YouTube",
+      "sourceType": "youtube",
+      "region": "global",
+      "date": "2026-11-19",
+      "duration": "官方视频",
+      "summary": "Anthropic’s co-founders on why they started the company, what they’ve learned, and the work still ahead. Told by Dario Amodei, Daniela Amo…",
+      "thumbnail": "https://i.ytimg.com/vi/sof3vW4mHTs/hqdefault.jpg",
+      "fallbackImage": "./media/images/spot-anthropic-claude.png",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/sof3vW4mHTs?autoplay=1&rel=0",
+      "watchUrl": "https://www.youtube.com/watch?v=sof3vW4mHTs",
+      "featured": false,
+      "isLive": true,
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
+    },
+    {
+      "id": "live-yt-JDsFHmq9hlA",
+      "videoId": "JDsFHmq9hlA",
+      "title": "What we make of this moment, will make this moment.",
+      "company": "Anthropic",
+      "sourceName": "Anthropic YouTube",
+      "sourceType": "youtube",
+      "region": "global",
+      "date": "2026-11-19",
+      "duration": "官方视频",
+      "summary": "What we* make of this moment, will make this moment. *a food bank in Texas, a PhD student in Tokyo with a floating fish robot, a first-tim…",
+      "thumbnail": "https://i.ytimg.com/vi/JDsFHmq9hlA/hqdefault.jpg",
+      "fallbackImage": "./media/images/spot-anthropic-claude.png",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/JDsFHmq9hlA?autoplay=1&rel=0",
+      "watchUrl": "https://www.youtube.com/watch?v=JDsFHmq9hlA",
+      "featured": false,
+      "isLive": true,
+      "firstSeenAt": "2026-12-29T11:29:32.633Z"
     }
   ]
 }

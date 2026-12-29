@@ -11,6 +11,9 @@ const PUBLIC_DIR = path.join(__dirname, 'public');
 const DATA_DIR = path.join(__dirname, 'data');
 const CURATED_PATH = path.join(DATA_DIR, 'curated.json');
 const LIVE_CACHE_PATH = path.join(DATA_DIR, 'live_cache.json');
+const ARCHIVE_PATH = path.join(DATA_DIR, 'archive.json');
+const MAX_ARCHIVED_ITEMS = 1500;
+const MAX_ARCHIVED_VIDEOS = 300;
 const HOST = '127.0.0.1';
 const PORT = Number(process.env.PORT) || 3456;
 
@@ -31,24 +34,33 @@ const MIME_TYPES = {
 };
 
 const AI_KEYWORD_RE =
-  /\b(ai|llm|gpt|openai|chatgpt|codex|anthropic|claude|google|gemini|deepmind|antigravity|deepseek|qwen|alibaba|meta|llama|muse|mistral|grok|xai|copilot|cursor|windsurf|minimax|hunyuan|glm|kimi|ernie|model|agent|token|quota|reset)\b|(开源|大模型|智能体|千问|混元|豆包|智谱|文心|月之暗面|额度|重置|降价|算力|昇腾)/i;
+  /\b(ai|llm|gpt|openai|chatgpt|codex|anthropic|claude|google|gemini|deepmind|antigravity|deepseek|qwen|alibaba|meta|llama|muse|mistral|grok|xai|copilot|cursor|windsurf|perplexity|nvidia|cuda|blackwell|rubin|minimax|hunyuan|glm|kimi|ernie|model|agent|token|quota|reset|transformer|inference|mcp)\b|(开源|大模型|智能体|千问|混元|豆包|智谱|文心|月之暗面|额度|重置|降价|算力|昇腾|人工智能|机器学习|神经网络|多模态|推理模型|芯片|英伟达)/i;
+
+const AUTO_PROMO_RE =
+  /\b(quota reset|limit reset|usage limit|2x usage|double usage|free credits?|price drop|price cut|50% off|30% off|holiday promo|free tier)\b|(额度重置|配额重置|限时免费|免费额度|降价|半价|5折|7折|用量翻倍|双倍额度|节日福利|补贴)/i;
 
 const COMPANY_RULES = [
   { name: 'Anthropic', re: /\b(anthropic|claude)\b/i, region: 'global', theme: 'terracotta' },
-  { name: 'OpenAI', re: /\b(openai|chatgpt|gpt-\d|gpt-ada|codex|voyager|skydive)\b/i, region: 'global', theme: 'emerald' },
-  { name: 'Google', re: /\b(google|deepmind|gemini|antigravity)\b/i, region: 'global', theme: 'blue' },
-  { name: 'DeepSeek', re: /\b(deepseek)\b/i, region: 'china', theme: 'blue' },
-  { name: '阿里 Qwen', re: /\b(qwen|千问|百炼|alibaba)\b/i, region: 'china', theme: 'amber' },
+  { name: 'OpenAI', re: /\b(openai|chatgpt|gpt-\d|gpt-ada|codex|voyager|skydive|sora)\b/i, region: 'global', theme: 'emerald' },
+  { name: 'Google', re: /\b(google|deepmind|gemini|antigravity|gemma)\b/i, region: 'global', theme: 'blue' },
+  { name: 'NVIDIA', re: /\b(nvidia|cuda|blackwell|rubin|jensen|nvlink)\b|(英伟达)/i, region: 'global', theme: 'emerald' },
+  { name: 'Microsoft', re: /\b(microsoft|azure ai|phi-\d)\b|(微软)/i, region: 'global', theme: 'blue' },
+  { name: 'Apple', re: /\b(apple intelligence|core ml|mlx)\b|(苹果\s*ai)/i, region: 'global', theme: 'slate' },
+  { name: 'Perplexity', re: /\b(perplexity)\b/i, region: 'global', theme: 'indigo' },
+  { name: 'Cursor', re: /\b(cursor)\b/i, region: 'global', theme: 'slate' },
+  { name: 'Windsurf', re: /\b(windsurf|codeium)\b/i, region: 'global', theme: 'indigo' },
+  { name: 'DeepSeek', re: /\b(deepseek)\b|(深度求索)/i, region: 'china', theme: 'blue' },
+  { name: '阿里 Qwen', re: /\b(qwen|alibaba)\b|(千问|百炼|通义|阿里云)/i, region: 'china', theme: 'amber' },
   { name: 'Meta', re: /\b(meta ai|llama|muse glimmer)\b/i, region: 'global', theme: 'blue' },
   { name: 'Mistral', re: /\b(mistral)\b/i, region: 'global', theme: 'amber' },
   { name: 'xAI', re: /\b(xai|grok)\b/i, region: 'global', theme: 'slate' },
   { name: 'GitHub', re: /\b(github|copilot)\b/i, region: 'global', theme: 'indigo' },
-  { name: 'MiniMax', re: /\b(minimax|海螺)\b/i, region: 'china', theme: 'rose' },
-  { name: '腾讯混元', re: /\b(hunyuan|混元|workbuddy)\b/i, region: 'china', theme: 'blue' },
-  { name: '字节豆包', re: /\b(doubao|豆包|seedance|字节)\b/i, region: 'china', theme: 'indigo' },
-  { name: '智谱 GLM', re: /\b(zhipu|智谱|glm|autoglm)\b/i, region: 'china', theme: 'blue' },
-  { name: 'Kimi', re: /\b(kimi|moonshot|月之暗面)\b/i, region: 'china', theme: 'slate' },
-  { name: '百度文心', re: /\b(ernie|文心|百度)\b/i, region: 'china', theme: 'blue' }
+  { name: 'MiniMax', re: /\b(minimax)\b|(海螺)/i, region: 'china', theme: 'rose' },
+  { name: '腾讯混元', re: /\b(hunyuan|workbuddy)\b|(混元|腾讯\s*ai)/i, region: 'china', theme: 'blue' },
+  { name: '字节豆包', re: /\b(doubao|seedance|bytedance)\b|(豆包|字节|扣子)/i, region: 'china', theme: 'indigo' },
+  { name: '智谱 GLM', re: /\b(zhipu|glm|autoglm)\b|(智谱)/i, region: 'china', theme: 'blue' },
+  { name: 'Kimi', re: /\b(kimi|moonshot)\b|(月之暗面)/i, region: 'china', theme: 'slate' },
+  { name: '百度文心', re: /\b(ernie)\b|(文心|百度\s*ai)/i, region: 'china', theme: 'blue' }
 ];
 
 function decodeHtmlEntities(str = '') {
@@ -129,7 +141,7 @@ function parseRssOrAtom(xml, feed) {
   const pattern = isAtom ? /<entry[\s>][\s\S]*?<\/entry>/gi : /<item[\s>][\s\S]*?<\/item>/gi;
   const blocks = xml.match(pattern) || [];
 
-  for (const block of blocks.slice(0, 20)) {
+  for (const block of blocks.slice(0, 25)) {
     const rawTitle = extractTag(block, 'title');
     const title = stripTags(rawTitle);
     if (!title) continue;
@@ -147,9 +159,8 @@ function parseRssOrAtom(xml, feed) {
       ? extractTag(block, 'published') || extractTag(block, 'updated')
       : extractTag(block, 'pubDate') || extractTag(block, 'dc:date');
 
-    // Keep all items from dedicated AI labs; filter general feeds (36Kr / GitHub) for AI relevance.
-    const needsFilter = feed.id === '36kr-newsflash' || feed.id === 'github-changelog';
-    if (needsFilter && !AI_KEYWORD_RE.test(`${title} ${summary}`)) continue;
+    // Filter general-tech feeds for AI relevance when flagged
+    if (feed.filterAi && !AI_KEYWORD_RE.test(`${title} ${summary}`)) continue;
 
     const meta = inferMeta(title, summary, feed);
     items.push({
@@ -260,14 +271,79 @@ async function readJsonSafe(filePath, fallback = null) {
   }
 }
 
+function normalizeUrlKey(url = '') {
+  return String(url).trim().replace(/#.*$/, '').replace(/\/+$/, '').toLowerCase();
+}
+
+function buildDailyStats(items) {
+  const counts = new Map();
+  for (const item of items) {
+    const day = (item.date || '').slice(0, 10);
+    if (/^\d{4}-\d{2}-\d{2}$/.test(day)) {
+      counts.set(day, (counts.get(day) || 0) + 1);
+    }
+  }
+  const todayUtc = new Date();
+  const out = [];
+  for (let offset = 13; offset >= 0; offset--) {
+    const d = new Date(Date.UTC(todayUtc.getUTCFullYear(), todayUtc.getUTCMonth(), todayUtc.getUTCDate() - offset));
+    const key = d.toISOString().slice(0, 10);
+    out.push({ date: key, count: counts.get(key) || 0 });
+  }
+  return out;
+}
+
+function detectAutoPromos(items) {
+  const cutoffMs = Date.now() - 21 * 86400 * 1000;
+  const seen = new Set();
+  const detected = [];
+  for (const item of items) {
+    const ts = Date.parse(item.date || '');
+    if (!Number.isNaN(ts) && ts < cutoffMs) continue;
+    const text = `${item.title} ${item.summary || ''}`;
+    if (!AUTO_PROMO_RE.test(text)) continue;
+    const key = item.title.toLowerCase().trim();
+    if (seen.has(key)) continue;
+    seen.add(key);
+    detected.push({
+      id: `auto-${item.id}`,
+      newsId: item.id,
+      company: item.company,
+      region: item.region,
+      date: item.date,
+      title: item.title,
+      summary: item.summary,
+      sourceName: item.sourceName,
+      sourceUrl: item.sourceUrl
+    });
+    if (detected.length >= 6) break;
+  }
+  return detected;
+}
+
 async function loadMergedData() {
   const curated = await readJsonSafe(CURATED_PATH, { meta: {}, promos: [], spotlights: [], videos: [], news: [], models: [], feeds: [] });
-  const cache = await readJsonSafe(LIVE_CACHE_PATH, null);
+  const archive = await readJsonSafe(ARCHIVE_PATH, null);
+  const cache = archive || (await readJsonSafe(LIVE_CACHE_PATH, null));
+  const liveItems = Array.isArray(cache?.items) ? cache.items : [];
+  const liveVideos = Array.isArray(cache?.videos) ? cache.videos : [];
+  const autoPromos = Array.isArray(cache?.autoPromos) ? cache.autoPromos : detectAutoPromos(liveItems);
+  const growth = archive?.growth || {
+    runCount: archive ? 1 : cache ? 1 : 0,
+    addedLastRun: 0,
+    addedLast24h: liveItems.filter((i) => i.firstSeenAt && Date.now() - Date.parse(i.firstSeenAt) <= 86400 * 1000).length,
+    totalArchivedItems: liveItems.length,
+    totalArchivedVideos: liveVideos.length,
+    firstArchiveDate: liveItems.length ? liveItems[liveItems.length - 1].date : (curated.meta?.updatedAt || '').slice(0, 10),
+    dailyStats: buildDailyStats(liveItems)
+  };
   return {
     ...curated,
     liveUpdatedAt: cache?.updatedAt || null,
-    liveItems: Array.isArray(cache?.items) ? cache.items : [],
-    liveVideos: Array.isArray(cache?.videos) ? cache.videos : [],
+    liveItems,
+    liveVideos,
+    autoPromos,
+    growth,
     feedStatus: Array.isArray(cache?.feedStatus) ? cache.feedStatus : []
   };
 }
@@ -277,10 +353,10 @@ async function fetchSingleFeed(feed) {
   try {
     const res = await fetch(feed.url, {
       headers: {
-        'User-Agent': 'AI-Pulse-Apple-Dashboard/1.0 (+http://127.0.0.1:3456)',
+        'User-Agent': 'AI-Pulse-Apple-Dashboard/2.0 (+https://houzy2429.github.io/ai-pulse/)',
         Accept: 'application/rss+xml, application/atom+xml, application/xml, application/json, text/xml;q=0.9, */*;q=0.8'
       },
-      signal: AbortSignal.timeout(6000)
+      signal: AbortSignal.timeout(8000)
     });
     if (!res.ok) {
       throw new Error(`HTTP ${res.status}`);
@@ -297,7 +373,7 @@ async function fetchSingleFeed(feed) {
       videos = parseYoutubeAtom(text, feed);
     } else {
       const text = await res.text();
-      if (!/<(rss|feed|channel|entry|item)\b/i.test(text.slice(0, 1200))) {
+      if (!/<(rss|feed|channel|entry|item|rdf:RDF)\b/i.test(text.slice(0, 1500))) {
         throw new Error('信源返回非 RSS/Atom 页面');
       }
       items = parseRssOrAtom(text, feed);
@@ -333,7 +409,7 @@ async function fetchSingleFeed(feed) {
         state: isTimeout ? 'timeout' : 'error',
         count: 0,
         latencyMs: Date.now() - started,
-        error: isTimeout ? '请求超时 (6s)' : String(err?.message || err),
+        error: isTimeout ? '请求超时 (8s)' : String(err?.message || err),
         checkedAt: new Date().toISOString()
       },
       items: [],
@@ -343,54 +419,99 @@ async function fetchSingleFeed(feed) {
 }
 
 async function refreshAllFeeds() {
+  const nowIso = new Date().toISOString();
   const curated = await readJsonSafe(CURATED_PATH, { feeds: [] });
+  const existingArchive = await readJsonSafe(ARCHIVE_PATH, null);
+  const existingCache = existingArchive || (await readJsonSafe(LIVE_CACHE_PATH, null));
   const feeds = Array.isArray(curated.feeds) ? curated.feeds : [];
   const results = await Promise.allSettled(feeds.map((f) => fetchSingleFeed(f)));
 
   const feedStatus = [];
-  const allItems = [];
-  const allVideos = [];
+  const incomingItems = [];
+  const incomingVideos = [];
   for (const r of results) {
     if (r.status === 'fulfilled') {
       feedStatus.push(r.value.status);
-      allItems.push(...r.value.items);
-      allVideos.push(...r.value.videos);
+      incomingItems.push(...r.value.items);
+      incomingVideos.push(...r.value.videos);
     }
   }
 
-  // Deduplicate news items by normalized URL or lowercased title
-  const seen = new Set();
-  const deduped = [];
-  for (const item of allItems) {
-    const urlKey = item.sourceUrl.replace(/\/+$/, '').toLowerCase();
+  // Merge existing archive items first so original firstSeenAt timestamps are preserved
+  const prevItems = Array.isArray(existingCache?.items) ? existingCache.items : [];
+  const itemByKey = new Map();
+  const seenTitles = new Set();
+
+  for (const item of prevItems) {
+    if (!item?.title || !item?.sourceUrl) continue;
+    const urlKey = normalizeUrlKey(item.sourceUrl);
     const titleKey = item.title.toLowerCase().trim();
-    if (seen.has(urlKey) || seen.has(titleKey)) continue;
-    seen.add(urlKey);
-    seen.add(titleKey);
-    deduped.push(item);
+    if (itemByKey.has(urlKey) || seenTitles.has(titleKey)) continue;
+    itemByKey.set(urlKey, { ...item, firstSeenAt: item.firstSeenAt || existingCache?.updatedAt || nowIso });
+    seenTitles.add(titleKey);
   }
-  deduped.sort((a, b) => (b.date || '').localeCompare(a.date || ''));
 
-  // Deduplicate videos by videoId
-  const seenVideos = new Set();
-  const dedupedVideos = [];
-  for (const v of allVideos) {
-    const key = v.videoId || v.watchUrl;
-    if (seenVideos.has(key)) continue;
-    seenVideos.add(key);
-    dedupedVideos.push(v);
+  let addedLastRun = 0;
+  for (const item of incomingItems) {
+    const urlKey = normalizeUrlKey(item.sourceUrl);
+    const titleKey = item.title.toLowerCase().trim();
+    if (itemByKey.has(urlKey) || seenTitles.has(titleKey)) continue;
+    itemByKey.set(urlKey, { ...item, firstSeenAt: nowIso });
+    seenTitles.add(titleKey);
+    addedLastRun++;
   }
-  dedupedVideos.sort((a, b) => (b.date || '').localeCompare(a.date || ''));
 
-  const livePayload = {
-    updatedAt: new Date().toISOString(),
+  const mergedItems = Array.from(itemByKey.values())
+    .sort((a, b) => (b.date || '').localeCompare(a.date || '') || (b.firstSeenAt || '').localeCompare(a.firstSeenAt || ''))
+    .slice(0, MAX_ARCHIVED_ITEMS);
+
+  // Merge videos incrementally by videoId
+  const prevVideos = Array.isArray(existingCache?.videos) ? existingCache.videos : [];
+  const videoByKey = new Map();
+  for (const v of prevVideos) {
+    const key = v?.videoId || v?.watchUrl;
+    if (!key || videoByKey.has(key)) continue;
+    videoByKey.set(key, { ...v, firstSeenAt: v.firstSeenAt || existingCache?.updatedAt || nowIso });
+  }
+  for (const v of incomingVideos) {
+    const key = v?.videoId || v?.watchUrl;
+    if (!key || videoByKey.has(key)) continue;
+    videoByKey.set(key, { ...v, firstSeenAt: nowIso });
+  }
+
+  const mergedVideos = Array.from(videoByKey.values())
+    .sort((a, b) => (b.date || '').localeCompare(a.date || '') || (b.firstSeenAt || '').localeCompare(a.firstSeenAt || ''))
+    .slice(0, MAX_ARCHIVED_VIDEOS);
+
+  const autoPromos = detectAutoPromos(mergedItems);
+  const cutoff24h = Date.now() - 86400 * 1000;
+  const addedLast24h = mergedItems.filter((i) => {
+    const ts = Date.parse(i.firstSeenAt || '');
+    return !Number.isNaN(ts) && ts >= cutoff24h;
+  }).length;
+  const firstArchiveDate = existingArchive?.growth?.firstArchiveDate || (mergedItems.length ? mergedItems[mergedItems.length - 1].date : nowIso.slice(0, 10));
+  const growth = {
+    runCount: (existingArchive?.growth?.runCount || 0) + 1,
+    addedLastRun,
+    addedLast24h,
+    totalArchivedItems: mergedItems.length,
+    totalArchivedVideos: mergedVideos.length,
+    firstArchiveDate,
+    dailyStats: buildDailyStats(mergedItems)
+  };
+
+  const archivePayload = {
+    updatedAt: nowIso,
+    growth,
+    autoPromos,
     feedStatus,
-    items: deduped.slice(0, 48),
-    videos: dedupedVideos.slice(0, 24)
+    items: mergedItems,
+    videos: mergedVideos
   };
 
   await fs.mkdir(DATA_DIR, { recursive: true });
-  await fs.writeFile(LIVE_CACHE_PATH, JSON.stringify(livePayload, null, 2), 'utf-8');
+  await fs.writeFile(ARCHIVE_PATH, JSON.stringify(archivePayload, null, 2), 'utf-8');
+  await fs.writeFile(LIVE_CACHE_PATH, JSON.stringify(archivePayload, null, 2), 'utf-8');
   return loadMergedData();
 }
 
