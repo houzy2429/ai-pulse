@@ -1,0 +1,14 @@
+{
+  "name": "ai-pulse-apple",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Apple-styled domestic & international AI News + Quota Reset Radar dashboard with zero-dependency live RSS/API refresh.",
+  "scripts": {
+    "start": "node server.mjs",
+    "check": "node --check server.mjs && node --check public/app.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

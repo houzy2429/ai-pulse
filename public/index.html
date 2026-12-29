@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="AI Pulse — 参考 Apple 官网美学构建的海内外 AI 新模型发布、额度重置福利与峰谷定价雷达。" />
+  <title>AI Pulse — 海内外 AI 动向与重置雷达</title>
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('ai-pulse-theme');
+        if (saved === 'dark' || (!saved && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        } else {
+          document.documentElement.setAttribute('data-theme', 'light');
+        }
+      } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'light');
+      }
+    })();
+  </script>
+  <link rel="stylesheet" href="./styles.css?v=2" />
+</head>
+<body>
+  <header class="global-nav" id="top">
+    <div class="nav-inner">
+      <a href="#top" class="brand" aria-label="AI Pulse 首页">
+        <svg class="brand-glyph" viewBox="0 0 24 24" width="17" height="17" fill="none" aria-hidden="true">
+          <circle cx="12" cy="12" r="9.5" stroke="currentColor" stroke-width="1.6" />
+          <path d="M12 5.2L13.9 10.1L18.8 12L13.9 13.9L12 18.8L10.1 13.9L5.2 12L10.1 10.1L12 5.2Z" fill="currentColor" />
+        </svg>
+        <span class="brand-name">AI Pulse</span>
+      </a>
+
+      <nav class="nav-links" aria-label="主导航">
+        <a href="#hero">概览</a>
+        <a href="#promos">重置福利</a>
+        <a href="#spotlight">重点发布</a>
+        <a href="#videos">影像馆</a>
+        <a href="#feed">全网动态</a>
+        <a href="#compare">模型对比</a>
+        <a href="#sources">实时信源</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="切换浅色或深色外观" title="切换外观">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4L6 18M18 6l1.4-1.4" />
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z" />
+          </svg>
+        </button>
+        <button id="navRefreshBtn" class="nav-refresh-btn" type="button" title="联网刷新 RSS 与快讯">
+          <svg class="spin-icon" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12a9 9 0 1 1-2.64-6.36" />
+            <polyline points="21 3 21 9 15 9" />
+          </svg>
+          <span>刷新</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="announcement-ribbon" role="status" aria-live="polite">
+    <div class="ribbon-inner">
+      <span class="ribbon-dot" aria-hidden="true"></span>
+      <span>年末快讯：Anthropic <strong>2× 用量翻倍</strong> 持续至 1 月 3 日 · Google Antigravity 12/28 二次重置 · OpenAI Codex 跨年高频刷新。</span>
+      <a href="#promos" class="ribbon-link">查看重置雷达 <span aria-hidden="true">›</span></a>
+    </div>
+  </div>
+
+  <main>
+    <!-- Hero -->
+    <section id="hero" class="hero-section">
+      <div class="container hero-content reveal">
+        <p class="hero-eyebrow" id="heroEdition">2026 年末特别版 · 海内外同步追踪</p>
+        <h1 class="hero-title">前沿 AI 动向，<br />一览无余。</h1>
+        <p class="hero-subtitle">
+          持续盯紧 Google、OpenAI、Anthropic (Claude) 与 DeepSeek、Qwen、MiniMax、混元等海内外主流厂商的新模型发布、额度重置福利与峰谷定价窗口。
+        </p>
+        <div class="hero-ctas">
+          <a href="#promos" class="btn btn-primary">查看正在生效的重置福利</a>
+          <button id="heroRefreshBtn" class="btn btn-secondary" type="button">
+            <svg class="spin-icon" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 12a9 9 0 1 1-2.64-6.36" />
+              <polyline points="21 3 21 9 15 9" />
+            </svg>
+            <span>立即联网刷新动态</span>
+          </button>
+        </div>
+
+        <div class="hero-metrics" id="heroMetrics" aria-label="站点数据概览">
+          <div class="metric-card">
+            <span class="metric-value" id="metricActivePromos">6</span>
+            <span class="metric-label">追踪重置与优惠</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-value" id="metricTotalNews">17</span>
+            <span class="metric-label">精选海内外情报</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-value" id="metricTotalModels">12</span>
+            <span class="metric-label">重点模型对比</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-value metric-time" id="metricUpdated">12/29 12:30</span>
+            <span class="metric-label" id="metricLiveLabel">基线数据时间</span>
+          </div>
+        </div>
+
+        <div class="hero-video-stage reveal" id="heroVideoStage">
+          <video
+            id="heroAmbientVideo"
+            class="hero-ambient-video"
+            src="./media/videos/ai-pulse-keynote-reel.mp4"
+            poster="./media/images/spot-openai-astra.png"
+            autoplay
+            muted
+            loop
+            playsinline
+            preload="metadata"
+          ></video>
+          <div class="hero-video-overlay">
+            <div class="hero-video-caption">
+              <span class="video-live-dot" aria-hidden="true"></span>
+              <span>2026 年末 AI 发布视觉短片 · 4 大篇章循环预览</span>
+            </div>
+            <div class="hero-video-controls">
+              <button id="heroVideoToggleBtn" class="glass-pill-btn" type="button" aria-label="暂停或继续循环预览">
+                <svg class="icon-pause" viewBox="0 0 24 24" width="13" height="13" fill="currentColor" aria-hidden="true">
+                  <rect x="6" y="4" width="4" height="16" rx="1.2" />
+                  <rect x="14" y="4" width="4" height="16" rx="1.2" />
+                </svg>
+                <svg class="icon-play" viewBox="0 0 24 24" width="13" height="13" fill="currentColor" aria-hidden="true" hidden>
+                  <path d="M7 4.5v15l12-7.5z" />
+                </svg>
+                <span id="heroVideoToggleText">暂停</span>
+              </button>
+              <button id="heroVideoExpandBtn" class="glass-pill-btn glass-pill-primary" type="button">
+                <svg viewBox="0 0 24 24" width="13" height="13" fill="currentColor" aria-hidden="true">
+                  <path d="M7 4.5v15l12-7.5z" />
+                </svg>
+                <span>全屏影院播放</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dark Obsidian Promo Radar -->
+    <section id="promos" class="section-obsidian">
+      <div class="container">
+        <div class="section-head section-head-dark reveal">
+          <p class="section-eyebrow">QUOTA &amp; HOLIDAY RADAR</p>
+          <h2 class="section-title">重置与福利雷达。</h2>
+          <p class="section-desc">实时倒计时跟踪跨年档期活动，点击任意卡片查看细则、限制条件与官方查询入口。</p>
+        </div>
+
+        <div class="promo-grid" id="promoGrid"></div>
+      </div>
+    </section>
+
+    <!-- 2-Up Bento Spotlight -->
+    <section id="spotlight" class="section-spotlight">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-eyebrow">KEYNOTE HIGHLIGHTS</p>
+          <h2 class="section-title">十二月重磅发布。</h2>
+          <p class="section-desc">从高效并行子 Agent 到 2.74 万亿稀疏 MoE，一次读懂年末模型格局。</p>
+        </div>
+
+        <div class="bento-grid" id="bentoGrid"></div>
+      </div>
+    </section>
+
+    <!-- Video Cinema Gallery -->
+    <section id="videos" class="section-videos">
+      <div class="container">
+        <div class="section-head section-head-split section-head-dark reveal">
+          <div>
+            <p class="section-eyebrow">VIDEO &amp; KEYNOTES</p>
+            <h2 class="section-title">影像馆。</h2>
+            <p class="section-desc">收录本地高清发布短片、OpenAI / Google / Anthropic 官方 YouTube 频道及国内 B 站实测合集。</p>
+          </div>
+          <div class="segmented segmented-dark" role="tablist" aria-label="视频筛选" id="videoFilterTabs">
+            <button type="button" role="tab" class="seg-btn active" data-video-filter="all" aria-selected="true">全部</button>
+            <button type="button" role="tab" class="seg-btn" data-video-filter="global" aria-selected="false">海外官方</button>
+            <button type="button" role="tab" class="seg-btn" data-video-filter="china" aria-selected="false">国内实测</button>
+            <button type="button" role="tab" class="seg-btn" data-video-filter="local" aria-selected="false">本地短片</button>
+          </div>
+        </div>
+
+        <div class="video-grid" id="videoGrid"></div>
+      </div>
+    </section>
+
+    <!-- Apple Newsroom Hub -->
+    <section id="feed" class="section-newsroom">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-eyebrow">NEWSROOM</p>
+          <h2 class="section-title">全网动态。</h2>
+          <p class="section-desc">支持按区域、分类、厂商与关键词即时检索，一键叠加实时联网快讯。</p>
+        </div>
+
+        <div class="filter-panel reveal">
+          <div class="filter-row-top">
+            <div class="segmented" role="tablist" aria-label="区域筛选" id="regionTabs">
+              <button type="button" role="tab" class="seg-btn active" data-region="all" aria-selected="true">全部</button>
+              <button type="button" role="tab" class="seg-btn" data-region="global" aria-selected="false">海外 Global</button>
+              <button type="button" role="tab" class="seg-btn" data-region="china" aria-selected="false">国内 China</button>
+            </div>
+
+            <div class="search-wrap">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="7" />
+                <path d="M20 20l-3.5-3.5" />
+              </svg>
+              <input id="searchInput" type="search" placeholder="搜索模型、厂商、重置活动…" aria-label="搜索动态" />
+            </div>
+
+            <label class="live-toggle" title="在列表中混入并高亮实时抓取的 RSS/API 快讯">
+              <input type="checkbox" id="showLiveToggle" checked />
+              <span class="toggle-track" aria-hidden="true"></span>
+              <span class="toggle-text">含实时快讯 (<span id="liveCountBadge">0</span>)</span>
+            </label>
+          </div>
+
+          <div class="filter-pills" id="categoryPills" aria-label="分类筛选">
+            <button type="button" class="pill active" data-category="all">全部</button>
+            <button type="button" class="pill" data-category="quota">额度重置</button>
+            <button type="button" class="pill" data-category="model">新模型</button>
+            <button type="button" class="pill" data-category="agent">Agent &amp; 工具</button>
+            <button type="button" class="pill" data-category="opensource">开源</button>
+            <button type="button" class="pill" data-category="safety">安全与政策</button>
+          </div>
+
+          <div class="vendor-chips" id="vendorChips" aria-label="厂商快捷筛选"></div>
+        </div>
+
+        <div class="results-bar">
+          <span id="resultsCount">正在加载动态…</span>
+          <button id="clearFiltersBtn" class="link-btn" type="button" hidden>清除筛选条件</button>
+        </div>
+
+        <div class="news-grid" id="newsGrid"></div>
+        <div class="empty-state" id="emptyState" hidden>
+          <p class="empty-title">没有找到匹配的动态</p>
+          <p class="empty-desc">尝试切换区域/分类，或清空关键词重新查看全部资讯。</p>
+          <button id="emptyResetBtn" class="btn btn-secondary" type="button">重置所有筛选</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Model Comparison Matrix -->
+    <section id="compare" class="section-compare">
+      <div class="container">
+        <div class="section-head section-head-split reveal">
+          <div>
+            <p class="section-eyebrow">COMPARE MODELS</p>
+            <h2 class="section-title">模型横向对比。</h2>
+            <p class="section-desc">汇总 12 月海内外代表模型的上下文、定价协议与近期福利。</p>
+          </div>
+          <div class="segmented" role="tablist" aria-label="对比区域筛选" id="compareRegionTabs">
+            <button type="button" role="tab" class="seg-btn active" data-compare-region="all" aria-selected="true">全部</button>
+            <button type="button" role="tab" class="seg-btn" data-compare-region="global" aria-selected="false">海外</button>
+            <button type="button" role="tab" class="seg-btn" data-compare-region="china" aria-selected="false">国内</button>
+          </div>
+        </div>
+
+        <div class="table-card reveal">
+          <div class="table-scroll">
+            <table class="compare-table" aria-label="海内外主流 AI 模型对比表">
+              <thead>
+                <tr>
+                  <th>模型</th>
+                  <th>厂商</th>
+                  <th>发布日期</th>
+                  <th>核心亮点</th>
+                  <th>上下文</th>
+                  <th>定价或协议</th>
+                  <th>近期福利</th>
+                </tr>
+              </thead>
+              <tbody id="compareTableBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Live Sources Monitor -->
+    <section id="sources" class="section-sources">
+      <div class="container">
+        <div class="section-head section-head-split reveal">
+          <div>
+            <p class="section-eyebrow">LIVE FEEDS</p>
+            <h2 class="section-title">实时信源监控。</h2>
+            <p class="section-desc">本地零依赖 Node 服务并行拉取海内外官方博客、Changelog 与社区快讯。</p>
+          </div>
+          <button id="sourcesRefreshBtn" class="btn btn-primary" type="button">
+            <svg class="spin-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 12a9 9 0 1 1-2.64-6.36" />
+              <polyline points="21 3 21 9 15 9" />
+            </svg>
+            <span>立即同步全部信源</span>
+          </button>
+        </div>
+
+        <div class="sources-grid" id="sourcesGrid"></div>
+        <p class="sources-note" id="sourcesSyncMeta">尚未在本次会话执行联网同步。点击右上角或上方按钮即可拉取最新 RSS / JSON 快讯。</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-notes">
+        <p>数据说明：精选基线情报核验截至 <strong id="footerUpdatedAt">2026-12-29 12:30 (UTC+8)</strong>。各厂商额度重置、折扣与峰谷定价可能随时调整，请以官方控制台及公告为准。</p>
+        <p>本站点为本地轻量聚合展示工具，采用原生零依赖 Node.js 服务托管，无外部跟踪脚本。支持离线回退浏览。</p>
+      </div>
+      <div class="footer-bottom">
+        <span>AI Pulse · Designed with Apple-inspired clarity.</span>
+        <div class="footer-links">
+          <a href="#hero">返回顶部</a>
+          <a href="#promos">重置福利</a>
+          <a href="#feed">全网动态</a>
+          <a href="#compare">模型对比</a>
+          <a href="#sources">实时信源</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Glass Detail Modal -->
+  <div id="detailModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-sheet">
+      <button id="modalCloseBtn" class="modal-close" type="button" aria-label="关闭详情">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <path d="M6 6l12 12M18 6L6 18" />
+        </svg>
+      </button>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Apple Cinema Video Modal -->
+  <div id="videoModal" class="modal-backdrop video-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="videoModalTitle" hidden>
+    <div class="cinema-sheet">
+      <div class="cinema-header">
+        <div class="cinema-meta">
+          <span class="cinema-eyebrow" id="videoModalEyebrow">AI PULSE CINEMA</span>
+          <h2 class="cinema-title" id="videoModalTitle">视频播放</h2>
+        </div>
+        <button id="videoModalCloseBtn" class="modal-close cinema-close" type="button" aria-label="关闭视频播放">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M6 6l12 12M18 6L6 18" />
+          </svg>
+        </button>
+      </div>
+      <div class="cinema-stage" id="videoModalStage"></div>
+      <div class="cinema-footer">
+        <p class="cinema-summary" id="videoModalSummary"></p>
+        <a id="videoModalExternalLink" class="btn btn-primary" href="#" target="_blank" rel="noopener noreferrer">前往原页观看 ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="./fallback-data.js"></script>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
