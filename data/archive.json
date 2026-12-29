@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-29T11:32:39.549Z",
+  "updatedAt": "2026-12-29T19:18:51.868Z",
   "growth": {
-    "runCount": 2,
-    "addedLastRun": 2,
-    "addedLast24h": 199,
-    "totalArchivedItems": 199,
-    "totalArchivedVideos": 48,
+    "runCount": 3,
+    "addedLastRun": 19,
+    "addedLast24h": 218,
+    "totalArchivedItems": 218,
+    "totalArchivedVideos": 49,
     "firstArchiveDate": "2025-01-24",
     "dailyStats": [
       {
@@ -62,7 +62,7 @@
       },
       {
         "date": "2026-12-29",
-        "count": 17
+        "count": 36
       }
     ]
   },
@@ -77,9 +77,9 @@
       "url": "https://openai.com/news/rss.xml",
       "state": "ok",
       "count": 25,
-      "latencyMs": 132,
+      "latencyMs": 309,
       "error": null,
-      "checkedAt": "2026-12-29T11:32:39.685Z"
+      "checkedAt": "2026-12-29T19:18:52.182Z"
     },
     {
       "id": "google-ai-rss",
@@ -90,9 +90,9 @@
       "url": "https://blog.google/technology/ai/rss/",
       "state": "ok",
       "count": 20,
-      "latencyMs": 1042,
+      "latencyMs": 1026,
       "error": null,
-      "checkedAt": "2026-12-29T11:32:40.609Z"
+      "checkedAt": "2026-12-29T19:18:52.917Z"
     },
     {
       "id": "github-changelog",
@@ -103,9 +103,9 @@
       "url": "https://github.blog/changelog/feed/",
       "state": "ok",
       "count": 4,
-      "latencyMs": 986,
+      "latencyMs": 1004,
       "error": null,
-      "checkedAt": "2026-12-29T11:32:40.554Z"
+      "checkedAt": "2026-12-29T19:18:52.897Z"
     },
     {
       "id": "hf-blog-rss",
@@ -116,9 +116,9 @@
       "url": "https://huggingface.co/blog/feed.xml",
       "state": "ok",
       "count": 25,
-      "latencyMs": 145,
+      "latencyMs": 191,
       "error": null,
-      "checkedAt": "2026-12-29T11:32:39.713Z"
+      "checkedAt": "2026-12-29T19:18:52.085Z"
     },
     {
       "id": "hn-ai-json",
@@ -129,9 +129,9 @@
       "url": "https://hn.algolia.com/api/v1/search_by_date?query=OpenAI%20OR%20Anthropic%20OR%20Gemini%20OR%20DeepSeek%20OR%20Claude&tags=story&hitsPerPage=15",
       "state": "ok",
       "count": 6,
-      "latencyMs": 667,
+      "latencyMs": 570,
       "error": null,
-      "checkedAt": "2026-12-29T11:32:40.236Z"
+      "checkedAt": "2026-12-29T19:18:52.466Z"
     },
     {
       "id": "qbitai-rss",
@@ -142,9 +142,9 @@
       "url": "https://www.qbitai.com/feed",
       "state": "ok",
       "count": 10,
-      "latencyMs": 2624,
+      "latencyMs": 1781,
       "error": null,
-      "checkedAt": "2026-12-29T11:32:42.194Z"
+      "checkedAt": "2026-12-29T19:18:53.678Z"
     },
     {
       "id": "yt-openai",
@@ -155,9 +155,9 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A",
       "state": "ok",
       "count": 8,
-      "latencyMs": 171,
+      "latencyMs": 286,
       "error": null,
-      "checkedAt": "2026-12-29T11:32:39.742Z"
+      "checkedAt": "2026-12-29T19:18:52.185Z"
     },
     {
       "id": "yt-google-devs",
@@ -168,9 +168,9 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_x5XG1OV2P6uZZ5FSM9Ttw",
       "state": "ok",
       "count": 8,
-      "latencyMs": 177,
+      "latencyMs": 1238,
       "error": null,
-      "checkedAt": "2026-12-29T11:32:39.749Z"
+      "checkedAt": "2026-12-29T19:18:53.138Z"
     },
     {
       "id": "yt-deepmind",
@@ -181,9 +181,9 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A",
       "state": "ok",
       "count": 8,
-      "latencyMs": 169,
+      "latencyMs": 1225,
       "error": null,
-      "checkedAt": "2026-12-29T11:32:39.741Z"
+      "checkedAt": "2026-12-29T19:18:53.126Z"
     },
     {
       "id": "yt-anthropic",
@@ -194,9 +194,9 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCrDwWp7EBBv4NwvScIpBDOA",
       "state": "ok",
       "count": 8,
-      "latencyMs": 174,
+      "latencyMs": 1222,
       "error": null,
-      "checkedAt": "2026-12-29T11:32:39.748Z"
+      "checkedAt": "2026-12-29T19:18:53.126Z"
     },
     {
       "id": "deepmind-blog",
@@ -207,9 +207,9 @@
       "url": "https://deepmind.google/blog/rss.xml",
       "state": "ok",
       "count": 25,
-      "latencyMs": 256,
+      "latencyMs": 340,
       "error": null,
-      "checkedAt": "2026-12-29T11:32:39.830Z"
+      "checkedAt": "2026-12-29T19:18:52.246Z"
     },
     {
       "id": "techcrunch-ai",
@@ -220,9 +220,9 @@
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "state": "ok",
       "count": 20,
-      "latencyMs": 262,
+      "latencyMs": 386,
       "error": null,
-      "checkedAt": "2026-12-29T11:32:39.837Z"
+      "checkedAt": "2026-12-29T19:18:52.293Z"
     },
     {
       "id": "verge-ai",
@@ -233,9 +233,9 @@
       "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
       "state": "ok",
       "count": 10,
-      "latencyMs": 297,
+      "latencyMs": 456,
       "error": null,
-      "checkedAt": "2026-12-29T11:32:39.872Z"
+      "checkedAt": "2026-12-29T19:18:52.364Z"
     },
     {
       "id": "simon-willison",
@@ -246,9 +246,9 @@
       "url": "https://simonwillison.net/atom/everything/",
       "state": "ok",
       "count": 8,
-      "latencyMs": 368,
+      "latencyMs": 542,
       "error": null,
-      "checkedAt": "2026-12-29T11:32:39.944Z"
+      "checkedAt": "2026-12-29T19:18:52.451Z"
     },
     {
       "id": "mit-tr-ai",
@@ -259,9 +259,9 @@
       "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
       "state": "ok",
       "count": 10,
-      "latencyMs": 361,
+      "latencyMs": 583,
       "error": null,
-      "checkedAt": "2026-12-29T11:32:39.937Z"
+      "checkedAt": "2026-12-29T19:18:52.492Z"
     },
     {
       "id": "nvidia-blog",
@@ -272,9 +272,9 @@
       "url": "https://blogs.nvidia.com/feed/",
       "state": "ok",
       "count": 18,
-      "latencyMs": 412,
+      "latencyMs": 716,
       "error": null,
-      "checkedAt": "2026-12-29T11:32:39.989Z"
+      "checkedAt": "2026-12-29T19:18:52.626Z"
     },
     {
       "id": "ithome-ai",
@@ -284,10 +284,10 @@
       "homepage": "https://www.ithome.com/",
       "url": "https://www.ithome.com/rss/",
       "state": "ok",
-      "count": 7,
-      "latencyMs": 937,
+      "count": 10,
+      "latencyMs": 877,
       "error": null,
-      "checkedAt": "2026-12-29T11:32:40.514Z"
+      "checkedAt": "2026-12-29T19:18:52.788Z"
     },
     {
       "id": "solidot-ai",
@@ -298,9 +298,9 @@
       "url": "https://www.solidot.org/index.rss",
       "state": "ok",
       "count": 7,
-      "latencyMs": 2237,
+      "latencyMs": 2043,
       "error": null,
-      "checkedAt": "2026-12-29T11:32:41.814Z"
+      "checkedAt": "2026-12-29T19:18:53.955Z"
     },
     {
       "id": "sspai-ai",
@@ -311,9 +311,9 @@
       "url": "https://sspai.com/feed",
       "state": "ok",
       "count": 4,
-      "latencyMs": 2213,
+      "latencyMs": 2104,
       "error": null,
-      "checkedAt": "2026-12-29T11:32:41.792Z"
+      "checkedAt": "2026-12-29T19:18:54.018Z"
     },
     {
       "id": "yt-huggingface",
@@ -324,9 +324,9 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHlNU7kIZhRgSbhHvFoy72w",
       "state": "ok",
       "count": 8,
-      "latencyMs": 936,
+      "latencyMs": 1895,
       "error": null,
-      "checkedAt": "2026-12-29T11:32:40.515Z"
+      "checkedAt": "2026-12-29T19:18:53.810Z"
     },
     {
       "id": "yt-nvidia",
@@ -337,12 +337,506 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHuiy8bXnmK5nisYHUd1J5g",
       "state": "ok",
       "count": 8,
-      "latencyMs": 932,
+      "latencyMs": 1896,
       "error": null,
-      "checkedAt": "2026-12-29T11:32:40.512Z"
+      "checkedAt": "2026-12-29T19:18:53.811Z"
     }
   ],
   "items": [
+    {
+      "id": "live-google-ai-rss-aHR0cHM6Ly9ibG",
+      "title": "60 of our biggest announcements in 2026",
+      "subtitle": "Google AI Blog 实时快讯",
+      "company": "Google",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-29",
+      "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+      "bullets": [
+        "信源：Google AI Blog（实时抓取）",
+        "归类：海外 · Google",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "Google AI Blog",
+        "Google"
+      ],
+      "sourceName": "Google AI Blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "blue",
+      "firstSeenAt": "2026-12-29T19:18:51.868Z"
+    },
+    {
+      "id": "live-google-ai-rss-aHR0cHM6Ly9ibG",
+      "title": "The latest AI news we announced in December 2026",
+      "subtitle": "Google AI Blog 实时快讯",
+      "company": "Google",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-29",
+      "summary": "Here are Google’s latest AI updates from December 2026",
+      "bullets": [
+        "信源：Google AI Blog（实时抓取）",
+        "归类：海外 · Google",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "Google AI Blog",
+        "Google"
+      ],
+      "sourceName": "Google AI Blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "blue",
+      "firstSeenAt": "2026-12-29T19:18:51.868Z"
+    },
+    {
+      "id": "live-techcrunch-ai-aHR0cHM6Ly90ZW",
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "subtitle": "TechCrunch AI 实时快讯",
+      "company": "NVIDIA",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-29",
+      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+      "bullets": [
+        "信源：TechCrunch AI（实时抓取）",
+        "归类：海外 · NVIDIA",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "TechCrunch AI",
+        "NVIDIA"
+      ],
+      "sourceName": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "emerald",
+      "firstSeenAt": "2026-12-29T19:18:51.868Z"
+    },
+    {
+      "id": "live-techcrunch-ai-aHR0cHM6Ly90ZW",
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "subtitle": "TechCrunch AI 实时快讯",
+      "company": "海外媒体",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-29",
+      "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and…",
+      "bullets": [
+        "信源：TechCrunch AI（实时抓取）",
+        "归类：海外 · 海外媒体",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "TechCrunch AI",
+        "海外媒体"
+      ],
+      "sourceName": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T19:18:51.868Z"
+    },
+    {
+      "id": "live-verge-ai-aHR0cHM6Ly93d3",
+      "title": "PlayStation has been training AI on your personal data for months",
+      "subtitle": "The Verge AI 实时快讯",
+      "company": "海外媒体",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-29",
+      "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change o…",
+      "bullets": [
+        "信源：The Verge AI（实时抓取）",
+        "归类：海外 · 海外媒体",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "The Verge AI",
+        "海外媒体"
+      ],
+      "sourceName": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T19:18:51.868Z"
+    },
+    {
+      "id": "live-verge-ai-aHR0cHM6Ly93d3",
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "subtitle": "The Verge AI 实时快讯",
+      "company": "Anthropic",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-29",
+      "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable …",
+      "bullets": [
+        "信源：The Verge AI（实时抓取）",
+        "归类：海外 · Anthropic",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "The Verge AI",
+        "Anthropic"
+      ],
+      "sourceName": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "terracotta",
+      "firstSeenAt": "2026-12-29T19:18:51.868Z"
+    },
+    {
+      "id": "live-verge-ai-aHR0cHM6Ly93d3",
+      "title": "A guide to Congress’ big plans for Big Tech",
+      "subtitle": "The Verge AI 实时快讯",
+      "company": "海外媒体",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-29",
+      "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election wa…",
+      "bullets": [
+        "信源：The Verge AI（实时抓取）",
+        "归类：海外 · 海外媒体",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "The Verge AI",
+        "海外媒体"
+      ],
+      "sourceName": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-29T19:18:51.868Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "华为 MatePad Pro 13.2 2023 等平板获 HarmonyOS 7.0.0.130 升级，实装 AI 快捷栏等功能",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "model",
+      "date": "2026-12-29",
+      "summary": "IT之家 12 月 29 日消息，华为 MatePad Pro 13.2 2023 等旧款平板现已开启鸿蒙 HarmonyOS 7.0.0.130 SP6 版本升级，带来了 AI 快捷栏，同时还新增小艺帮记跨端同步、笔记胶带、文件标签、轮班制闹钟等功能。 ▲ IT之家开箱：华为 MatePad Pro 13.2 英寸「罗兰紫」图赏 IT之家附华为 Mat…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "国内快讯"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/049/437.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2026-12-29T19:18:51.868Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "没可能选骁龙：消息称小米中折叠手机属最高端系列产品，下一代继续搭载自研芯片",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "model",
+      "date": "2026-12-29",
+      "summary": "IT之家 12 月 29 日消息，今年 9 月，在小米秋季旗舰新品发布会上，小米中折叠手机 —— Xiaomi 18 Fold 正式发布，首发自研旗舰芯玄戒 O3，定价 10999 元起（ 本月初，该机全版本涨价 1000 元，起售价升至 11999 元 ）。 ▲ IT之家实拍：小米 18 Fold 暖金白折叠屏手机图赏 小米创办人、董事长兼 CEO 雷…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "国内快讯"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/049/436.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2026-12-29T19:18:51.868Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "万志强谈魅族花 3000 万定制 4 英寸小方屏，称再不会有人为行业创新干这种“傻事”",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "model",
+      "date": "2026-12-29",
+      "summary": "IT之家 12 月 29 日消息，魅族 AI 小方块已定档 1 月 6 日 14:30 发布。根据魅族科技官方最新预热，魅族花费 3000 万为 AI 小方块定制了一块 4 英寸柔性 AMOLED 小方屏，支持原生 10bit 色深、120Hz 多档高刷。 DreamGoGo 创始人、前星纪魅族中国区 CMO 万志强今日发文，谈及了魅族花 3000 万定…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "国内快讯"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/049/433.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2026-12-29T19:18:51.868Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "字节跳动发布 SeedWorld 世界模型：支持 4D 场景构建、子弹时间及多视角生成",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "字节豆包",
+      "region": "china",
+      "category": "model",
+      "date": "2026-12-29",
+      "summary": "IT之家 12 月 29 日消息，字节跳动今日发文，宣布正式推出 SeedWorld 世界模型，并探索 Programmable World Model（可编程世界模型）新范式。 世界模型不仅需要模拟真实世界的外观，还需要理解并呈现世界运行的内在规律。 据字节官方介绍，SeedWorld 支持生成具有高真实感、原生音效和清晰几何结构的动态世界，允许用户精…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：国内 · 字节豆包",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "字节豆包"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/049/429.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "indigo",
+      "firstSeenAt": "2026-12-29T19:18:51.868Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "韩国警方破获利用 AI 参与美国大学入学考试作弊案，30 人被移送检方",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "model",
+      "date": "2026-12-29",
+      "summary": "IT之家 12 月 29 日消息，据韩国《朝鲜日报》（Chosun Ilbo）当地时间 12 月 29 日报道，韩国警方已逮捕并将 30 名涉嫌在美国大学入学考试中进行有组织作弊的人员移送检方，涉案人员包括留学机构院长、中间人、考生及家长。 ACT 考试作弊嫌疑人搜查扣押现场，图源：首尔地方警察厅 首尔警察厅网络调查队 29 日通报称，已于本月 24 日…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "国内快讯"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/049/427.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2026-12-29T19:18:51.868Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "谷歌 Gemini 4 测试环境遭入侵：Carbon、Hydrogen 部分模型代码被窃取，正与执法部门合作调查",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "Google",
+      "region": "global",
+      "category": "safety",
+      "date": "2026-12-29",
+      "summary": "IT之家 12 月 29 日消息，谷歌今日发布安全公告，称公司于 2026 年 12 月 24 日至 25 日遭遇网络入侵事件。 其中一名攻击者利用涉及员工凭证的漏洞，未经授权访问谷歌托管 Gemini 模型的独立云端测试环境，并获取了两个 AI 模型部分版本的代码副本，分别为 Gemini 4 Hydrogen 和 Gemini 4 Carbon。 谷…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：海外 · Google",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "Google"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/049/424.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "blue",
+      "firstSeenAt": "2026-12-29T19:18:51.868Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "GEEKOM 预告配备 LPCAMM2 的 X7 358H 笔电，支持 9600MT/s 内存速率",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "model",
+      "date": "2026-12-29",
+      "summary": "IT之家 12 月 29 日消息，迷你主机与笔记本电脑制造商 GEEKOM（积核）今日宣布将以 \"Your AI Era, Powered by GEEKOM.\" 为主题参展 CES 2027。 该企业将在本届消费电子展上带来一系列产品，包括IT之家此前报道过的 A10 Ultra 迷你主机、GeekBook G16 Mega 笔记本电脑 ，还有四机合计…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "国内快讯"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/049/421.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2026-12-29T19:18:51.868Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "瑞莎推出 2499 元 mcDuck 开源双足机器人开发套件：ZERO 3W 主控、15 颗 TTL 舵机，同步推出五款配件",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "opensource",
+      "date": "2026-12-29",
+      "summary": "IT之家 12 月 29 日消息，开源硬件厂商瑞莎（Radxa）昨日宣布推出 mcDuck 开源双足机器人开发套件并开放预售，预售价 2499 元。 京东 RADXA 瑞莎 Radxa mcDuck 麦克鸭【不含机身 3D 打印结构】 开源双足机器人开发套件 MicroDuck 替代方案 15 自由度 强化学习 Microduck 开发套件 2499 元…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "国内快讯"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/049/419.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2026-12-29T19:18:51.868Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "华为 Mate X8 大折旗舰机获鸿蒙 HarmonyOS 7.0.0.136 升级，小艺伴随式 AI 等功能上线",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "model",
+      "date": "2026-12-29",
+      "summary": "IT之家 12 月 29 日消息，华为最新大折叠旗舰手机 —— Mate X8 今日开启了鸿蒙 HarmonyOS 7.0.0.136 SP15 版本升级，包体大小约 8.11GB。新版本带来了小艺伴随式 AI，同时提升了相机成片回看功能使用体验等。 IT之家附华为 Mate X8 此次更新内容如下： 小艺 新增小艺伴随式 AI 功能 ，双击底部小艺导航…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "国内快讯"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/049/417.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2026-12-29T19:18:51.868Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "狂揽数百万播放量：UP 主耗时 5 天用 AI 打造 103 分钟《鬼灭之刃》电影，最终还是撞上版权红线",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "model",
+      "date": "2026-12-29",
+      "summary": "IT之家 12 月 29 日消息，一位 UP 主“AIGC 焦千夜（Ezjie）”于 12 月 26 日在多个视频平台投稿了一部完全由 AI 制作、时长达 103 分钟的《鬼灭之刃》粉丝自制电影，相应视频在公开后迅速走红，但不到两天便因版权问题在 YouTube/X 平台被下架，B站目前仍能够正常播放。 根据 UP 主描述，这部 AI 生成作品改编自《鬼…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "国内快讯"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/049/416.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2026-12-29T19:18:51.868Z"
+    },
+    {
+      "id": "live-solidot-ai-aHR0cHM6Ly93d3",
+      "title": "Google 称其 Gemini 4 Hydrogen 和 Carbon 代码被盗",
+      "subtitle": "Solidot 奇客 · AI 实时快讯",
+      "company": "Google",
+      "region": "global",
+      "category": "safety",
+      "date": "2026-12-29",
+      "summary": "Google 官方博客称，12 月 24-25 日该公司一个托管 Gemini 模型的独立云测试环境遭到入侵，攻击者利用涉及一个员工凭证的漏洞拷贝了 Gemini 4 Hydrogen 和 Gemini 4 Carbon 模型代码的副本。Google 已经切断了攻击者的访问，目前没有迹象表明模型遭到篡改、有内部人员参与，或客户数据、用户数据及训练数据被未…",
+      "bullets": [
+        "信源：Solidot 奇客 · AI（实时抓取）",
+        "归类：海外 · Google",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "Solidot 奇客 · AI",
+        "Google"
+      ],
+      "sourceName": "Solidot 奇客 · AI",
+      "sourceUrl": "https://www.solidot.org/story?sid=86291",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "blue",
+      "firstSeenAt": "2026-12-29T19:18:51.868Z"
+    },
+    {
+      "id": "live-solidot-ai-aHR0cHM6Ly93d3",
+      "title": "主流媒体的评论版面出现越来越多的 AI 生成内容",
+      "subtitle": "Solidot 奇客 · AI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "model",
+      "date": "2026-12-29",
+      "summary": "美国媒体的观点与评论版面（Op-Ed）出现越来越多的 AI 生成内容。今年夏天，亿万富翁、前对冲基金经理 Stanley Druckenmille 拒绝为一篇投稿给《华尔街日报》的 AI 生成评论《Let the Bond Market Speak》道歉，在读者发现该文的语言风格与大模型如出一辙之后，Druckenmiller 回应说他现在写什么都用 A…",
+      "bullets": [
+        "信源：Solidot 奇客 · AI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "Solidot 奇客 · AI",
+        "国内快讯"
+      ],
+      "sourceName": "Solidot 奇客 · AI",
+      "sourceUrl": "https://www.solidot.org/story?sid=86289",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2026-12-29T19:18:51.868Z"
+    },
     {
       "id": "live-ithome-ai-aHR0cHM6Ly93d3",
       "title": "英国最大招聘公司掌门人：AI 正“吞噬”就业岗位，毕业生岗位四年暴跌近八成",
@@ -5519,6 +6013,25 @@
     }
   ],
   "videos": [
+    {
+      "id": "live-yt-xEwKzkeVC-I",
+      "videoId": "xEwKzkeVC-I",
+      "title": "What's new in Transformers.js 4.4?",
+      "company": "Hugging Face",
+      "sourceName": "Hugging Face YT",
+      "sourceType": "youtube",
+      "region": "global",
+      "date": "2026-12-29",
+      "duration": "官方视频",
+      "summary": "We just released Transformers.js 4.4. Here are three things you can try with it: 1. Read a tool call straight from the chat message when y…",
+      "thumbnail": "https://i.ytimg.com/vi/xEwKzkeVC-I/hqdefault.jpg",
+      "fallbackImage": "./media/images/editorial-opensource.png",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/xEwKzkeVC-I?autoplay=1&rel=0",
+      "watchUrl": "https://www.youtube.com/watch?v=xEwKzkeVC-I",
+      "featured": false,
+      "isLive": true,
+      "firstSeenAt": "2026-12-29T19:18:51.868Z"
+    },
     {
       "id": "live-yt-9P0eQm-Jxcc",
       "videoId": "9P0eQm-Jxcc",
