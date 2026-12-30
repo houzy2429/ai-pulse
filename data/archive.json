@@ -1,17 +1,13 @@
 {
-  "updatedAt": "2026-12-29T19:18:51.868Z",
+  "updatedAt": "2026-12-30T01:43:15.053Z",
   "growth": {
-    "runCount": 3,
-    "addedLastRun": 19,
-    "addedLast24h": 218,
-    "totalArchivedItems": 218,
-    "totalArchivedVideos": 49,
+    "runCount": 4,
+    "addedLastRun": 15,
+    "addedLast24h": 233,
+    "totalArchivedItems": 233,
+    "totalArchivedVideos": 50,
     "firstArchiveDate": "2025-01-24",
     "dailyStats": [
-      {
-        "date": "2026-12-16",
-        "count": 9
-      },
       {
         "date": "2026-12-17",
         "count": 11
@@ -62,11 +58,27 @@
       },
       {
         "date": "2026-12-29",
-        "count": 36
+        "count": 46
+      },
+      {
+        "date": "2026-12-30",
+        "count": 5
       }
     ]
   },
-  "autoPromos": [],
+  "autoPromos": [
+    {
+      "id": "auto-live-ithome-ai-aHR0cHM6Ly93d3",
+      "newsId": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "company": "国内快讯",
+      "region": "china",
+      "date": "2026-12-29",
+      "title": "IT早报 1230：2027 国补政策公布家电手机燃油车退出；96GB 显存摩尔线程 MTT S180 显卡发布；日媒称中国 AI 向华为半导体集结；美国涉军名单移除长鑫存储...",
+      "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 30 日星期三，今天的重要科技资讯有： 1. 2027 年“两新”政策“上新”，新闻联播明确手机等品类不再进入补贴范围 国家发展改革委、财政部于 12 月 28 日联合印发《关于 2027 年实施大规模设备更新和消费品以旧换新政策的通知》（发改环资〔2026〕1897 号），明确 2027 年“两…",
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/049/448.htm"
+    }
+  ],
   "feedStatus": [
     {
       "id": "openai-rss",
@@ -77,9 +89,9 @@
       "url": "https://openai.com/news/rss.xml",
       "state": "ok",
       "count": 25,
-      "latencyMs": 309,
+      "latencyMs": 177,
       "error": null,
-      "checkedAt": "2026-12-29T19:18:52.182Z"
+      "checkedAt": "2026-12-30T01:43:15.235Z"
     },
     {
       "id": "google-ai-rss",
@@ -90,9 +102,9 @@
       "url": "https://blog.google/technology/ai/rss/",
       "state": "ok",
       "count": 20,
-      "latencyMs": 1026,
+      "latencyMs": 1121,
       "error": null,
-      "checkedAt": "2026-12-29T19:18:52.917Z"
+      "checkedAt": "2026-12-30T01:43:16.192Z"
     },
     {
       "id": "github-changelog",
@@ -103,9 +115,9 @@
       "url": "https://github.blog/changelog/feed/",
       "state": "ok",
       "count": 4,
-      "latencyMs": 1004,
+      "latencyMs": 1102,
       "error": null,
-      "checkedAt": "2026-12-29T19:18:52.897Z"
+      "checkedAt": "2026-12-30T01:43:16.174Z"
     },
     {
       "id": "hf-blog-rss",
@@ -116,9 +128,9 @@
       "url": "https://huggingface.co/blog/feed.xml",
       "state": "ok",
       "count": 25,
-      "latencyMs": 191,
+      "latencyMs": 135,
       "error": null,
-      "checkedAt": "2026-12-29T19:18:52.085Z"
+      "checkedAt": "2026-12-30T01:43:15.207Z"
     },
     {
       "id": "hn-ai-json",
@@ -129,9 +141,9 @@
       "url": "https://hn.algolia.com/api/v1/search_by_date?query=OpenAI%20OR%20Anthropic%20OR%20Gemini%20OR%20DeepSeek%20OR%20Claude&tags=story&hitsPerPage=15",
       "state": "ok",
       "count": 6,
-      "latencyMs": 570,
+      "latencyMs": 382,
       "error": null,
-      "checkedAt": "2026-12-29T19:18:52.466Z"
+      "checkedAt": "2026-12-30T01:43:15.455Z"
     },
     {
       "id": "qbitai-rss",
@@ -142,9 +154,9 @@
       "url": "https://www.qbitai.com/feed",
       "state": "ok",
       "count": 10,
-      "latencyMs": 1781,
+      "latencyMs": 1946,
       "error": null,
-      "checkedAt": "2026-12-29T19:18:53.678Z"
+      "checkedAt": "2026-12-30T01:43:17.020Z"
     },
     {
       "id": "yt-openai",
@@ -155,9 +167,9 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A",
       "state": "ok",
       "count": 8,
-      "latencyMs": 286,
+      "latencyMs": 244,
       "error": null,
-      "checkedAt": "2026-12-29T19:18:52.185Z"
+      "checkedAt": "2026-12-30T01:43:15.318Z"
     },
     {
       "id": "yt-google-devs",
@@ -168,9 +180,9 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_x5XG1OV2P6uZZ5FSM9Ttw",
       "state": "ok",
       "count": 8,
-      "latencyMs": 1238,
+      "latencyMs": 330,
       "error": null,
-      "checkedAt": "2026-12-29T19:18:53.138Z"
+      "checkedAt": "2026-12-30T01:43:15.405Z"
     },
     {
       "id": "yt-deepmind",
@@ -181,9 +193,9 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A",
       "state": "ok",
       "count": 8,
-      "latencyMs": 1225,
+      "latencyMs": 244,
       "error": null,
-      "checkedAt": "2026-12-29T19:18:53.126Z"
+      "checkedAt": "2026-12-30T01:43:15.319Z"
     },
     {
       "id": "yt-anthropic",
@@ -194,9 +206,9 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCrDwWp7EBBv4NwvScIpBDOA",
       "state": "ok",
       "count": 8,
-      "latencyMs": 1222,
+      "latencyMs": 244,
       "error": null,
-      "checkedAt": "2026-12-29T19:18:53.126Z"
+      "checkedAt": "2026-12-30T01:43:15.320Z"
     },
     {
       "id": "deepmind-blog",
@@ -207,9 +219,9 @@
       "url": "https://deepmind.google/blog/rss.xml",
       "state": "ok",
       "count": 25,
-      "latencyMs": 340,
+      "latencyMs": 312,
       "error": null,
-      "checkedAt": "2026-12-29T19:18:52.246Z"
+      "checkedAt": "2026-12-30T01:43:15.389Z"
     },
     {
       "id": "techcrunch-ai",
@@ -220,9 +232,9 @@
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "state": "ok",
       "count": 20,
-      "latencyMs": 386,
+      "latencyMs": 352,
       "error": null,
-      "checkedAt": "2026-12-29T19:18:52.293Z"
+      "checkedAt": "2026-12-30T01:43:15.430Z"
     },
     {
       "id": "verge-ai",
@@ -233,9 +245,9 @@
       "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
       "state": "ok",
       "count": 10,
-      "latencyMs": 456,
+      "latencyMs": 399,
       "error": null,
-      "checkedAt": "2026-12-29T19:18:52.364Z"
+      "checkedAt": "2026-12-30T01:43:15.477Z"
     },
     {
       "id": "simon-willison",
@@ -245,10 +257,10 @@
       "homepage": "https://simonwillison.net/",
       "url": "https://simonwillison.net/atom/everything/",
       "state": "ok",
-      "count": 8,
-      "latencyMs": 542,
+      "count": 9,
+      "latencyMs": 499,
       "error": null,
-      "checkedAt": "2026-12-29T19:18:52.451Z"
+      "checkedAt": "2026-12-30T01:43:15.577Z"
     },
     {
       "id": "mit-tr-ai",
@@ -259,9 +271,9 @@
       "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
       "state": "ok",
       "count": 10,
-      "latencyMs": 583,
+      "latencyMs": 521,
       "error": null,
-      "checkedAt": "2026-12-29T19:18:52.492Z"
+      "checkedAt": "2026-12-30T01:43:15.600Z"
     },
     {
       "id": "nvidia-blog",
@@ -272,9 +284,9 @@
       "url": "https://blogs.nvidia.com/feed/",
       "state": "ok",
       "count": 18,
-      "latencyMs": 716,
+      "latencyMs": 540,
       "error": null,
-      "checkedAt": "2026-12-29T19:18:52.626Z"
+      "checkedAt": "2026-12-30T01:43:15.619Z"
     },
     {
       "id": "ithome-ai",
@@ -284,10 +296,10 @@
       "homepage": "https://www.ithome.com/",
       "url": "https://www.ithome.com/rss/",
       "state": "ok",
-      "count": 10,
-      "latencyMs": 877,
+      "count": 9,
+      "latencyMs": 881,
       "error": null,
-      "checkedAt": "2026-12-29T19:18:52.788Z"
+      "checkedAt": "2026-12-30T01:43:15.960Z"
     },
     {
       "id": "solidot-ai",
@@ -298,9 +310,9 @@
       "url": "https://www.solidot.org/index.rss",
       "state": "ok",
       "count": 7,
-      "latencyMs": 2043,
+      "latencyMs": 1870,
       "error": null,
-      "checkedAt": "2026-12-29T19:18:53.955Z"
+      "checkedAt": "2026-12-30T01:43:16.951Z"
     },
     {
       "id": "sspai-ai",
@@ -310,10 +322,10 @@
       "homepage": "https://sspai.com/",
       "url": "https://sspai.com/feed",
       "state": "ok",
-      "count": 4,
-      "latencyMs": 2104,
+      "count": 5,
+      "latencyMs": 2035,
       "error": null,
-      "checkedAt": "2026-12-29T19:18:54.018Z"
+      "checkedAt": "2026-12-30T01:43:17.117Z"
     },
     {
       "id": "yt-huggingface",
@@ -324,9 +336,9 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHlNU7kIZhRgSbhHvFoy72w",
       "state": "ok",
       "count": 8,
-      "latencyMs": 1895,
+      "latencyMs": 1118,
       "error": null,
-      "checkedAt": "2026-12-29T19:18:53.810Z"
+      "checkedAt": "2026-12-30T01:43:16.200Z"
     },
     {
       "id": "yt-nvidia",
@@ -337,12 +349,402 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHuiy8bXnmK5nisYHUd1J5g",
       "state": "ok",
       "count": 8,
-      "latencyMs": 1896,
+      "latencyMs": 1029,
       "error": null,
-      "checkedAt": "2026-12-29T19:18:53.811Z"
+      "checkedAt": "2026-12-30T01:43:16.112Z"
     }
   ],
   "items": [
+    {
+      "id": "live-techcrunch-ai-aHR0cHM6Ly90ZW",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "subtitle": "TechCrunch AI 实时快讯",
+      "company": "海外媒体",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-30",
+      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "bullets": [
+        "信源：TechCrunch AI（实时抓取）",
+        "归类：海外 · 海外媒体",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "TechCrunch AI",
+        "海外媒体"
+      ],
+      "sourceName": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-30T01:43:15.053Z"
+    },
+    {
+      "id": "live-simon-willison-aHR0cHM6Ly9zaW",
+      "title": "Jarvis",
+      "subtitle": "Simon Willison 实时快讯",
+      "company": "OpenAI",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-30",
+      "summary": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarv…",
+      "bullets": [
+        "信源：Simon Willison（实时抓取）",
+        "归类：海外 · OpenAI",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "Simon Willison",
+        "OpenAI"
+      ],
+      "sourceName": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net/2026/Dec/30/jarvis/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "emerald",
+      "firstSeenAt": "2026-12-30T01:43:15.053Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "本地 AI 算力暴涨 492.31%：英特尔 Nova Lake 迎史诗级 NPU 升级，支持 50MHz 逐级超频微调",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "model",
+      "date": "2026-12-30",
+      "summary": "IT之家 12 月 30 日消息，消息源 @jaykihn0 昨日（12 月 29 日）在 X 平台发布推文，爆料称英特尔 Nova Lake（即酷睿 Ultra 4000 系列）的第六代 NPU（NPU 6）有望将支持超频， 频率可按 50 MHz 步长逐级调整。 IT之家援引推文介绍，NPU 6 配备 4 个计算单元，多数单元的运行频率为 2.35 …",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "国内快讯"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/049/461.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2026-12-30T01:43:15.053Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "20 → 24 核：英特尔酷睿 Ultra 7 4850K 处理器性能较前代暴涨 32%",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "model",
+      "date": "2026-12-30",
+      "summary": "IT之家 12 月 30 日消息，科技媒体 Wccftech 昨日（12 月 29 日）发布博文，报道称 英特尔酷睿 Ultra 7 4850K 处理器现身 GeekBench 跑分库 后，近期再次现身 BAPCo CrossMark 2 测试数据库，再度曝光性能成绩。 BAPCo 页面确认，该芯片拥有 24 个核心，由 8 个性能核心、12 个高效核心…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "国内快讯"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/049/459.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2026-12-30T01:43:15.053Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "三星打破子公司 20 年铁饭碗，首次引入外部强援研发超级“内存挑拣机器人”",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "model",
+      "date": "2026-12-30",
+      "summary": "IT之家 12 月 30 日消息，韩媒 The Elec 昨日（12 月 29 日）发布博文，报道称三星携手 TechWing 联合开发新一代内存测试分选机， 有望终结 Semes 长达二十余年的独家供应格局。 IT之家注：内存测试分选机（Memory Test Handler）是半导体后道测试环节的自动化设备，负责搬运封装好的内存芯片，并把芯片连接到测…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "国内快讯"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/049/456.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2026-12-30T01:43:15.053Z"
+    },
+    {
+      "id": "live-techcrunch-ai-aHR0cHM6Ly90ZW",
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "subtitle": "TechCrunch AI 实时快讯",
+      "company": "海外媒体",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-29",
+      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+      "bullets": [
+        "信源：TechCrunch AI（实时抓取）",
+        "归类：海外 · 海外媒体",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "TechCrunch AI",
+        "海外媒体"
+      ],
+      "sourceName": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-30T01:43:15.053Z"
+    },
+    {
+      "id": "live-techcrunch-ai-aHR0cHM6Ly90ZW",
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "subtitle": "TechCrunch AI 实时快讯",
+      "company": "海外媒体",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-29",
+      "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to fo…",
+      "bullets": [
+        "信源：TechCrunch AI（实时抓取）",
+        "归类：海外 · 海外媒体",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "TechCrunch AI",
+        "海外媒体"
+      ],
+      "sourceName": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-30T01:43:15.053Z"
+    },
+    {
+      "id": "live-verge-ai-aHR0cHM6Ly93d3",
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "subtitle": "The Verge AI 实时快讯",
+      "company": "海外媒体",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-29",
+      "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outru…",
+      "bullets": [
+        "信源：The Verge AI（实时抓取）",
+        "归类：海外 · 海外媒体",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "The Verge AI",
+        "海外媒体"
+      ],
+      "sourceName": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-30T01:43:15.053Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "谷歌承认旗下两款最强 Gemini 4 AI 模型被盗，曝 FBI 介入调查",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "Google",
+      "region": "global",
+      "category": "safety",
+      "date": "2026-12-29",
+      "summary": "IT之家 12 月 30 日消息，据彭博社今天（30 日）早间报道，谷歌披露，一名黑客攻入部署 Gemini 模型的云端测试环境，窃取了模型代码副本。 越来越多的不法分子盯上 AI 模型开发商，试图攻入内部系统， 获取尚未发布的模型 。当地时间 29 日，谷歌云首席信息安全官克里斯 · 贝茨发文透露，谷歌近期发现有人试图窃取谷歌及其他开发商的代码。他还提…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：海外 · Google",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "Google"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/049/450.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "blue",
+      "firstSeenAt": "2026-12-30T01:43:15.053Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "马斯克、奥尔特曼、阿莫迪等五大 AI 巨头掌门人明年 2 月赴美国国会，就 AI 安全问题作证",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "Anthropic",
+      "region": "global",
+      "category": "safety",
+      "date": "2026-12-29",
+      "summary": "IT之家 12 月 30 日消息，据彭博社报道，OpenAI、Anthropic、Alphabet、Meta 和 SpaceX 五家科技与 AI 企业的 CEO，将在 2027 年 2 月 9 日出席美国众议院听证会， 就 AI 技术安全问题作证 。 据美国众议院能源与商务委员会主席的弗兰克 · 帕隆披露，出席听证会的人包括 SpaceX 的埃隆 · 马…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：海外 · Anthropic",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "Anthropic"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/049/449.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "terracotta",
+      "firstSeenAt": "2026-12-30T01:43:15.053Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "IT早报 1230：2027 国补政策公布家电手机燃油车退出；96GB 显存摩尔线程 MTT S180 显卡发布；日媒称中国 AI 向华为半导体集结；美国涉军名单移除长鑫存储...",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "safety",
+      "date": "2026-12-29",
+      "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 30 日星期三，今天的重要科技资讯有： 1. 2027 年“两新”政策“上新”，新闻联播明确手机等品类不再进入补贴范围 国家发展改革委、财政部于 12 月 28 日联合印发《关于 2027 年实施大规模设备更新和消费品以旧换新政策的通知》（发改环资〔2026〕1897 号），明确 2027 年“两…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "国内快讯"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/049/448.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2026-12-30T01:43:15.053Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "Meta 首席 AI 官汪滔被曝私下称“人类太蠢了”，本人回应称部分言论遭断章取义",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "model",
+      "date": "2026-12-29",
+      "summary": "IT之家 12 月 30 日消息，据《纽约时报》今日报道，Meta 首席 AI 官汪滔最近在美国加州出席一场闭门大会，部分言论引发争议。 ▲ 汪滔，图源：Meta 在纽时获取的一段录音中，汪滔说道：“ 我们真是一群弱智 ， 人类太蠢了 。AI 在创办企业方面肯定会比人类更出色。” 他当时还表示，有效利他主义者“几乎在所有事情上的看法都是对的”。AI 将取…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "国内快讯"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/049/445.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2026-12-30T01:43:15.053Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "Anthropic 工程师就 Claude 桌面版“越界”防欺诈测试致歉：大家完全有理由生气",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "Anthropic",
+      "region": "global",
+      "category": "agent",
+      "date": "2026-12-29",
+      "summary": "IT之家 12 月 30 日消息，Anthropic 悄然在 Claude 桌面版中开展防欺诈测试，部分批评者质疑此举“堪比间谍软件”。为此，Anthropic 一名工程师公开道歉。 当地时间 29 日，Anthropic 旗下 Claude Code 团队工程师艾迪 · 奥斯马尼在 X 上发帖说：“我想向大家道个歉。Claude 应用里有一项系统指纹检…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：海外 · Anthropic",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "Anthropic"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/049/444.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "terracotta",
+      "firstSeenAt": "2026-12-30T01:43:15.053Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "谷歌 AI 芯片产量明年或将追平英伟达，消息称 Meta 已同意大笔 TPU 算力订单",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "NVIDIA",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-29",
+      "summary": "IT之家 12 月 30 日消息，据路透社今天报道，两名知情人士透露，谷歌正扩大自研 AI 芯片的对外销售规模，不再局限于自家数据中心。该公司预计， 明年其在台积电等代工厂的新品产量将与英伟达大致持平 。 另一名知情人士透露， Meta 最近同意从谷歌与黑石集团的合资企业 Crux AI 租下 2027 年大部分 TPU 算力 。 谷歌及 Crux AI…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：海外 · NVIDIA",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "NVIDIA"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/049/442.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "emerald",
+      "firstSeenAt": "2026-12-30T01:43:15.053Z"
+    },
+    {
+      "id": "live-sspai-ai-aHR0cHM6Ly9zc3",
+      "title": "派早报：摩尔线程发布 MTT S180 显卡等多款新品、2027 年两新政策公布等",
+      "subtitle": "少数派 · AI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "safety",
+      "date": "2026-12-29",
+      "summary": "腾讯推出个人 AI 助手小元，腾势 Z 纯电跑车正式上市等。 查看全文",
+      "bullets": [
+        "信源：少数派 · AI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "少数派 · AI",
+        "国内快讯"
+      ],
+      "sourceName": "少数派 · AI",
+      "sourceUrl": "https://sspai.com/post/121914",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2026-12-30T01:43:15.053Z"
+    },
     {
       "id": "live-google-ai-rss-aHR0cHM6Ly9ibG",
       "title": "60 of our biggest announcements in 2026",
@@ -6013,6 +6415,25 @@
     }
   ],
   "videos": [
+    {
+      "id": "live-yt-sdt2k-hHrSE",
+      "videoId": "sdt2k-hHrSE",
+      "title": "10 questions with someone who sees Earth a little differently. 🛰️",
+      "company": "NVIDIA",
+      "sourceName": "NVIDIA YouTube",
+      "sourceType": "youtube",
+      "region": "global",
+      "date": "2026-12-29",
+      "duration": "官方视频",
+      "summary": "We caught up with Planet Labs Chief Technologist & VP of Spacecraft Kiruthika Devaraj to talk space, AI, and life outside of work. Watch t…",
+      "thumbnail": "https://i.ytimg.com/vi/sdt2k-hHrSE/hqdefault.jpg",
+      "fallbackImage": "./media/images/spot-china-ai.png",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/sdt2k-hHrSE?autoplay=1&rel=0",
+      "watchUrl": "https://www.youtube.com/watch?v=sdt2k-hHrSE",
+      "featured": false,
+      "isLive": true,
+      "firstSeenAt": "2026-12-30T01:43:15.053Z"
+    },
     {
       "id": "live-yt-xEwKzkeVC-I",
       "videoId": "xEwKzkeVC-I",
