@@ -1131,8 +1131,398 @@
       "homepage": "https://www.youtube.com/@NVIDIA"
     }
   ],
-  "liveUpdatedAt": "2026-12-30T01:43:15.053Z",
+  "liveUpdatedAt": "2026-12-30T10:02:00.498Z",
   "liveItems": [
+    {
+      "id": "live-qbitai-rss-aHR0cHM6Ly93d3",
+      "title": "高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%",
+      "subtitle": "量子位 QbitAI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "model",
+      "date": "2026-12-30",
+      "summary": "近日，阿里巴巴旗下高德正式发布具身仿真平台ABot-Sim 0",
+      "bullets": [
+        "信源：量子位 QbitAI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "量子位 QbitAI",
+        "国内快讯"
+      ],
+      "sourceName": "量子位 QbitAI",
+      "sourceUrl": "https://www.qbitai.com/2026/12/520106.html",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2026-12-30T10:02:00.498Z"
+    },
+    {
+      "id": "live-qbitai-rss-aHR0cHM6Ly93d3",
+      "title": "小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型",
+      "subtitle": "量子位 QbitAI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "model",
+      "date": "2026-12-30",
+      "summary": "12月30日，小米发布国内首个“真实场景开箱即用”的通用机器人基座模型",
+      "bullets": [
+        "信源：量子位 QbitAI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "量子位 QbitAI",
+        "国内快讯"
+      ],
+      "sourceName": "量子位 QbitAI",
+      "sourceUrl": "https://www.qbitai.com/2026/12/520099.html",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2026-12-30T10:02:00.498Z"
+    },
+    {
+      "id": "live-qbitai-rss-aHR0cHM6Ly93d3",
+      "title": "B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐",
+      "subtitle": "量子位 QbitAI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "model",
+      "date": "2026-12-30",
+      "summary": "12月30日，B站「AI无限竞技场」发布2026 AI测评趋势观察，同步升级模型测评榜单",
+      "bullets": [
+        "信源：量子位 QbitAI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "量子位 QbitAI",
+        "国内快讯"
+      ],
+      "sourceName": "量子位 QbitAI",
+      "sourceUrl": "https://www.qbitai.com/2026/12/520088.html",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2026-12-30T10:02:00.498Z"
+    },
+    {
+      "id": "live-qbitai-rss-aHR0cHM6Ly93d3",
+      "title": "阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一",
+      "subtitle": "量子位 QbitAI 实时快讯",
+      "company": "阿里 Qwen",
+      "region": "china",
+      "category": "model",
+      "date": "2026-12-30",
+      "summary": "12月30日，阿里发布全新一代语音模型Qwen-Audio-4系列",
+      "bullets": [
+        "信源：量子位 QbitAI（实时抓取）",
+        "归类：国内 · 阿里 Qwen",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "量子位 QbitAI",
+        "阿里 Qwen"
+      ],
+      "sourceName": "量子位 QbitAI",
+      "sourceUrl": "https://www.qbitai.com/2026/12/520085.html",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2026-12-30T10:02:00.498Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "消息称小米与徕卡持续深度合作，其它头部手机厂商在研究类似“传奇一瞬”方案",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "model",
+      "date": "2026-12-30",
+      "summary": "IT之家 12 月 30 日消息，博主 @数码闲聊站 今日发文称，小米与徕卡持续深度合作，除了直出光学味儿，AI 影像大模型也是发力方向。 传奇一瞬的用户口碑很好， 听说其它头部手机厂商也在研究类似的方案了 。 IT之家注：“徕卡一瞬”是小米与徕卡合作开发的一项专属摄影模式，随小米 17 Ultra 徕卡版推出。 今年 9 月， “传奇一瞬”功能由小米 …",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "国内快讯"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/049/920.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2026-12-30T10:02:00.498Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "机械革命暗示 CES 2027 新品搭载 44 线程 AMD \"Medusa Point\" 处理器",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "model",
+      "date": "2026-12-30",
+      "summary": "IT之家 12 月 30 日消息，机械革命 (Mechrevo) 今日再度发布 CES 2027 展前预告：蛇发女妖手捧 44 个芯片组成的矩阵。 结合芯片制造商的产品规划来看， 这里暗示的应该是 22 核心 44 线程的 AMD 旗舰 \"Medusa Point\" 处理器 。 该处理器预计被称为 AMD 锐龙 AI 9 590HX，由 4× Zen6 …",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "国内快讯"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/049/916.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2026-12-30T10:02:00.498Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "AI 挑战“数学大统一理论”：约 1800 万行代码、近 100GB 的“神级证明”空降开源社区",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "GitHub",
+      "region": "global",
+      "category": "opensource",
+      "date": "2026-12-30",
+      "summary": "IT之家 12 月 30 日消息，《科学美国人》12 月 29 日报道，一名匿名 GitHub 用户借助人工智能（AI）， 公开了一份包含约 1,800 万行代码的数学研究成果，声称证明朗兰兹纲领（Langlands program）的大部分内容。 IT之家注：朗兰兹纲领也称“数学大统一理论”由数学家罗伯特 · 朗兰兹在 20 世纪 60 年代末提出。它…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：海外 · GitHub",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "GitHub"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/049/914.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "indigo",
+      "firstSeenAt": "2026-12-30T10:02:00.498Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "消息称意大利因担忧算力需求有限放弃投标欧盟 AI 超级工厂补贴",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "model",
+      "date": "2026-12-30",
+      "summary": "IT之家 12 月 30 日消息，彭博社当地时间昨日报道称， 意大利政府与企业组成的财团已放弃投标欧盟 AI 超级工厂补贴计划 ，原因是担忧欧洲有限的算力需求不足以证明投资建设的合理性。 欧盟委员会今年 7 月末宣布将通过欧盟和成员国政府向 7 座 AI 超级工厂数据中心提供合计 100 亿欧元 （IT之家注：现汇率约合 711.43 亿元人民币） 的补…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "国内快讯"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/049/913.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2026-12-30T10:02:00.498Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "特斯拉中国再延购车优惠至明年 1 月底，部分车型尾款立减最高 1 万元",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "quota",
+      "date": "2026-12-30",
+      "summary": "IT之家 12 月 30 日消息，12 月 29 日，特斯拉中国官网更新购车优惠政策。 即日起至 2027 年 1 月 31 日（含），下单指定版本车型并按活动要求提车，可享受限时尾款立减、车漆选装优惠及金融权益等，IT之家整理汇总如下： Model 3 限时尾款立减：10,000 元 适用车型：Model 3 后轮驱动版、长续航后轮驱动版、长续航全轮驱…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "国内快讯"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/049/912.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2026-12-30T10:02:00.498Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "英国零部件供应商 RS Group 遭网络攻击，预计营收损失最高达 1 亿英镑",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "safety",
+      "date": "2026-12-30",
+      "summary": "IT之家 12 月 30 日消息，据路透社报道，英国工业及电子零部件供应商 RS Group 当地时间今日上午 7 时（北京时间今日下午 3 时）发布公告称，其在欧洲、中东、非洲及亚太地区的业务遭遇网络安全事件，预计将影响公司 2027 财年的利润和营收。 目前，全球企业正面临日益严峻的网络安全威胁，黑客也越来越多地利用人工智能（AI）发现系统漏洞并发动…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "国内快讯"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/049/898.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2026-12-30T10:02:00.498Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "华尔街预计美国五大科技巨头明年资本支出达 1.2 万亿美元，超标普 500 其余企业总和",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "Microsoft",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-30",
+      "summary": "IT之家 12 月 30 日消息，据英国《金融时报》今日报道，华尔街预计，亚马逊、谷歌母公司 Alphabet、Meta、微软和甲骨文五家美国科技巨头 2027 年资本支出合计将达到 1.2 万亿美元 （IT之家注：现汇率约合 8.02 万亿元人民币） ，凸显出 AI 投资热潮对美国经济增长及资本市场的重要性。 根据金融数据提供商 Visible Alp…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：海外 · Microsoft",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "Microsoft"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/049/863.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "blue",
+      "firstSeenAt": "2026-12-30T10:02:00.498Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "说话时也能听用户说，蚂蚁集团开源全双工语音模型 LLaDA3.0-Live",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "opensource",
+      "date": "2026-12-30",
+      "summary": "IT之家 12 月 30 日消息，蚂蚁集团昨日（29 日）开源中英双语全双工语音模型 LLaDA3.0-Live。它在说话时也能听用户说；用户插话，它可以停下来听；用户只应一声“嗯”，它可以接着讲。 听 ：流式音频编码器每 400 毫秒处理一段新声音。即使 AI 正在播放回复，新的语音也会继续送进来。 判断 ：Thinker 结合刚听到的声音和对话上下文…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "国内快讯"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/049/854.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2026-12-30T10:02:00.498Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "上海：到 2030 年实现 L4 级自智网络，智能算力规模力争突破 500EFlops、互联网国际出口带宽力争突破 15Tbps",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "model",
+      "date": "2026-12-30",
+      "summary": "IT之家 12 月 30 日消息，上海市经济和信息化委员会 12 月 29 日印发《上海市新型信息基础设施高质量发展行动方案（2027-2030 年）》。其中提出，到 2030 年形成“万兆接入、千星互联、百 E 计算、十 T 出口”的基础设施服务能力。 《方案》明确，上海到 2030 年要实现 L4 级自智网络（IT之家注：L4 级自智网络指网络在限定…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "国内快讯"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/049/849.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2026-12-30T10:02:00.498Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "全球首个原生全双工全模态智能体模型，面壁智能 MiniCPM-o 5.5 正式开源",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "opensource",
+      "date": "2026-12-30",
+      "summary": "IT之家 12 月 30 日消息，面壁智能官方今日宣布，MiniCPM-o 5.5 正式开源。据介绍， 这也是全球首个原生全双工全模态智能体模型（35B-A3B MoE） ，支持“边听边看边说，边思考边行动”。 支持实时语音回应、静默操作与智能 UI 呈现。 边聊边在后台推进任务，随时打断、随时调整。 根据看到的实时画面，触发 IoT 设备与机器人。 据…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "国内快讯"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/049/823.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2026-12-30T10:02:00.498Z"
+    },
+    {
+      "id": "live-solidot-ai-aHR0cHM6Ly93d3",
+      "title": "AI 音乐人在 Spotify 上大量流失听众",
+      "subtitle": "Solidot 奇客 · AI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "model",
+      "date": "2026-12-30",
+      "summary": "对音乐流媒体平台 Spotify 上 18 位AI 音乐人的跟踪显示，他们的听众数量过去半年大幅下降了 66%。在六月份他们有 1430 万听众，12 月跌至了 490 万。与此同时，Spotify 的用户数仍然在增长：根据该公司三季度财报，月活用户数从 6 月底的 7.77 亿增至 9 月底的 7.88 亿。人类音乐人也在流失听众，但下滑幅度没有如此巨…",
+      "bullets": [
+        "信源：Solidot 奇客 · AI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "Solidot 奇客 · AI",
+        "国内快讯"
+      ],
+      "sourceName": "Solidot 奇客 · AI",
+      "sourceUrl": "https://www.solidot.org/story?sid=86295",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2026-12-30T10:02:00.498Z"
+    },
     {
       "id": "live-techcrunch-ai-aHR0cHM6Ly90ZW",
       "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
@@ -1262,6 +1652,84 @@
       "isLive": true,
       "visualTheme": "amber",
       "firstSeenAt": "2026-12-30T01:43:15.053Z"
+    },
+    {
+      "id": "live-qbitai-rss-aHR0cHM6Ly93d3",
+      "title": "周鸿祎：智能体将成未来网络攻防主体，360推出AI全自动防御体系",
+      "subtitle": "量子位 QbitAI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "agent",
+      "date": "2026-12-29",
+      "summary": "12月29日，360集团就近期发生的银企直联系统遭AI攻击事件举办媒体说明会",
+      "bullets": [
+        "信源：量子位 QbitAI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "量子位 QbitAI",
+        "国内快讯"
+      ],
+      "sourceName": "量子位 QbitAI",
+      "sourceUrl": "https://www.qbitai.com/2026/12/520070.html",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2026-12-30T10:02:00.498Z"
+    },
+    {
+      "id": "live-qbitai-rss-aHR0cHM6Ly93d3",
+      "title": "A社无底线！白嫖完开源工具转头就封作者，AlphaFold2作者还质疑Claude会泄密",
+      "subtitle": "量子位 QbitAI 实时快讯",
+      "company": "Anthropic",
+      "region": "global",
+      "category": "opensource",
+      "date": "2026-12-29",
+      "summary": "连夜换上DeepSeek",
+      "bullets": [
+        "信源：量子位 QbitAI（实时抓取）",
+        "归类：海外 · Anthropic",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "量子位 QbitAI",
+        "Anthropic"
+      ],
+      "sourceName": "量子位 QbitAI",
+      "sourceUrl": "https://www.qbitai.com/2026/12/520049.html",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "terracotta",
+      "firstSeenAt": "2026-12-30T10:02:00.498Z"
+    },
+    {
+      "id": "live-qbitai-rss-aHR0cHM6Ly93d3",
+      "title": "OpenAI 初代机器人负责人“倒戈”：端到端学习十年，不如让大模型替人写代码",
+      "subtitle": "量子位 QbitAI 实时快讯",
+      "company": "OpenAI",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-29",
+      "summary": "今天慢的，明天就会变快；今天贵的，明天就会变便宜。",
+      "bullets": [
+        "信源：量子位 QbitAI（实时抓取）",
+        "归类：海外 · OpenAI",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "量子位 QbitAI",
+        "OpenAI"
+      ],
+      "sourceName": "量子位 QbitAI",
+      "sourceUrl": "https://www.qbitai.com/2026/12/520043.html",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "emerald",
+      "firstSeenAt": "2026-12-30T10:02:00.498Z"
     },
     {
       "id": "live-techcrunch-ai-aHR0cHM6Ly90ZW",
@@ -8150,6 +8618,17 @@
       "newsId": "live-ithome-ai-aHR0cHM6Ly93d3",
       "company": "国内快讯",
       "region": "china",
+      "date": "2026-12-30",
+      "title": "消息称意大利因担忧算力需求有限放弃投标欧盟 AI 超级工厂补贴",
+      "summary": "IT之家 12 月 30 日消息，彭博社当地时间昨日报道称， 意大利政府与企业组成的财团已放弃投标欧盟 AI 超级工厂补贴计划 ，原因是担忧欧洲有限的算力需求不足以证明投资建设的合理性。 欧盟委员会今年 7 月末宣布将通过欧盟和成员国政府向 7 座 AI 超级工厂数据中心提供合计 100 亿欧元 （IT之家注：现汇率约合 711.43 亿元人民币） 的补…",
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/049/913.htm"
+    },
+    {
+      "id": "auto-live-ithome-ai-aHR0cHM6Ly93d3",
+      "newsId": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "company": "国内快讯",
+      "region": "china",
       "date": "2026-12-29",
       "title": "IT早报 1230：2027 国补政策公布家电手机燃油车退出；96GB 显存摩尔线程 MTT S180 显卡发布；日媒称中国 AI 向华为半导体集结；美国涉军名单移除长鑫存储...",
       "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 30 日星期三，今天的重要科技资讯有： 1. 2027 年“两新”政策“上新”，新闻联播明确手机等品类不再进入补贴范围 国家发展改革委、财政部于 12 月 28 日联合印发《关于 2027 年实施大规模设备更新和消费品以旧换新政策的通知》（发改环资〔2026〕1897 号），明确 2027 年“两…",
@@ -8158,10 +8637,10 @@
     }
   ],
   "growth": {
-    "runCount": 4,
-    "addedLastRun": 15,
-    "addedLast24h": 233,
-    "totalArchivedItems": 233,
+    "runCount": 5,
+    "addedLastRun": 18,
+    "addedLast24h": 251,
+    "totalArchivedItems": 251,
     "totalArchivedVideos": 50,
     "firstArchiveDate": "2025-01-24",
     "dailyStats": [
@@ -8215,11 +8694,11 @@
       },
       {
         "date": "2026-12-29",
-        "count": 46
+        "count": 49
       },
       {
         "date": "2026-12-30",
-        "count": 5
+        "count": 20
       }
     ]
   },
@@ -8233,9 +8712,9 @@
       "url": "https://openai.com/news/rss.xml",
       "state": "ok",
       "count": 25,
-      "latencyMs": 177,
+      "latencyMs": 152,
       "error": null,
-      "checkedAt": "2026-12-30T01:43:15.235Z"
+      "checkedAt": "2026-12-30T10:02:00.658Z"
     },
     {
       "id": "google-ai-rss",
@@ -8246,9 +8725,9 @@
       "url": "https://blog.google/technology/ai/rss/",
       "state": "ok",
       "count": 20,
-      "latencyMs": 1121,
+      "latencyMs": 1051,
       "error": null,
-      "checkedAt": "2026-12-30T01:43:16.192Z"
+      "checkedAt": "2026-12-30T10:02:01.576Z"
     },
     {
       "id": "github-changelog",
@@ -8259,9 +8738,9 @@
       "url": "https://github.blog/changelog/feed/",
       "state": "ok",
       "count": 4,
-      "latencyMs": 1102,
+      "latencyMs": 1002,
       "error": null,
-      "checkedAt": "2026-12-30T01:43:16.174Z"
+      "checkedAt": "2026-12-30T10:02:01.529Z"
     },
     {
       "id": "hf-blog-rss",
@@ -8272,9 +8751,9 @@
       "url": "https://huggingface.co/blog/feed.xml",
       "state": "ok",
       "count": 25,
-      "latencyMs": 135,
+      "latencyMs": 92,
       "error": null,
-      "checkedAt": "2026-12-30T01:43:15.207Z"
+      "checkedAt": "2026-12-30T10:02:00.620Z"
     },
     {
       "id": "hn-ai-json",
@@ -8283,11 +8762,11 @@
       "region": "global",
       "homepage": "https://news.ycombinator.com/",
       "url": "https://hn.algolia.com/api/v1/search_by_date?query=OpenAI%20OR%20Anthropic%20OR%20Gemini%20OR%20DeepSeek%20OR%20Claude&tags=story&hitsPerPage=15",
-      "state": "ok",
-      "count": 6,
-      "latencyMs": 382,
-      "error": null,
-      "checkedAt": "2026-12-30T01:43:15.455Z"
+      "state": "timeout",
+      "count": 0,
+      "latencyMs": 8001,
+      "error": "请求超时 (8s)",
+      "checkedAt": "2026-12-30T10:02:08.530Z"
     },
     {
       "id": "qbitai-rss",
@@ -8298,9 +8777,9 @@
       "url": "https://www.qbitai.com/feed",
       "state": "ok",
       "count": 10,
-      "latencyMs": 1946,
+      "latencyMs": 2816,
       "error": null,
-      "checkedAt": "2026-12-30T01:43:17.020Z"
+      "checkedAt": "2026-12-30T10:02:03.347Z"
     },
     {
       "id": "yt-openai",
@@ -8311,9 +8790,9 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A",
       "state": "ok",
       "count": 8,
-      "latencyMs": 244,
+      "latencyMs": 112,
       "error": null,
-      "checkedAt": "2026-12-30T01:43:15.318Z"
+      "checkedAt": "2026-12-30T10:02:00.644Z"
     },
     {
       "id": "yt-google-devs",
@@ -8324,9 +8803,9 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_x5XG1OV2P6uZZ5FSM9Ttw",
       "state": "ok",
       "count": 8,
-      "latencyMs": 330,
+      "latencyMs": 115,
       "error": null,
-      "checkedAt": "2026-12-30T01:43:15.405Z"
+      "checkedAt": "2026-12-30T10:02:00.647Z"
     },
     {
       "id": "yt-deepmind",
@@ -8337,9 +8816,9 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A",
       "state": "ok",
       "count": 8,
-      "latencyMs": 244,
+      "latencyMs": 115,
       "error": null,
-      "checkedAt": "2026-12-30T01:43:15.319Z"
+      "checkedAt": "2026-12-30T10:02:00.648Z"
     },
     {
       "id": "yt-anthropic",
@@ -8350,9 +8829,9 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCrDwWp7EBBv4NwvScIpBDOA",
       "state": "ok",
       "count": 8,
-      "latencyMs": 244,
+      "latencyMs": 111,
       "error": null,
-      "checkedAt": "2026-12-30T01:43:15.320Z"
+      "checkedAt": "2026-12-30T10:02:00.646Z"
     },
     {
       "id": "deepmind-blog",
@@ -8363,9 +8842,9 @@
       "url": "https://deepmind.google/blog/rss.xml",
       "state": "ok",
       "count": 25,
-      "latencyMs": 312,
+      "latencyMs": 162,
       "error": null,
-      "checkedAt": "2026-12-30T01:43:15.389Z"
+      "checkedAt": "2026-12-30T10:02:00.698Z"
     },
     {
       "id": "techcrunch-ai",
@@ -8376,9 +8855,9 @@
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "state": "ok",
       "count": 20,
-      "latencyMs": 352,
+      "latencyMs": 165,
       "error": null,
-      "checkedAt": "2026-12-30T01:43:15.430Z"
+      "checkedAt": "2026-12-30T10:02:00.702Z"
     },
     {
       "id": "verge-ai",
@@ -8389,9 +8868,9 @@
       "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
       "state": "ok",
       "count": 10,
-      "latencyMs": 399,
+      "latencyMs": 217,
       "error": null,
-      "checkedAt": "2026-12-30T01:43:15.477Z"
+      "checkedAt": "2026-12-30T10:02:00.754Z"
     },
     {
       "id": "simon-willison",
@@ -8402,9 +8881,9 @@
       "url": "https://simonwillison.net/atom/everything/",
       "state": "ok",
       "count": 9,
-      "latencyMs": 499,
+      "latencyMs": 286,
       "error": null,
-      "checkedAt": "2026-12-30T01:43:15.577Z"
+      "checkedAt": "2026-12-30T10:02:00.824Z"
     },
     {
       "id": "mit-tr-ai",
@@ -8415,9 +8894,9 @@
       "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
       "state": "ok",
       "count": 10,
-      "latencyMs": 521,
+      "latencyMs": 304,
       "error": null,
-      "checkedAt": "2026-12-30T01:43:15.600Z"
+      "checkedAt": "2026-12-30T10:02:00.843Z"
     },
     {
       "id": "nvidia-blog",
@@ -8428,9 +8907,9 @@
       "url": "https://blogs.nvidia.com/feed/",
       "state": "ok",
       "count": 18,
-      "latencyMs": 540,
+      "latencyMs": 375,
       "error": null,
-      "checkedAt": "2026-12-30T01:43:15.619Z"
+      "checkedAt": "2026-12-30T10:02:00.914Z"
     },
     {
       "id": "ithome-ai",
@@ -8440,10 +8919,10 @@
       "homepage": "https://www.ithome.com/",
       "url": "https://www.ithome.com/rss/",
       "state": "ok",
-      "count": 9,
-      "latencyMs": 881,
+      "count": 10,
+      "latencyMs": 935,
       "error": null,
-      "checkedAt": "2026-12-30T01:43:15.960Z"
+      "checkedAt": "2026-12-30T10:02:01.475Z"
     },
     {
       "id": "solidot-ai",
@@ -8454,9 +8933,9 @@
       "url": "https://www.solidot.org/index.rss",
       "state": "ok",
       "count": 7,
-      "latencyMs": 1870,
+      "latencyMs": 2047,
       "error": null,
-      "checkedAt": "2026-12-30T01:43:16.951Z"
+      "checkedAt": "2026-12-30T10:02:02.589Z"
     },
     {
       "id": "sspai-ai",
@@ -8465,11 +8944,11 @@
       "region": "china",
       "homepage": "https://sspai.com/",
       "url": "https://sspai.com/feed",
-      "state": "ok",
-      "count": 5,
-      "latencyMs": 2035,
-      "error": null,
-      "checkedAt": "2026-12-30T01:43:17.117Z"
+      "state": "timeout",
+      "count": 0,
+      "latencyMs": 8001,
+      "error": "请求超时 (8s)",
+      "checkedAt": "2026-12-30T10:02:08.543Z"
     },
     {
       "id": "yt-huggingface",
@@ -8480,9 +8959,9 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHlNU7kIZhRgSbhHvFoy72w",
       "state": "ok",
       "count": 8,
-      "latencyMs": 1118,
+      "latencyMs": 980,
       "error": null,
-      "checkedAt": "2026-12-30T01:43:16.200Z"
+      "checkedAt": "2026-12-30T10:02:01.523Z"
     },
     {
       "id": "yt-nvidia",
@@ -8493,9 +8972,9 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHuiy8bXnmK5nisYHUd1J5g",
       "state": "ok",
       "count": 8,
-      "latencyMs": 1029,
+      "latencyMs": 988,
       "error": null,
-      "checkedAt": "2026-12-30T01:43:16.112Z"
+      "checkedAt": "2026-12-30T10:02:01.531Z"
     }
   ]
 }
