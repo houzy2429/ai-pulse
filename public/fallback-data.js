@@ -1131,8 +1131,242 @@ window.__AI_PULSE_DATA__ = {
       "homepage": "https://www.youtube.com/@NVIDIA"
     }
   ],
-  "liveUpdatedAt": "2026-12-30T23:24:13.965Z",
+  "liveUpdatedAt": "2026-12-31T01:24:36.432Z",
   "liveItems": [
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "一芯一策针对散热：Frore 为博通 3000W AI XPU 开发定制 3D 冷板",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "model",
+      "date": "2026-12-31",
+      "summary": "IT之家 12 月 31 日消息，散热创新企业 Frore Systems 当地时间 28 日宣布，其已与 Broadcom（博通）达成一项合作， 为基于博通 3.5D XDSiP 平台的 AI XPU 提供定制的 LiquidJet 超短回路 3D 冷板 。 博通与 Frore 合作设计了一款面向 3000W 超高功率芯片的 LiquidJet 冷板。…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "国内快讯"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/050/094.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2026-12-31T01:24:36.432Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "华为 Mate 90 手机全系限时降价，至高可享 1000 元优惠",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "quota",
+      "date": "2026-12-31",
+      "summary": "IT之家 12 月 31 日消息，华为官网今日更新 Mate 90 系列最新价格，至高可享 1000 元限时优惠，活动时间 2026 年 12 月 31 日 ~2027 年 2 月 28 日。 其中， Mate 90 Pro Max 典藏降价 1000 元 ，Mate 90 Pro Max 降价 800 元，Mate 90 Pro 降价 500 元，Ma…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "国内快讯"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/050/084.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2026-12-31T01:24:36.432Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "用 AI 给 AI 降温：英伟达“智能水枪”专利曝光，专治服务器局部发烧",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "NVIDIA",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-31",
+      "summary": "IT之家 12 月 31 日消息，科技媒体 Wccftech 昨日（12 月 30 日）发布博文，报道称英伟达（NVIDIA）获批一项新专利， 可以调动 AI 控制旋转喷嘴，精准“点杀”浸没式冷却的热点。 IT之家援引博文介绍，该专利编号为 US 12,849,534 B1，于 2023 年 10 月提交，于 12 月 29 日正式获得授权。 该专利主要…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：海外 · NVIDIA",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "NVIDIA"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/050/082.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "emerald",
+      "firstSeenAt": "2026-12-31T01:24:36.432Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "微软资深程序员自曝“失业感”：写代码技能如今基本无用，全靠 AI 一句话生成",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "Anthropic",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-30",
+      "summary": "IT之家 12 月 31 日消息，当地时间 29 日，微软首席开发者布道师伯克 · 霍兰德发表了一篇题为《我对软件彻底失去兴趣了》的博文。在他看来，有 Anthropic 的 Claude Opus 等工具代写代码，做什么软件都不过是一句提示词的事。 “我就不信有什么东西你能做出来，我开口让 AI 做却做不出来。我不需要你开发的工具。真要用到什么工具，我…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：海外 · Anthropic",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "Anthropic"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/050/078.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "terracotta",
+      "firstSeenAt": "2026-12-31T01:24:36.432Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "隔 12 天就“变笨”了：OpenAI GPT-6.3 Astra AI 被曝暗中“降智”",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "OpenAI",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-30",
+      "summary": "IT之家 12 月 31 日消息，开发者 @marcthecreatorr 今天（12 月 31 日）在 X 平台发布推文，分享了一段对比视频， 展示了 2026 年 12 月 18 日和 12 月 30 日（相隔 12 天）完成同一任务时的两组输出，从而质疑 GPT-6.3 Astra 模型被“降智”。 该开发者于 12 月 18 日发布测试视频，对比…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：海外 · OpenAI",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "OpenAI"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/050/077.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "emerald",
+      "firstSeenAt": "2026-12-31T01:24:36.432Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "Meta 首席 AI 官汪滔贬低人类言论引发争议，《纽约时报》否认“断章取义”",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "quota",
+      "date": "2026-12-30",
+      "summary": "IT之家 12 月 31 日消息，据《华尔街日报》报道，《纽约时报》12 月 29 日刊出 Meta 首席 AI 官汪滔（Alexandr Wang）今夏闭门活动的录音片段，其在谈话中称人类“太愚蠢”。汪滔随后在 X 上道歉，《纽约时报》则反驳了相关报道断章取义的说法。 据《纽约时报》报道，录音来自今年夏天在美国硅谷举办的一场面向创业者的闭门活动，时长约…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "国内快讯"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/050/076.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2026-12-31T01:24:36.432Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "Epic CEO 斯威尼：AI 制作的“低质”游戏无法撼动优质游戏的玩家地位",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "model",
+      "date": "2026-12-30",
+      "summary": "IT之家 12 月 31 日消息，尽管借助 AI“氛围编程”制作的低质量游戏正大量涌入市场，Epic Games CEO 蒂姆 · 斯威尼却并不担心。 当地时间 30 日，斯威尼在 X 上发文称，他不认为 AI 会让游戏行业走上重数量、轻质量的道路。 过去，游戏开发者主要靠手写代码制作游戏，现在则有部分开发者选择让 AI 代写代码。这种方式被称为“氛围编…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "国内快讯"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/050/075.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2026-12-31T01:24:36.432Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "《纽约时报》曝 Grok 秘密蒸馏 Claude 模型超一年，马斯克怒斥“地球最垃圾报纸”",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "Anthropic",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-30",
+      "summary": "IT之家 12 月 31 日消息，当地时间 30 日，《纽约时报》援引 5 名知情人士消息称，过去一年多来，SpaceX 的工程师和负责 AI 训练的数据标注人员 一直在对比 Grok 与 Anthropic 模型给出的答案 。其中 3 人透露，他们有时甚至会 把 Anthropic 模型的回答直接上传给 Grok 。 知情人士透露，SpaceX 工程师…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：海外 · Anthropic",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "Anthropic"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/050/073.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "terracotta",
+      "firstSeenAt": "2026-12-31T01:24:36.432Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "IT早报 1231：2027 首批国补资金下达；曝微信 iOS 灰测云备份聊天记录功能；谷歌承认两款最强 Gemini 4 模型被盗；格力推出家用冰箱十年免费包修服务...",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "Google",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-30",
+      "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 31 日星期四，今天的重要科技资讯有： 1. 400 亿元！2027 年第一批“国补”资金正式下达 近日，国家发展改革委会同有关部门，下达 2027 年第一批超长期特别国债支持设备更新项目清单，共安排约 490 亿元资金支持住宅老旧电梯、工业、交通运输、教育、医疗、检验检测等方面约 2500 个项…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：海外 · Google",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "Google"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/050/071.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "blue",
+      "firstSeenAt": "2026-12-31T01:24:36.432Z"
+    },
     {
       "id": "live-qbitai-rss-aHR0cHM6Ly93d3",
       "title": "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
@@ -9176,6 +9410,17 @@ window.__AI_PULSE_DATA__ = {
       "newsId": "live-ithome-ai-aHR0cHM6Ly93d3",
       "company": "国内快讯",
       "region": "china",
+      "date": "2026-12-31",
+      "title": "华为 Mate 90 手机全系限时降价，至高可享 1000 元优惠",
+      "summary": "IT之家 12 月 31 日消息，华为官网今日更新 Mate 90 系列最新价格，至高可享 1000 元限时优惠，活动时间 2026 年 12 月 31 日 ~2027 年 2 月 28 日。 其中， Mate 90 Pro Max 典藏降价 1000 元 ，Mate 90 Pro Max 降价 800 元，Mate 90 Pro 降价 500 元，Ma…",
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/050/084.htm"
+    },
+    {
+      "id": "auto-live-ithome-ai-aHR0cHM6Ly93d3",
+      "newsId": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "company": "国内快讯",
+      "region": "china",
       "date": "2026-12-30",
       "title": "消息称意大利因担忧算力需求有限放弃投标欧盟 AI 超级工厂补贴",
       "summary": "IT之家 12 月 30 日消息，彭博社当地时间昨日报道称， 意大利政府与企业组成的财团已放弃投标欧盟 AI 超级工厂补贴计划 ，原因是担忧欧洲有限的算力需求不足以证明投资建设的合理性。 欧盟委员会今年 7 月末宣布将通过欧盟和成员国政府向 7 座 AI 超级工厂数据中心提供合计 100 亿欧元 （IT之家注：现汇率约合 711.43 亿元人民币） 的补…",
@@ -9195,17 +9440,13 @@ window.__AI_PULSE_DATA__ = {
     }
   ],
   "growth": {
-    "runCount": 6,
-    "addedLastRun": 20,
-    "addedLast24h": 53,
-    "totalArchivedItems": 271,
+    "runCount": 7,
+    "addedLastRun": 9,
+    "addedLast24h": 62,
+    "totalArchivedItems": 280,
     "totalArchivedVideos": 52,
     "firstArchiveDate": "2025-01-24",
     "dailyStats": [
-      {
-        "date": "2026-12-17",
-        "count": 11
-      },
       {
         "date": "2026-12-18",
         "count": 9
@@ -9256,7 +9497,11 @@ window.__AI_PULSE_DATA__ = {
       },
       {
         "date": "2026-12-30",
-        "count": 40
+        "count": 46
+      },
+      {
+        "date": "2026-12-31",
+        "count": 3
       }
     ]
   },
@@ -9270,9 +9515,9 @@ window.__AI_PULSE_DATA__ = {
       "url": "https://openai.com/news/rss.xml",
       "state": "ok",
       "count": 25,
-      "latencyMs": 153,
+      "latencyMs": 142,
       "error": null,
-      "checkedAt": "2026-12-30T23:24:14.124Z"
+      "checkedAt": "2026-12-31T01:24:36.580Z"
     },
     {
       "id": "google-ai-rss",
@@ -9283,9 +9528,9 @@ window.__AI_PULSE_DATA__ = {
       "url": "https://blog.google/technology/ai/rss/",
       "state": "ok",
       "count": 20,
-      "latencyMs": 1105,
+      "latencyMs": 623,
       "error": null,
-      "checkedAt": "2026-12-30T23:24:15.092Z"
+      "checkedAt": "2026-12-31T01:24:37.081Z"
     },
     {
       "id": "github-changelog",
@@ -9296,9 +9541,9 @@ window.__AI_PULSE_DATA__ = {
       "url": "https://github.blog/changelog/feed/",
       "state": "ok",
       "count": 4,
-      "latencyMs": 1059,
+      "latencyMs": 554,
       "error": null,
-      "checkedAt": "2026-12-30T23:24:15.047Z"
+      "checkedAt": "2026-12-31T01:24:37.012Z"
     },
     {
       "id": "hf-blog-rss",
@@ -9309,9 +9554,9 @@ window.__AI_PULSE_DATA__ = {
       "url": "https://huggingface.co/blog/feed.xml",
       "state": "ok",
       "count": 25,
-      "latencyMs": 122,
+      "latencyMs": 149,
       "error": null,
-      "checkedAt": "2026-12-30T23:24:14.111Z"
+      "checkedAt": "2026-12-31T01:24:36.608Z"
     },
     {
       "id": "hn-ai-json",
@@ -9322,9 +9567,9 @@ window.__AI_PULSE_DATA__ = {
       "url": "https://hn.algolia.com/api/v1/search_by_date?query=OpenAI%20OR%20Anthropic%20OR%20Gemini%20OR%20DeepSeek%20OR%20Claude&tags=story&hitsPerPage=15",
       "state": "ok",
       "count": 6,
-      "latencyMs": 385,
+      "latencyMs": 476,
       "error": null,
-      "checkedAt": "2026-12-30T23:24:14.375Z"
+      "checkedAt": "2026-12-31T01:24:36.936Z"
     },
     {
       "id": "qbitai-rss",
@@ -9335,9 +9580,9 @@ window.__AI_PULSE_DATA__ = {
       "url": "https://www.qbitai.com/feed",
       "state": "ok",
       "count": 10,
-      "latencyMs": 2426,
+      "latencyMs": 1649,
       "error": null,
-      "checkedAt": "2026-12-30T23:24:16.417Z"
+      "checkedAt": "2026-12-31T01:24:38.110Z"
     },
     {
       "id": "yt-openai",
@@ -9348,9 +9593,9 @@ window.__AI_PULSE_DATA__ = {
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A",
       "state": "ok",
       "count": 8,
-      "latencyMs": 174,
+      "latencyMs": 108,
       "error": null,
-      "checkedAt": "2026-12-30T23:24:14.166Z"
+      "checkedAt": "2026-12-31T01:24:36.570Z"
     },
     {
       "id": "yt-google-devs",
@@ -9361,9 +9606,9 @@ window.__AI_PULSE_DATA__ = {
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_x5XG1OV2P6uZZ5FSM9Ttw",
       "state": "ok",
       "count": 8,
-      "latencyMs": 135,
+      "latencyMs": 105,
       "error": null,
-      "checkedAt": "2026-12-30T23:24:14.128Z"
+      "checkedAt": "2026-12-31T01:24:36.567Z"
     },
     {
       "id": "yt-deepmind",
@@ -9374,9 +9619,9 @@ window.__AI_PULSE_DATA__ = {
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A",
       "state": "ok",
       "count": 8,
-      "latencyMs": 126,
+      "latencyMs": 103,
       "error": null,
-      "checkedAt": "2026-12-30T23:24:14.119Z"
+      "checkedAt": "2026-12-31T01:24:36.566Z"
     },
     {
       "id": "yt-anthropic",
@@ -9387,9 +9632,9 @@ window.__AI_PULSE_DATA__ = {
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCrDwWp7EBBv4NwvScIpBDOA",
       "state": "ok",
       "count": 8,
-      "latencyMs": 132,
+      "latencyMs": 105,
       "error": null,
-      "checkedAt": "2026-12-30T23:24:14.127Z"
+      "checkedAt": "2026-12-31T01:24:36.569Z"
     },
     {
       "id": "deepmind-blog",
@@ -9400,9 +9645,9 @@ window.__AI_PULSE_DATA__ = {
       "url": "https://deepmind.google/blog/rss.xml",
       "state": "ok",
       "count": 25,
-      "latencyMs": 187,
+      "latencyMs": 333,
       "error": null,
-      "checkedAt": "2026-12-30T23:24:14.183Z"
+      "checkedAt": "2026-12-31T01:24:36.798Z"
     },
     {
       "id": "techcrunch-ai",
@@ -9413,9 +9658,9 @@ window.__AI_PULSE_DATA__ = {
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "state": "ok",
       "count": 20,
-      "latencyMs": 219,
+      "latencyMs": 159,
       "error": null,
-      "checkedAt": "2026-12-30T23:24:14.216Z"
+      "checkedAt": "2026-12-31T01:24:36.624Z"
     },
     {
       "id": "verge-ai",
@@ -9426,9 +9671,9 @@ window.__AI_PULSE_DATA__ = {
       "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
       "state": "ok",
       "count": 10,
-      "latencyMs": 285,
+      "latencyMs": 151,
       "error": null,
-      "checkedAt": "2026-12-30T23:24:14.282Z"
+      "checkedAt": "2026-12-31T01:24:36.617Z"
     },
     {
       "id": "simon-willison",
@@ -9439,9 +9684,9 @@ window.__AI_PULSE_DATA__ = {
       "url": "https://simonwillison.net/atom/everything/",
       "state": "ok",
       "count": 10,
-      "latencyMs": 359,
+      "latencyMs": 192,
       "error": null,
-      "checkedAt": "2026-12-30T23:24:14.357Z"
+      "checkedAt": "2026-12-31T01:24:36.658Z"
     },
     {
       "id": "mit-tr-ai",
@@ -9452,9 +9697,9 @@ window.__AI_PULSE_DATA__ = {
       "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
       "state": "ok",
       "count": 10,
-      "latencyMs": 372,
+      "latencyMs": 198,
       "error": null,
-      "checkedAt": "2026-12-30T23:24:14.370Z"
+      "checkedAt": "2026-12-31T01:24:36.665Z"
     },
     {
       "id": "nvidia-blog",
@@ -9465,9 +9710,9 @@ window.__AI_PULSE_DATA__ = {
       "url": "https://blogs.nvidia.com/feed/",
       "state": "ok",
       "count": 18,
-      "latencyMs": 511,
+      "latencyMs": 266,
       "error": null,
-      "checkedAt": "2026-12-30T23:24:14.510Z"
+      "checkedAt": "2026-12-31T01:24:36.733Z"
     },
     {
       "id": "ithome-ai",
@@ -9478,9 +9723,9 @@ window.__AI_PULSE_DATA__ = {
       "url": "https://www.ithome.com/rss/",
       "state": "ok",
       "count": 10,
-      "latencyMs": 881,
+      "latencyMs": 636,
       "error": null,
-      "checkedAt": "2026-12-30T23:24:14.881Z"
+      "checkedAt": "2026-12-31T01:24:37.105Z"
     },
     {
       "id": "solidot-ai",
@@ -9491,9 +9736,9 @@ window.__AI_PULSE_DATA__ = {
       "url": "https://www.solidot.org/index.rss",
       "state": "ok",
       "count": 6,
-      "latencyMs": 2285,
+      "latencyMs": 1183,
       "error": null,
-      "checkedAt": "2026-12-30T23:24:16.288Z"
+      "checkedAt": "2026-12-31T01:24:37.652Z"
     },
     {
       "id": "sspai-ai",
@@ -9504,9 +9749,9 @@ window.__AI_PULSE_DATA__ = {
       "url": "https://sspai.com/feed",
       "state": "ok",
       "count": 3,
-      "latencyMs": 2419,
+      "latencyMs": 1209,
       "error": null,
-      "checkedAt": "2026-12-30T23:24:16.422Z"
+      "checkedAt": "2026-12-31T01:24:37.678Z"
     },
     {
       "id": "yt-huggingface",
@@ -9517,9 +9762,9 @@ window.__AI_PULSE_DATA__ = {
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHlNU7kIZhRgSbhHvFoy72w",
       "state": "ok",
       "count": 8,
-      "latencyMs": 1029,
+      "latencyMs": 972,
       "error": null,
-      "checkedAt": "2026-12-30T23:24:15.033Z"
+      "checkedAt": "2026-12-31T01:24:37.442Z"
     },
     {
       "id": "yt-nvidia",
@@ -9530,9 +9775,9 @@ window.__AI_PULSE_DATA__ = {
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHuiy8bXnmK5nisYHUd1J5g",
       "state": "ok",
       "count": 8,
-      "latencyMs": 1027,
+      "latencyMs": 963,
       "error": null,
-      "checkedAt": "2026-12-30T23:24:15.031Z"
+      "checkedAt": "2026-12-31T01:24:37.433Z"
     }
   ]
 };
