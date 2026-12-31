@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-31T09:56:02.237Z",
+  "updatedAt": "2026-12-31T19:10:26.859Z",
   "growth": {
-    "runCount": 8,
-    "addedLastRun": 11,
+    "runCount": 9,
+    "addedLastRun": 18,
     "addedLast24h": 58,
-    "totalArchivedItems": 291,
+    "totalArchivedItems": 309,
     "totalArchivedVideos": 52,
     "firstArchiveDate": "2025-01-24",
     "dailyStats": [
@@ -58,11 +58,11 @@
       },
       {
         "date": "2026-12-30",
-        "count": 46
+        "count": 47
       },
       {
         "date": "2026-12-31",
-        "count": 14
+        "count": 31
       }
     ]
   },
@@ -122,9 +122,9 @@
       "url": "https://openai.com/news/rss.xml",
       "state": "ok",
       "count": 25,
-      "latencyMs": 130,
+      "latencyMs": 187,
       "error": null,
-      "checkedAt": "2026-12-31T09:56:02.373Z"
+      "checkedAt": "2026-12-31T19:10:27.053Z"
     },
     {
       "id": "google-ai-rss",
@@ -135,9 +135,9 @@
       "url": "https://blog.google/technology/ai/rss/",
       "state": "ok",
       "count": 20,
-      "latencyMs": 863,
+      "latencyMs": 1112,
       "error": null,
-      "checkedAt": "2026-12-31T09:56:03.123Z"
+      "checkedAt": "2026-12-31T19:10:28.000Z"
     },
     {
       "id": "github-changelog",
@@ -148,9 +148,9 @@
       "url": "https://github.blog/changelog/feed/",
       "state": "ok",
       "count": 4,
-      "latencyMs": 793,
+      "latencyMs": 1092,
       "error": null,
-      "checkedAt": "2026-12-31T09:56:03.054Z"
+      "checkedAt": "2026-12-31T19:10:27.982Z"
     },
     {
       "id": "hf-blog-rss",
@@ -161,9 +161,9 @@
       "url": "https://huggingface.co/blog/feed.xml",
       "state": "ok",
       "count": 25,
-      "latencyMs": 182,
+      "latencyMs": 196,
       "error": null,
-      "checkedAt": "2026-12-31T09:56:02.444Z"
+      "checkedAt": "2026-12-31T19:10:27.087Z"
     },
     {
       "id": "hn-ai-json",
@@ -174,9 +174,9 @@
       "url": "https://hn.algolia.com/api/v1/search_by_date?query=OpenAI%20OR%20Anthropic%20OR%20Gemini%20OR%20DeepSeek%20OR%20Claude&tags=story&hitsPerPage=15",
       "state": "ok",
       "count": 6,
-      "latencyMs": 1464,
+      "latencyMs": 2209,
       "error": null,
-      "checkedAt": "2026-12-31T09:56:03.727Z"
+      "checkedAt": "2026-12-31T19:10:29.101Z"
     },
     {
       "id": "qbitai-rss",
@@ -187,9 +187,9 @@
       "url": "https://www.qbitai.com/feed",
       "state": "ok",
       "count": 10,
-      "latencyMs": 1309,
+      "latencyMs": 1927,
       "error": null,
-      "checkedAt": "2026-12-31T09:56:03.574Z"
+      "checkedAt": "2026-12-31T19:10:28.821Z"
     },
     {
       "id": "yt-openai",
@@ -200,9 +200,9 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A",
       "state": "ok",
       "count": 8,
-      "latencyMs": 143,
+      "latencyMs": 327,
       "error": null,
-      "checkedAt": "2026-12-31T09:56:02.409Z"
+      "checkedAt": "2026-12-31T19:10:27.222Z"
     },
     {
       "id": "yt-google-devs",
@@ -213,9 +213,9 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_x5XG1OV2P6uZZ5FSM9Ttw",
       "state": "ok",
       "count": 8,
-      "latencyMs": 144,
+      "latencyMs": 305,
       "error": null,
-      "checkedAt": "2026-12-31T09:56:02.410Z"
+      "checkedAt": "2026-12-31T19:10:27.201Z"
     },
     {
       "id": "yt-deepmind",
@@ -226,9 +226,9 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A",
       "state": "ok",
       "count": 8,
-      "latencyMs": 144,
+      "latencyMs": 275,
       "error": null,
-      "checkedAt": "2026-12-31T09:56:02.411Z"
+      "checkedAt": "2026-12-31T19:10:27.172Z"
     },
     {
       "id": "yt-anthropic",
@@ -239,9 +239,9 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCrDwWp7EBBv4NwvScIpBDOA",
       "state": "ok",
       "count": 8,
-      "latencyMs": 140,
+      "latencyMs": 216,
       "error": null,
-      "checkedAt": "2026-12-31T09:56:02.409Z"
+      "checkedAt": "2026-12-31T19:10:27.114Z"
     },
     {
       "id": "deepmind-blog",
@@ -252,9 +252,9 @@
       "url": "https://deepmind.google/blog/rss.xml",
       "state": "ok",
       "count": 25,
-      "latencyMs": 234,
+      "latencyMs": 296,
       "error": null,
-      "checkedAt": "2026-12-31T09:56:02.503Z"
+      "checkedAt": "2026-12-31T19:10:27.195Z"
     },
     {
       "id": "techcrunch-ai",
@@ -265,9 +265,9 @@
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "state": "ok",
       "count": 20,
-      "latencyMs": 254,
+      "latencyMs": 298,
       "error": null,
-      "checkedAt": "2026-12-31T09:56:02.524Z"
+      "checkedAt": "2026-12-31T19:10:27.198Z"
     },
     {
       "id": "verge-ai",
@@ -278,9 +278,9 @@
       "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
       "state": "ok",
       "count": 10,
-      "latencyMs": 333,
+      "latencyMs": 315,
       "error": null,
-      "checkedAt": "2026-12-31T09:56:02.603Z"
+      "checkedAt": "2026-12-31T19:10:27.216Z"
     },
     {
       "id": "simon-willison",
@@ -291,9 +291,9 @@
       "url": "https://simonwillison.net/atom/everything/",
       "state": "ok",
       "count": 10,
-      "latencyMs": 406,
+      "latencyMs": 388,
       "error": null,
-      "checkedAt": "2026-12-31T09:56:02.677Z"
+      "checkedAt": "2026-12-31T19:10:27.289Z"
     },
     {
       "id": "mit-tr-ai",
@@ -304,9 +304,9 @@
       "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
       "state": "ok",
       "count": 10,
-      "latencyMs": 565,
+      "latencyMs": 399,
       "error": null,
-      "checkedAt": "2026-12-31T09:56:02.836Z"
+      "checkedAt": "2026-12-31T19:10:27.301Z"
     },
     {
       "id": "nvidia-blog",
@@ -317,9 +317,9 @@
       "url": "https://blogs.nvidia.com/feed/",
       "state": "ok",
       "count": 18,
-      "latencyMs": 528,
+      "latencyMs": 470,
       "error": null,
-      "checkedAt": "2026-12-31T09:56:02.801Z"
+      "checkedAt": "2026-12-31T19:10:27.374Z"
     },
     {
       "id": "ithome-ai",
@@ -330,9 +330,9 @@
       "url": "https://www.ithome.com/rss/",
       "state": "ok",
       "count": 6,
-      "latencyMs": 838,
+      "latencyMs": 775,
       "error": null,
-      "checkedAt": "2026-12-31T09:56:03.111Z"
+      "checkedAt": "2026-12-31T19:10:27.679Z"
     },
     {
       "id": "solidot-ai",
@@ -343,9 +343,9 @@
       "url": "https://www.solidot.org/index.rss",
       "state": "ok",
       "count": 7,
-      "latencyMs": 1749,
+      "latencyMs": 1915,
       "error": null,
-      "checkedAt": "2026-12-31T09:56:04.023Z"
+      "checkedAt": "2026-12-31T19:10:28.820Z"
     },
     {
       "id": "sspai-ai",
@@ -356,9 +356,9 @@
       "url": "https://sspai.com/feed",
       "state": "ok",
       "count": 3,
-      "latencyMs": 1667,
+      "latencyMs": 2116,
       "error": null,
-      "checkedAt": "2026-12-31T09:56:03.941Z"
+      "checkedAt": "2026-12-31T19:10:29.021Z"
     },
     {
       "id": "yt-huggingface",
@@ -369,9 +369,9 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHlNU7kIZhRgSbhHvFoy72w",
       "state": "ok",
       "count": 8,
-      "latencyMs": 768,
+      "latencyMs": 1165,
       "error": null,
-      "checkedAt": "2026-12-31T09:56:03.043Z"
+      "checkedAt": "2026-12-31T19:10:28.071Z"
     },
     {
       "id": "yt-nvidia",
@@ -382,12 +382,454 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHuiy8bXnmK5nisYHUd1J5g",
       "state": "ok",
       "count": 8,
-      "latencyMs": 772,
+      "latencyMs": 1109,
       "error": null,
-      "checkedAt": "2026-12-31T09:56:03.047Z"
+      "checkedAt": "2026-12-31T19:10:28.016Z"
     }
   ],
   "items": [
+    {
+      "id": "live-qbitai-rss-aHR0cHM6Ly93d3",
+      "title": "这年头具身大模型的就业面，属实有点广了啊…",
+      "subtitle": "量子位 QbitAI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "model",
+      "date": "2026-12-31",
+      "summary": "模型能力用于新的行业作业任务",
+      "bullets": [
+        "信源：量子位 QbitAI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "量子位 QbitAI",
+        "国内快讯"
+      ],
+      "sourceName": "量子位 QbitAI",
+      "sourceUrl": "https://www.qbitai.com/2026/12/520408.html",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2026-12-31T19:10:26.859Z"
+    },
+    {
+      "id": "live-qbitai-rss-aHR0cHM6Ly93d3",
+      "title": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
+      "subtitle": "量子位 QbitAI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "model",
+      "date": "2026-12-31",
+      "summary": "「我们真是一群弱智。」",
+      "bullets": [
+        "信源：量子位 QbitAI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "量子位 QbitAI",
+        "国内快讯"
+      ],
+      "sourceName": "量子位 QbitAI",
+      "sourceUrl": "https://www.qbitai.com/2026/12/520409.html",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2026-12-31T19:10:26.859Z"
+    },
+    {
+      "id": "live-qbitai-rss-aHR0cHM6Ly93d3",
+      "title": "马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗",
+      "subtitle": "量子位 QbitAI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "model",
+      "date": "2026-12-31",
+      "summary": "唐诗、宋词、元曲、明清小说、AI短剧。",
+      "bullets": [
+        "信源：量子位 QbitAI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "量子位 QbitAI",
+        "国内快讯"
+      ],
+      "sourceName": "量子位 QbitAI",
+      "sourceUrl": "https://www.qbitai.com/2026/12/520392.html",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2026-12-31T19:10:26.859Z"
+    },
+    {
+      "id": "live-qbitai-rss-aHR0cHM6Ly93d3",
+      "title": "清华三兄弟：Skydive还需要更本质的创新",
+      "subtitle": "量子位 QbitAI 实时快讯",
+      "company": "OpenAI",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-31",
+      "summary": "时空稀疏视觉大模型XeeAGI，面世了",
+      "bullets": [
+        "信源：量子位 QbitAI（实时抓取）",
+        "归类：海外 · OpenAI",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "量子位 QbitAI",
+        "OpenAI"
+      ],
+      "sourceName": "量子位 QbitAI",
+      "sourceUrl": "https://www.qbitai.com/2026/12/520348.html",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "emerald",
+      "firstSeenAt": "2026-12-31T19:10:26.859Z"
+    },
+    {
+      "id": "live-qbitai-rss-aHR0cHM6Ly93d3",
+      "title": "全球AI最野考场竟藏在B站，还炸出了顶尖模型厂商？！",
+      "subtitle": "量子位 QbitAI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "model",
+      "date": "2026-12-31",
+      "summary": "连10后都进命题组了",
+      "bullets": [
+        "信源：量子位 QbitAI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "量子位 QbitAI",
+        "国内快讯"
+      ],
+      "sourceName": "量子位 QbitAI",
+      "sourceUrl": "https://www.qbitai.com/2026/12/520322.html",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2026-12-31T19:10:26.859Z"
+    },
+    {
+      "id": "live-qbitai-rss-aHR0cHM6Ly93d3",
+      "title": "Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」",
+      "subtitle": "量子位 QbitAI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "model",
+      "date": "2026-12-31",
+      "summary": "Manifold AI流形空间宣布完成超 3 亿元 A1轮融资",
+      "bullets": [
+        "信源：量子位 QbitAI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "量子位 QbitAI",
+        "国内快讯"
+      ],
+      "sourceName": "量子位 QbitAI",
+      "sourceUrl": "https://www.qbitai.com/2026/12/520317.html",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2026-12-31T19:10:26.859Z"
+    },
+    {
+      "id": "live-qbitai-rss-aHR0cHM6Ly93d3",
+      "title": "国际双榜 SOTA！百曜科技发布 RSI 生命科学研发智能体 Halo",
+      "subtitle": "量子位 QbitAI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "agent",
+      "date": "2026-12-31",
+      "summary": "Halo 的内测特别版 CellAura，面向生命科学研究者、科研机构及生物医药研发团队开放邀请制内测",
+      "bullets": [
+        "信源：量子位 QbitAI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "量子位 QbitAI",
+        "国内快讯"
+      ],
+      "sourceName": "量子位 QbitAI",
+      "sourceUrl": "https://www.qbitai.com/2026/12/520306.html",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2026-12-31T19:10:26.859Z"
+    },
+    {
+      "id": "live-techcrunch-ai-aHR0cHM6Ly90ZW",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "subtitle": "TechCrunch AI 实时快讯",
+      "company": "OpenAI",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-31",
+      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "bullets": [
+        "信源：TechCrunch AI（实时抓取）",
+        "归类：海外 · OpenAI",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "TechCrunch AI",
+        "OpenAI"
+      ],
+      "sourceName": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "emerald",
+      "firstSeenAt": "2026-12-31T19:10:26.859Z"
+    },
+    {
+      "id": "live-verge-ai-aHR0cHM6Ly93d3",
+      "title": "2026’s biggest power play",
+      "subtitle": "The Verge AI 实时快讯",
+      "company": "海外媒体",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-31",
+      "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local …",
+      "bullets": [
+        "信源：The Verge AI（实时抓取）",
+        "归类：海外 · 海外媒体",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "The Verge AI",
+        "海外媒体"
+      ],
+      "sourceName": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-31T19:10:26.859Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "华为昇腾 Atlas 650E 推理提速：DeepSeek-V4.1-Flash 单卡解码突破 5000 tokens/s，吞吐最高提升 81.4%",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "DeepSeek",
+      "region": "china",
+      "category": "model",
+      "date": "2026-12-31",
+      "summary": "IT之家 12 月 31 日消息，华为计算官微今日发文，宣布 Atlas 650E 深度适配 DeepInfer 算子库，完成 DeepSeek-V4.1-Flash 模型的部署与推理优化，在 128K 上下文实测中，单卡纯解码吞吐突破 5000 tokens/s，平均单字时延低至 8.1 毫秒。 ▲ Atlas 650E × DeepSeek-V4.1…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：国内 · DeepSeek",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "DeepSeek"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/050/668.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "blue",
+      "firstSeenAt": "2026-12-31T19:10:26.859Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "英伟达 GTX 1650 显卡上演“开核”奇迹：成功解锁 RT 与 Tensor 核心，2304 核追平 RTX 2070",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "NVIDIA",
+      "region": "global",
+      "category": "opensource",
+      "date": "2026-12-31",
+      "summary": "IT之家 12 月 31 日消息，借助开源工具 nv-uefi-unlocker，GitHub 用户 ZuzeTt 于当地时间 12 月 31 日提交了首个 TU106 版 GTX 1650 的解锁报告。 他成功将这款原本只有 896 个 CUDA 核心的 GPU 恢复了完整的 TU106 配置，使其 CUDA 核心增至 2304 个，同时激活了“RTX…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：海外 · NVIDIA",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "NVIDIA"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/050/665.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "emerald",
+      "firstSeenAt": "2026-12-31T19:10:26.859Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "SemiAnalysis：通用 DRAM 毛利率约 92%，价格腰斩仍能超 80%",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "model",
+      "date": "2026-12-31",
+      "summary": "IT之家 12 月 31 日消息，SemiAnalysis 于当地时间 12 月 30 日发布年终特别播客节目，对 2027 年 AI 行业与存储芯片市场作出展望。 节目中，多位分析师指出，CPU 与存储芯片的需求正在与 AI 加速器周期脱钩。分析师 Sagar Kumathe 预计，即便 AI 加速器增速在 2028 年放缓，2027 年至 2028 …",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "国内快讯"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/050/663.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2026-12-31T19:10:26.859Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "眼尖才能发现：吉利银河 App 里藏着“豆包 AI 生成”水印",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "字节豆包",
+      "region": "china",
+      "category": "model",
+      "date": "2026-12-31",
+      "summary": "IT之家 12 月 31 日消息，近日有网友发帖称， 吉利银河 App 的充电页面右下角出现了“豆包 AI 生成”字样 ，引发网友对该应用使用 AI 生成设计素材的讨论。 IT之家注意到，相关截图至少在 12 月 29 日就已在社交平台流传。从IT之家读者提供的截图来看，该页面为家用充电桩控制界面，中央是一辆采用半透明设计、可透视底部电池组的白色汽车示意…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：国内 · 字节豆包",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "字节豆包"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/050/660.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "indigo",
+      "firstSeenAt": "2026-12-31T19:10:26.859Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "高端光模块出口飙涨超 10000%，国产 AI 算力硬件成 2026 外贸新动能",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "model",
+      "date": "2026-12-31",
+      "summary": "IT之家 12 月 31 日消息，据央视财经今日报道，2026 年，AI 相关算力硬件产品成为我国外贸增长的新动能，集成电路、液冷散热设备、高速光模块、存储部件等产品出口表现亮眼，部分企业高端光模块出口同比增幅超过 100 倍。 在四川，AI 算力核心零部件企业聚焦集成电路研发与制造；在广东，用于算力服务器散热的液冷产品正加紧生产、发往海外；在湖北武汉，…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "国内快讯"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/050/652.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2026-12-31T19:10:26.859Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "只改一个词结果就反转，AI 文本检测工具 Pangram 翻车",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "Anthropic",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-31",
+      "summary": "IT之家 12 月 31 日消息，据 The Decoder 报道，一向被视为颇具可靠性的 AI 文本检测工具 Pangram 近日出现戏剧性误判：对同一篇贴文仅改动出现两次的一个词，就给出了截然相反的作者归属结论。 在 X 平台账号“alice”发起的一项实测中，这个关键变量词是“Claude”。Pangram 最初将原帖判定为 100% AI 生成；…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：海外 · Anthropic",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "Anthropic"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/050/651.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "terracotta",
+      "firstSeenAt": "2026-12-31T19:10:26.859Z"
+    },
+    {
+      "id": "live-solidot-ai-aHR0cHM6Ly93d3",
+      "title": "Firefox 通过欧盟的浏览器选择法律获得 800 万新用户",
+      "subtitle": "Solidot 奇客 · AI 实时快讯",
+      "company": "Google",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-31",
+      "summary": "Mozilla CEO Anthony Enzor-DeMeo 透露，受益于欧盟的监管法律 Digital Markets Act（DMA），它获得了逾 800 万新用户。DMA 要求苹果和 Google 从 2024 年起向欧盟用户展示浏览器选择屏，允许用户选择非平台默认的浏览器。在此之前，iPhone 默认使用 Safari，而 Android 手机…",
+      "bullets": [
+        "信源：Solidot 奇客 · AI（实时抓取）",
+        "归类：海外 · Google",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "Solidot 奇客 · AI",
+        "Google"
+      ],
+      "sourceName": "Solidot 奇客 · AI",
+      "sourceUrl": "https://www.solidot.org/story?sid=86310",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "blue",
+      "firstSeenAt": "2026-12-31T19:10:26.859Z"
+    },
+    {
+      "id": "live-solidot-ai-aHR0cHM6Ly93d3",
+      "title": "朗兰兹纲领可能已部分解决",
+      "subtitle": "Solidot 奇客 · AI 实时快讯",
+      "company": "Anthropic",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-31",
+      "summary": "一位匿名用户向 GitHub 上传了一份 AI 完成的证明，声称解决了朗兰兹纲领的大部分问题。根据其语言风格，这位匿名者被怀疑就是在 Anthropic 公司工作的数学家 Levent Alpoge。朗兰兹纲领最早由罗伯特·朗兰兹于 1966 年 12 月 25 日构想，被广泛视为现代数学研究中最大的单项项目，被称为数学的大统一理论，它是数学中一系列影响…",
+      "bullets": [
+        "信源：Solidot 奇客 · AI（实时抓取）",
+        "归类：海外 · Anthropic",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "Solidot 奇客 · AI",
+        "Anthropic"
+      ],
+      "sourceName": "Solidot 奇客 · AI",
+      "sourceUrl": "https://www.solidot.org/story?sid=86305",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "terracotta",
+      "firstSeenAt": "2026-12-31T19:10:26.859Z"
+    },
     {
       "id": "live-qbitai-rss-aHR0cHM6Ly93d3",
       "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
@@ -751,6 +1193,32 @@
       "isLive": true,
       "visualTheme": "emerald",
       "firstSeenAt": "2026-12-31T01:24:36.432Z"
+    },
+    {
+      "id": "live-hf-blog-rss-aHR0cHM6Ly9odW",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "subtitle": "Hugging Face Blog 实时快讯",
+      "company": "Hugging Face",
+      "region": "global",
+      "category": "opensource",
+      "date": "2026-12-30",
+      "summary": "来自 Hugging Face Blog 的最新联网抓取动态。",
+      "bullets": [
+        "信源：Hugging Face Blog（实时抓取）",
+        "归类：海外 · Hugging Face",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "Hugging Face Blog",
+        "Hugging Face"
+      ],
+      "sourceName": "Hugging Face Blog",
+      "sourceUrl": "https://huggingface.co/blog/agentic-resource-discovery",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2026-12-31T19:10:26.859Z"
     },
     {
       "id": "live-ithome-ai-aHR0cHM6Ly93d3",
