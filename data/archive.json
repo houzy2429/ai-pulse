@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2027-01-01T10:25:23.640Z",
+  "updatedAt": "2027-01-01T19:10:18.732Z",
   "growth": {
-    "runCount": 11,
-    "addedLastRun": 14,
-    "addedLast24h": 41,
-    "totalArchivedItems": 332,
+    "runCount": 12,
+    "addedLastRun": 13,
+    "addedLast24h": 54,
+    "totalArchivedItems": 345,
     "totalArchivedVideos": 52,
     "firstArchiveDate": "2025-01-24",
     "dailyStats": [
@@ -62,7 +62,7 @@
       },
       {
         "date": "2027-01-01",
-        "count": 16
+        "count": 29
       }
     ]
   },
@@ -133,9 +133,9 @@
       "url": "https://openai.com/news/rss.xml",
       "state": "ok",
       "count": 25,
-      "latencyMs": 119,
+      "latencyMs": 223,
       "error": null,
-      "checkedAt": "2027-01-01T10:25:23.766Z"
+      "checkedAt": "2027-01-01T19:10:18.964Z"
     },
     {
       "id": "google-ai-rss",
@@ -146,9 +146,9 @@
       "url": "https://blog.google/technology/ai/rss/",
       "state": "ok",
       "count": 20,
-      "latencyMs": 930,
+      "latencyMs": 1207,
       "error": null,
-      "checkedAt": "2027-01-01T10:25:24.596Z"
+      "checkedAt": "2027-01-01T19:10:19.969Z"
     },
     {
       "id": "github-changelog",
@@ -159,9 +159,9 @@
       "url": "https://github.blog/changelog/feed/",
       "state": "ok",
       "count": 4,
-      "latencyMs": 869,
+      "latencyMs": 1105,
       "error": null,
-      "checkedAt": "2027-01-01T10:25:24.536Z"
+      "checkedAt": "2027-01-01T19:10:19.868Z"
     },
     {
       "id": "hf-blog-rss",
@@ -172,9 +172,9 @@
       "url": "https://huggingface.co/blog/feed.xml",
       "state": "ok",
       "count": 25,
-      "latencyMs": 139,
+      "latencyMs": 175,
       "error": null,
-      "checkedAt": "2027-01-01T10:25:23.807Z"
+      "checkedAt": "2027-01-01T19:10:18.940Z"
     },
     {
       "id": "hn-ai-json",
@@ -185,9 +185,9 @@
       "url": "https://hn.algolia.com/api/v1/search_by_date?query=OpenAI%20OR%20Anthropic%20OR%20Gemini%20OR%20DeepSeek%20OR%20Claude&tags=story&hitsPerPage=15",
       "state": "ok",
       "count": 6,
-      "latencyMs": 410,
+      "latencyMs": 874,
       "error": null,
-      "checkedAt": "2027-01-01T10:25:24.078Z"
+      "checkedAt": "2027-01-01T19:10:19.640Z"
     },
     {
       "id": "qbitai-rss",
@@ -198,9 +198,9 @@
       "url": "https://www.qbitai.com/feed",
       "state": "ok",
       "count": 10,
-      "latencyMs": 1931,
+      "latencyMs": 1902,
       "error": null,
-      "checkedAt": "2027-01-01T10:25:25.600Z"
+      "checkedAt": "2027-01-01T19:10:20.669Z"
     },
     {
       "id": "yt-openai",
@@ -211,9 +211,9 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A",
       "state": "ok",
       "count": 8,
-      "latencyMs": 79,
+      "latencyMs": 422,
       "error": null,
-      "checkedAt": "2027-01-01T10:25:23.749Z"
+      "checkedAt": "2027-01-01T19:10:19.190Z"
     },
     {
       "id": "yt-google-devs",
@@ -224,9 +224,9 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_x5XG1OV2P6uZZ5FSM9Ttw",
       "state": "ok",
       "count": 8,
-      "latencyMs": 83,
+      "latencyMs": 446,
       "error": null,
-      "checkedAt": "2027-01-01T10:25:23.753Z"
+      "checkedAt": "2027-01-01T19:10:19.216Z"
     },
     {
       "id": "yt-deepmind",
@@ -237,9 +237,9 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A",
       "state": "ok",
       "count": 8,
-      "latencyMs": 81,
+      "latencyMs": 444,
       "error": null,
-      "checkedAt": "2027-01-01T10:25:23.752Z"
+      "checkedAt": "2027-01-01T19:10:19.215Z"
     },
     {
       "id": "yt-anthropic",
@@ -250,9 +250,9 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCrDwWp7EBBv4NwvScIpBDOA",
       "state": "ok",
       "count": 8,
-      "latencyMs": 82,
+      "latencyMs": 223,
       "error": null,
-      "checkedAt": "2027-01-01T10:25:23.754Z"
+      "checkedAt": "2027-01-01T19:10:18.996Z"
     },
     {
       "id": "deepmind-blog",
@@ -263,9 +263,9 @@
       "url": "https://deepmind.google/blog/rss.xml",
       "state": "ok",
       "count": 25,
-      "latencyMs": 161,
+      "latencyMs": 248,
       "error": null,
-      "checkedAt": "2027-01-01T10:25:23.834Z"
+      "checkedAt": "2027-01-01T19:10:19.022Z"
     },
     {
       "id": "techcrunch-ai",
@@ -276,9 +276,9 @@
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "state": "ok",
       "count": 20,
-      "latencyMs": 147,
+      "latencyMs": 300,
       "error": null,
-      "checkedAt": "2027-01-01T10:25:23.821Z"
+      "checkedAt": "2027-01-01T19:10:19.075Z"
     },
     {
       "id": "verge-ai",
@@ -289,9 +289,9 @@
       "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
       "state": "ok",
       "count": 10,
-      "latencyMs": 140,
+      "latencyMs": 352,
       "error": null,
-      "checkedAt": "2027-01-01T10:25:23.814Z"
+      "checkedAt": "2027-01-01T19:10:19.128Z"
     },
     {
       "id": "simon-willison",
@@ -302,9 +302,9 @@
       "url": "https://simonwillison.net/atom/everything/",
       "state": "ok",
       "count": 10,
-      "latencyMs": 164,
+      "latencyMs": 443,
       "error": null,
-      "checkedAt": "2027-01-01T10:25:23.839Z"
+      "checkedAt": "2027-01-01T19:10:19.220Z"
     },
     {
       "id": "mit-tr-ai",
@@ -315,9 +315,9 @@
       "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
       "state": "ok",
       "count": 10,
-      "latencyMs": 166,
+      "latencyMs": 481,
       "error": null,
-      "checkedAt": "2027-01-01T10:25:23.841Z"
+      "checkedAt": "2027-01-01T19:10:19.259Z"
     },
     {
       "id": "nvidia-blog",
@@ -328,9 +328,9 @@
       "url": "https://blogs.nvidia.com/feed/",
       "state": "ok",
       "count": 18,
-      "latencyMs": 174,
+      "latencyMs": 645,
       "error": null,
-      "checkedAt": "2027-01-01T10:25:23.851Z"
+      "checkedAt": "2027-01-01T19:10:19.424Z"
     },
     {
       "id": "ithome-ai",
@@ -340,10 +340,10 @@
       "homepage": "https://www.ithome.com/",
       "url": "https://www.ithome.com/rss/",
       "state": "ok",
-      "count": 8,
-      "latencyMs": 705,
+      "count": 7,
+      "latencyMs": 1144,
       "error": null,
-      "checkedAt": "2027-01-01T10:25:24.382Z"
+      "checkedAt": "2027-01-01T19:10:19.924Z"
     },
     {
       "id": "solidot-ai",
@@ -353,10 +353,10 @@
       "homepage": "https://www.solidot.org/",
       "url": "https://www.solidot.org/index.rss",
       "state": "ok",
-      "count": 7,
-      "latencyMs": 1828,
+      "count": 9,
+      "latencyMs": 2114,
       "error": null,
-      "checkedAt": "2027-01-01T10:25:25.505Z"
+      "checkedAt": "2027-01-01T19:10:20.895Z"
     },
     {
       "id": "sspai-ai",
@@ -367,9 +367,9 @@
       "url": "https://sspai.com/feed",
       "state": "ok",
       "count": 2,
-      "latencyMs": 1590,
+      "latencyMs": 2254,
       "error": null,
-      "checkedAt": "2027-01-01T10:25:25.268Z"
+      "checkedAt": "2027-01-01T19:10:21.035Z"
     },
     {
       "id": "yt-huggingface",
@@ -380,9 +380,9 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHlNU7kIZhRgSbhHvFoy72w",
       "state": "ok",
       "count": 8,
-      "latencyMs": 852,
+      "latencyMs": 1321,
       "error": null,
-      "checkedAt": "2027-01-01T10:25:24.530Z"
+      "checkedAt": "2027-01-01T19:10:20.103Z"
     },
     {
       "id": "yt-nvidia",
@@ -393,12 +393,350 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHuiy8bXnmK5nisYHUd1J5g",
       "state": "ok",
       "count": 8,
-      "latencyMs": 856,
+      "latencyMs": 1320,
       "error": null,
-      "checkedAt": "2027-01-01T10:25:24.534Z"
+      "checkedAt": "2027-01-01T19:10:20.103Z"
     }
   ],
   "items": [
+    {
+      "id": "live-techcrunch-ai-aHR0cHM6Ly90ZW",
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "subtitle": "TechCrunch AI 实时快讯",
+      "company": "海外媒体",
+      "region": "global",
+      "category": "model",
+      "date": "2027-01-01",
+      "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed an…",
+      "bullets": [
+        "信源：TechCrunch AI（实时抓取）",
+        "归类：海外 · 海外媒体",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "TechCrunch AI",
+        "海外媒体"
+      ],
+      "sourceName": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2027-01-01T19:10:18.732Z"
+    },
+    {
+      "id": "live-verge-ai-aHR0cHM6Ly93d3",
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "subtitle": "The Verge AI 实时快讯",
+      "company": "Anthropic",
+      "region": "global",
+      "category": "model",
+      "date": "2027-01-01",
+      "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday,…",
+      "bullets": [
+        "信源：The Verge AI（实时抓取）",
+        "归类：海外 · Anthropic",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "The Verge AI",
+        "Anthropic"
+      ],
+      "sourceName": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "terracotta",
+      "firstSeenAt": "2027-01-01T19:10:18.732Z"
+    },
+    {
+      "id": "live-verge-ai-aHR0cHM6Ly93d3",
+      "title": "Meet the new tech laws of 2027",
+      "subtitle": "The Verge AI 实时快讯",
+      "company": "海外媒体",
+      "region": "global",
+      "category": "model",
+      "date": "2027-01-01",
+      "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and m…",
+      "bullets": [
+        "信源：The Verge AI（实时抓取）",
+        "归类：海外 · 海外媒体",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "The Verge AI",
+        "海外媒体"
+      ],
+      "sourceName": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2027-01-01T19:10:18.732Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "DDR5 太贵：AMD 宣布让 AM4 再战一年，2027 继续支持并扩充入门级 CPU 产品线",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "model",
+      "date": "2027-01-01",
+      "summary": "IT之家 1 月 1 日消息，据日本媒体 AKIBA PC Hotline! 今日报道，AMD 高管确认 2027 年将继续延长 AM4 平台支持，并扩大入门级处理器产品阵容，同时继续布局游戏、创作和 AI 等市场。 AMD 日本公司组件渠道（APJ）售前负责人佐藤美明在采访中表示，AMD 将继续提供适合游戏、创作和 AI 等不同需求的产品，并通过延长 …",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "国内快讯"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/050/845.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2027-01-01T19:10:18.732Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "第三方开发者让苹果芯片 Mac 时隔多年重获外接显卡支持，M4 Mac mini + 英伟达 RTX PRO 6000 跑分逼近 M5 Ultra",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "NVIDIA",
+      "region": "global",
+      "category": "model",
+      "date": "2027-01-01",
+      "summary": "IT之家 1 月 1 日消息，自从苹果 2020 年开始逐渐用 Apple Silicon 替代英特尔 CPU 后，苹果就为 macOS 移除了其原生外接显卡的能力（最新 macOS 27 不再支持任何英特尔机型）。现在，有开发者借助第三方显卡驱动，成功让搭载 Apple Silicon 芯片的 Mac 实现外接显卡（eGPU）支持。 当地时间 2026…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：海外 · NVIDIA",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "NVIDIA"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/050/841.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "emerald",
+      "firstSeenAt": "2027-01-01T19:10:18.732Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "AI 辅助攻击 4 个月增 91 倍：网安团队满负荷，超六成从业者称缺人",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "safety",
+      "date": "2027-01-01",
+      "summary": "IT之家 1 月 1 日消息，据 CBS News 于 2026 年 12 月 31 日报道，AI 辅助的网络攻击激增，使网络安全事件响应团队长期处于满负荷状态，部分公司已开始拒接新的委托。 据该媒体报道，网络安全公司 Counter Hack 创始人 Ed Skoudis 表示，这些公司严重超出服务能力，甚至无法履行与客户签订的预付服务协议。他估算，能…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "国内快讯"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/050/840.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2027-01-01T19:10:18.732Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "中国联通宣布“元景算力”接入腾讯 WorkBuddy：词元包 10 元 / 月起，可选 DeepSeek-V4-Flash 等模型",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "DeepSeek",
+      "region": "china",
+      "category": "quota",
+      "date": "2027-01-01",
+      "summary": "IT之家 1 月 1 日消息，中国联通今日宣布，联通元景算力自 2027 年 1 月 1 日起正式接入腾讯 WorkBuddy。 根据官方活动页面，中国联通用户可在 WorkBuddy 桌面端或手机端直接调用元景 MaaS 平台的模型完成资料整理、内容创作、报告生成等任务，无需再单独配置第三方 API。 据中国联通介绍，公司为此次接入设计了以“元铢”为单…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：国内 · DeepSeek",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "DeepSeek"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/050/822.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "blue",
+      "firstSeenAt": "2027-01-01T19:10:18.732Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "亚马逊热销儿童玩具手机被 Claude 扒出暗藏联网程序：开机满 20 天首次联系服务器，还能按指令发短信",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "Anthropic",
+      "region": "global",
+      "category": "model",
+      "date": "2027-01-01",
+      "summary": "IT之家 1 月 1 日消息，一位父亲原本想把儿子的恐龙造型玩具手机改造成智能家居遥控器，却在 Claude 的帮助下，从固件中发现了一个隐藏的联网程序，具备向服务器上报 SIM 卡信息、按远程指令发送短信的能力，但这款玩具手机实际上并没有配备 SIM 卡槽、天线、eSIM 芯片等可供联网的硬件。 博主 Aaddrick Williams 于当地时间 2…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：海外 · Anthropic",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "Anthropic"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/050/820.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "terracotta",
+      "firstSeenAt": "2027-01-01T19:10:18.732Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "只赚回 0.006% 学费：“月入过万”直播骗局围猎中老年人，连环推销掏空退休金",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "model",
+      "date": "2027-01-01",
+      "summary": "IT之家 1 月 1 日消息，南方网今天（1 月 1 日）发布博文，报道称一批打着“学 AI 剪辑, 月入过万”、“零基础包教包会”、“专属 AI 图文视频带货”旗号的培训，正瞄准中老年群体。 调查称这类培训主要推广 AI 短剧、AI 图文带货和无人直播等新概念副业， 多以“0 元试听”、“免费公开课”在短视频和直播间引流，再把用户拉进微信群。 48 岁…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "国内快讯"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/050/819.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2027-01-01T19:10:18.732Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "联想全新 Legion Go Bean 掌机实物图曝光，基于高通 SG6150P 芯片",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "model",
+      "date": "2027-01-01",
+      "summary": "IT之家 1 月 1 日消息，X 平台用户 @94G8LA 今日曝光了联想尚未发布的 Legion Go Bean 掌机的实物图片。此前消息指出，该机型配备 7\" 120Hz 屏幕，运行 Android 操作系统。 ▲ 引自：@94G8LA 可以看到，Legion Go Bean 实物外观与 此前曝光的渲染图 保持一致： 采用主体-手把一体化设计和 XB…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "国内快讯"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/050/818.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2027-01-01T19:10:18.732Z"
+    },
+    {
+      "id": "live-solidot-ai-aHR0cHM6Ly93d3",
+      "title": "2026 年可能是程序员停止手写代码的第一年",
+      "subtitle": "Solidot 奇客 · AI 实时快讯",
+      "company": "Anthropic",
+      "region": "global",
+      "category": "agent",
+      "date": "2027-01-01",
+      "summary": "InfoWorld 本周刊登了一篇评论，将 2026 年形容是程序员停止手写代码的第一年，是《敏捷宣言（Agile Manifesto）》发布以来软件开发史上最具深远意义的一年。2026 年 1 月，前沿大模型在编程方面已相当出色，程序员只需要下达指令和监控输出结果。二月初，随着 Claude Opus 4.6 和 GPT-5.3-Codex 的发布，开…",
+      "bullets": [
+        "信源：Solidot 奇客 · AI（实时抓取）",
+        "归类：海外 · Anthropic",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "Solidot 奇客 · AI",
+        "Anthropic"
+      ],
+      "sourceName": "Solidot 奇客 · AI",
+      "sourceUrl": "https://www.solidot.org/story?sid=86317",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "terracotta",
+      "firstSeenAt": "2027-01-01T19:10:18.732Z"
+    },
+    {
+      "id": "live-solidot-ai-aHR0cHM6Ly93d3",
+      "title": "美国 River AI 公司发布 2.66 万亿参数的开放权重基础模型",
+      "subtitle": "Solidot 奇客 · AI 实时快讯",
+      "company": "MiniMax",
+      "region": "china",
+      "category": "opensource",
+      "date": "2027-01-01",
+      "summary": "美国 River AI 公司发布了 2.66 万亿参数的开放权重基础模型 River-1-Base。此前 2 万亿参数以上规模的开放权重模型主要来自中国 AI 公司，包括 Kimi-K3.1-Pro、Kimi-K3、Qwen3.8-2.4T-A95B，以及 MiniMax M4（权重尚未发布，计划是三天之后）。River AI 称，River-1-Bas…",
+      "bullets": [
+        "信源：Solidot 奇客 · AI（实时抓取）",
+        "归类：国内 · MiniMax",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "Solidot 奇客 · AI",
+        "MiniMax"
+      ],
+      "sourceName": "Solidot 奇客 · AI",
+      "sourceUrl": "https://www.solidot.org/story?sid=86315",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "rose",
+      "firstSeenAt": "2027-01-01T19:10:18.732Z"
+    },
+    {
+      "id": "live-solidot-ai-aHR0cHM6Ly93d3",
+      "title": "Lemmy 网友利用社会工程从机器人账号盗取了价值 960 美元的加密货币",
+      "subtitle": "Solidot 奇客 · AI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "agent",
+      "date": "2027-01-01",
+      "summary": "Lemmy 是一个类似 Reddit 的社交新闻网站，是基于联邦宇宙协议 ActivityPub 的去中心化平台。和无数社交平台一样，Lemmy 上面也有机器人账号。机器人账号通常会在发现之后很快封禁。但一位 Lemmy 网友决定在封禁前和机器人聊聊。今天的机器人账号通常由 AI 智能体控制，因此它们能与人类互动，当然也能被人类欺骗。利用原本用于对付人类…",
+      "bullets": [
+        "信源：Solidot 奇客 · AI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "Solidot 奇客 · AI",
+        "国内快讯"
+      ],
+      "sourceName": "Solidot 奇客 · AI",
+      "sourceUrl": "https://www.solidot.org/story?sid=86313",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2027-01-01T19:10:18.732Z"
+    },
     {
       "id": "live-qbitai-rss-aHR0cHM6Ly93d3",
       "title": "把AI训疯的研究，顶会ICLR给全满分",
