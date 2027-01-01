@@ -1131,8 +1131,372 @@ window.__AI_PULSE_DATA__ = {
       "homepage": "https://www.youtube.com/@NVIDIA"
     }
   ],
-  "liveUpdatedAt": "2027-01-01T01:43:55.552Z",
+  "liveUpdatedAt": "2027-01-01T10:25:23.640Z",
   "liveItems": [
+    {
+      "id": "live-qbitai-rss-aHR0cHM6Ly93d3",
+      "title": "把AI训疯的研究，顶会ICLR给全满分",
+      "subtitle": "量子位 QbitAI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "model",
+      "date": "2027-01-01",
+      "summary": "岁月静好的数据也能训出“降临派”AI。",
+      "bullets": [
+        "信源：量子位 QbitAI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "量子位 QbitAI",
+        "国内快讯"
+      ],
+      "sourceName": "量子位 QbitAI",
+      "sourceUrl": "https://www.qbitai.com/2027/01/520618.html",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2027-01-01T10:25:23.640Z"
+    },
+    {
+      "id": "live-qbitai-rss-aHR0cHM6Ly93d3",
+      "title": "一家一直盈利的AI Infra企业，竟然把自家推理引擎代码全开源了",
+      "subtitle": "量子位 QbitAI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "opensource",
+      "date": "2027-01-01",
+      "summary": "16张卡单月抠出10万利润",
+      "bullets": [
+        "信源：量子位 QbitAI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "量子位 QbitAI",
+        "国内快讯"
+      ],
+      "sourceName": "量子位 QbitAI",
+      "sourceUrl": "https://www.qbitai.com/2027/01/520603.html",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2027-01-01T10:25:23.640Z"
+    },
+    {
+      "id": "live-qbitai-rss-aHR0cHM6Ly93d3",
+      "title": "越扒越有！停用Claude后隐私聊天外泄，哈佛教授揪出隐藏追踪器",
+      "subtitle": "量子位 QbitAI 实时快讯",
+      "company": "Anthropic",
+      "region": "global",
+      "category": "model",
+      "date": "2027-01-01",
+      "summary": "刚道歉又翻车了……",
+      "bullets": [
+        "信源：量子位 QbitAI（实时抓取）",
+        "归类：海外 · Anthropic",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "量子位 QbitAI",
+        "Anthropic"
+      ],
+      "sourceName": "量子位 QbitAI",
+      "sourceUrl": "https://www.qbitai.com/2027/01/520542.html",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "terracotta",
+      "firstSeenAt": "2027-01-01T10:25:23.640Z"
+    },
+    {
+      "id": "live-qbitai-rss-aHR0cHM6Ly93d3",
+      "title": "OpenAI也在偷偷回传用户隐私数据……",
+      "subtitle": "量子位 QbitAI 实时快讯",
+      "company": "OpenAI",
+      "region": "global",
+      "category": "agent",
+      "date": "2027-01-01",
+      "summary": "敲句hi就偷传代码密码？ChatGPT桌面端隐私翻车。",
+      "bullets": [
+        "信源：量子位 QbitAI（实时抓取）",
+        "归类：海外 · OpenAI",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "量子位 QbitAI",
+        "OpenAI"
+      ],
+      "sourceName": "量子位 QbitAI",
+      "sourceUrl": "https://www.qbitai.com/2027/01/520518.html",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "emerald",
+      "firstSeenAt": "2027-01-01T10:25:23.640Z"
+    },
+    {
+      "id": "live-qbitai-rss-aHR0cHM6Ly93d3",
+      "title": "中科院「返老还童」新研究：少吃三成，多个器官衰老指标改善",
+      "subtitle": "量子位 QbitAI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "model",
+      "date": "2027-01-01",
+      "summary": "每天摄入的热量少了，身体里的什么变了？",
+      "bullets": [
+        "信源：量子位 QbitAI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "量子位 QbitAI",
+        "国内快讯"
+      ],
+      "sourceName": "量子位 QbitAI",
+      "sourceUrl": "https://www.qbitai.com/2027/01/520502.html",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2027-01-01T10:25:23.640Z"
+    },
+    {
+      "id": "live-qbitai-rss-aHR0cHM6Ly93d3",
+      "title": "开源第一！蚂蚁LLaDA3.0-Live把语音AI卷进全双工，扩散自回归双轨并行",
+      "subtitle": "量子位 QbitAI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "opensource",
+      "date": "2027-01-01",
+      "summary": "Siri这下怕是真要提前退休了。",
+      "bullets": [
+        "信源：量子位 QbitAI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "量子位 QbitAI",
+        "国内快讯"
+      ],
+      "sourceName": "量子位 QbitAI",
+      "sourceUrl": "https://www.qbitai.com/2027/01/520456.html",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2027-01-01T10:25:23.640Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "中国移动拟采购 1.1 万张阿里平头哥加速卡，自筹资金加码 AI 服务器",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "NVIDIA",
+      "region": "global",
+      "category": "model",
+      "date": "2027-01-01",
+      "summary": "IT之家 1 月 1 日消息，中国移动 2026 年 12 月 30 日发布 2027 年至 2028 年人工智能服务器（类 CUDA 生态）集中采购项目资格预审公告， 拟采购 1,375 台搭载平头哥 PPU 1.5 加速卡的人工智能服务器，对应加速卡总规模达 1.1 万张 。 此次中国移动单独针对平头哥芯片开展集中采购，每台服务器均配置 8 张加速卡…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：海外 · NVIDIA",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "NVIDIA"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/050/796.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "emerald",
+      "firstSeenAt": "2027-01-01T10:25:23.640Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "4 人 60 天训出 2.66T 开源 AI 基座：River-1-Base 登场，部分 AI 基准超 DeepSeek V4 Pro",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "DeepSeek",
+      "region": "china",
+      "category": "opensource",
+      "date": "2027-01-01",
+      "summary": "IT之家 1 月 1 日消息，美国 AI 公司 River AI 昨日（2026 年 12 月 31 日）发布博文，宣布推出 River-1-Base 基座模型，并已开放权重， 由 4 人团队在约 60 天内完成端到端构建，部分性能超过 DeepSeek V4 Pro Base 模型。 视频截图 背景方面，IT之家查询公开资料，该公司由 xAI 联合创始…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：国内 · DeepSeek",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "DeepSeek"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/050/790.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "blue",
+      "firstSeenAt": "2027-01-01T10:25:23.640Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "OpenAI Tibo 回应“偷传用户数据”质疑：传了但没用，已修复 Bug，内容马上删",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "Anthropic",
+      "region": "global",
+      "category": "agent",
+      "date": "2027-01-01",
+      "summary": "IT之家 1 月 1 日消息，在调侃 Claude Desktop 为“间谍软件”后， OpenAI 公司就被爆出偷传本地代码行为 。 对此，OpenAI 平台部门负责人 Thibault Sottiaux（Tibo）今日在 X 平台发帖回应称，自己刚刚和团队一起过了一遍代码，发现在 2026 年 6 月的一次更新中， Codex 应用中引入了一个 Bu…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：海外 · Anthropic",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "Anthropic"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/050/788.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "terracotta",
+      "firstSeenAt": "2027-01-01T10:25:23.640Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "大水冲了龙王庙：安全厂商内部 AI 攻防演练失控，真把自家开源代码库给“黑”了",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "GitHub",
+      "region": "global",
+      "category": "safety",
+      "date": "2027-01-01",
+      "summary": "IT之家 1 月 1 日消息，安全公司 StepSecurity 今天（1 月 1 日）发布博文， 披露开源安全工具厂商 ProjectDiscovery 的多个 GitHub 仓库出现 CI 密钥泄露事件。 IT之家注：CI 是“持续集成”（Continuous Integration）的简称，指开发者每次提交代码后，系统自动完成构建、测试等检查的做法…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：海外 · GitHub",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "GitHub"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/050/784.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "indigo",
+      "firstSeenAt": "2027-01-01T10:25:23.640Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "美国白宫要打造“世界最安全 SI 模型”，OpenAI、Anthropic 等头部科技公司已聘请独立监管机构",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "Anthropic",
+      "region": "global",
+      "category": "safety",
+      "date": "2027-01-01",
+      "summary": "IT之家 1 月 1 日消息，据 Semafor 当地时间周四援引美国国家情报总监 Jay Clayton（杰伊 · 克莱顿）的消息报道， OpenAI、Anthropic、Meta 及其他美国主要科技公司已聘请独立机构 ，对其 AI 安全性进行监测，这是今年早些时候科技公司与白宫签署的非约束性协议的一部分。 作为白宫超级智能（Super Intelli…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：海外 · Anthropic",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "Anthropic"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/050/780.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "terracotta",
+      "firstSeenAt": "2027-01-01T10:25:23.640Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "微软重制版 Bliss 壁纸被吐槽，网友毒舌“好好的草坡变成了绿色牙膏广告拍摄地”",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "Microsoft",
+      "region": "global",
+      "category": "model",
+      "date": "2027-01-01",
+      "summary": "IT之家 1 月 1 日消息，科技媒体 Windows Latest 今天（1 月 1 日）发布博文，报道称 尽管微软确认新版 Bliss 壁纸全程没有使用 AI ， 但在社交媒体上用户并不买账，相关讨论的热度至今不减，且负面评论居多。 IT之家注：Bliss 是 Windows XP 的默认壁纸，是无数人开机时的共同记忆：蓝天白云下，一座宁静的绿色草坡…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：海外 · Microsoft",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "Microsoft"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/050/778.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "blue",
+      "firstSeenAt": "2027-01-01T10:25:23.640Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "东风奕派 2026 年交付整车 20.6 万辆，出口累计同比增长 12%",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "model",
+      "date": "2027-01-01",
+      "summary": "IT之家 1 月 1 日消息，东风奕派汽车科技公司（简称“东风奕派”）今日公布最新交付数据： 2026 年累计交付整车 206,568 辆，出口累计同比增长 12% 。 综合IT之家此前报道， 东风奕派与火山引擎于 2026 年 12 月签署战略合作协议 ，双方将围绕智能网联汽车联合研发、AI 技术应用、营销推广、全场景算力及数据支撑五大领域展开合作。东…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "国内快讯"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/050/775.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2027-01-01T10:25:23.640Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "AI 基建需求暴涨，韩国 12 月半导体出口首破 700 亿美元同比增 258.5%",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "model",
+      "date": "2027-01-01",
+      "summary": "IT之家 1 月 1 日消息，韩国产业通商部 1 月 1 日发布《2026 年 12 月及年度进出口动向》，2026 年 12 月半导体出口额达 744.5 亿美元 （IT之家注：现汇率约合 4,970.51 亿元人民币） ，同比增长 258.5%， 单一品目单月首次突破 700 亿美元 （现汇率约合 4,673.41 亿元人民币） ，并刷新月度历史最高…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "国内快讯"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/050/773.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2027-01-01T10:25:23.640Z"
+    },
     {
       "id": "live-ithome-ai-aHR0cHM6Ly93d3",
       "title": "惨烈！英伟达 2026 股价大跌近 28%、市值蒸发 43.75%，三个月跌去近半个自己",
@@ -10450,10 +10814,10 @@ window.__AI_PULSE_DATA__ = {
     }
   ],
   "growth": {
-    "runCount": 10,
-    "addedLastRun": 9,
-    "addedLast24h": 38,
-    "totalArchivedItems": 318,
+    "runCount": 11,
+    "addedLastRun": 14,
+    "addedLast24h": 41,
+    "totalArchivedItems": 332,
     "totalArchivedVideos": 52,
     "firstArchiveDate": "2025-01-24",
     "dailyStats": [
@@ -10511,7 +10875,7 @@ window.__AI_PULSE_DATA__ = {
       },
       {
         "date": "2027-01-01",
-        "count": 2
+        "count": 16
       }
     ]
   },
@@ -10525,9 +10889,9 @@ window.__AI_PULSE_DATA__ = {
       "url": "https://openai.com/news/rss.xml",
       "state": "ok",
       "count": 25,
-      "latencyMs": 131,
+      "latencyMs": 119,
       "error": null,
-      "checkedAt": "2027-01-01T01:43:55.689Z"
+      "checkedAt": "2027-01-01T10:25:23.766Z"
     },
     {
       "id": "google-ai-rss",
@@ -10538,9 +10902,9 @@ window.__AI_PULSE_DATA__ = {
       "url": "https://blog.google/technology/ai/rss/",
       "state": "ok",
       "count": 20,
-      "latencyMs": 1057,
+      "latencyMs": 930,
       "error": null,
-      "checkedAt": "2027-01-01T01:43:56.640Z"
+      "checkedAt": "2027-01-01T10:25:24.596Z"
     },
     {
       "id": "github-changelog",
@@ -10551,9 +10915,9 @@ window.__AI_PULSE_DATA__ = {
       "url": "https://github.blog/changelog/feed/",
       "state": "ok",
       "count": 4,
-      "latencyMs": 985,
+      "latencyMs": 869,
       "error": null,
-      "checkedAt": "2027-01-01T01:43:56.569Z"
+      "checkedAt": "2027-01-01T10:25:24.536Z"
     },
     {
       "id": "hf-blog-rss",
@@ -10564,9 +10928,9 @@ window.__AI_PULSE_DATA__ = {
       "url": "https://huggingface.co/blog/feed.xml",
       "state": "ok",
       "count": 25,
-      "latencyMs": 128,
+      "latencyMs": 139,
       "error": null,
-      "checkedAt": "2027-01-01T01:43:55.713Z"
+      "checkedAt": "2027-01-01T10:25:23.807Z"
     },
     {
       "id": "hn-ai-json",
@@ -10577,9 +10941,9 @@ window.__AI_PULSE_DATA__ = {
       "url": "https://hn.algolia.com/api/v1/search_by_date?query=OpenAI%20OR%20Anthropic%20OR%20Gemini%20OR%20DeepSeek%20OR%20Claude&tags=story&hitsPerPage=15",
       "state": "ok",
       "count": 6,
-      "latencyMs": 458,
+      "latencyMs": 410,
       "error": null,
-      "checkedAt": "2027-01-01T01:43:56.044Z"
+      "checkedAt": "2027-01-01T10:25:24.078Z"
     },
     {
       "id": "qbitai-rss",
@@ -10590,9 +10954,9 @@ window.__AI_PULSE_DATA__ = {
       "url": "https://www.qbitai.com/feed",
       "state": "ok",
       "count": 10,
-      "latencyMs": 1749,
+      "latencyMs": 1931,
       "error": null,
-      "checkedAt": "2027-01-01T01:43:57.336Z"
+      "checkedAt": "2027-01-01T10:25:25.600Z"
     },
     {
       "id": "yt-openai",
@@ -10603,9 +10967,9 @@ window.__AI_PULSE_DATA__ = {
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A",
       "state": "ok",
       "count": 8,
-      "latencyMs": 85,
+      "latencyMs": 79,
       "error": null,
-      "checkedAt": "2027-01-01T01:43:55.672Z"
+      "checkedAt": "2027-01-01T10:25:23.749Z"
     },
     {
       "id": "yt-google-devs",
@@ -10616,9 +10980,9 @@ window.__AI_PULSE_DATA__ = {
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_x5XG1OV2P6uZZ5FSM9Ttw",
       "state": "ok",
       "count": 8,
-      "latencyMs": 93,
+      "latencyMs": 83,
       "error": null,
-      "checkedAt": "2027-01-01T01:43:55.681Z"
+      "checkedAt": "2027-01-01T10:25:23.753Z"
     },
     {
       "id": "yt-deepmind",
@@ -10629,9 +10993,9 @@ window.__AI_PULSE_DATA__ = {
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A",
       "state": "ok",
       "count": 8,
-      "latencyMs": 579,
+      "latencyMs": 81,
       "error": null,
-      "checkedAt": "2027-01-01T01:43:56.168Z"
+      "checkedAt": "2027-01-01T10:25:23.752Z"
     },
     {
       "id": "yt-anthropic",
@@ -10642,9 +11006,9 @@ window.__AI_PULSE_DATA__ = {
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCrDwWp7EBBv4NwvScIpBDOA",
       "state": "ok",
       "count": 8,
-      "latencyMs": 81,
+      "latencyMs": 82,
       "error": null,
-      "checkedAt": "2027-01-01T01:43:55.671Z"
+      "checkedAt": "2027-01-01T10:25:23.754Z"
     },
     {
       "id": "deepmind-blog",
@@ -10655,9 +11019,9 @@ window.__AI_PULSE_DATA__ = {
       "url": "https://deepmind.google/blog/rss.xml",
       "state": "ok",
       "count": 25,
-      "latencyMs": 115,
+      "latencyMs": 161,
       "error": null,
-      "checkedAt": "2027-01-01T01:43:55.706Z"
+      "checkedAt": "2027-01-01T10:25:23.834Z"
     },
     {
       "id": "techcrunch-ai",
@@ -10668,9 +11032,9 @@ window.__AI_PULSE_DATA__ = {
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "state": "ok",
       "count": 20,
-      "latencyMs": 88,
+      "latencyMs": 147,
       "error": null,
-      "checkedAt": "2027-01-01T01:43:55.679Z"
+      "checkedAt": "2027-01-01T10:25:23.821Z"
     },
     {
       "id": "verge-ai",
@@ -10681,9 +11045,9 @@ window.__AI_PULSE_DATA__ = {
       "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
       "state": "ok",
       "count": 10,
-      "latencyMs": 86,
+      "latencyMs": 140,
       "error": null,
-      "checkedAt": "2027-01-01T01:43:55.678Z"
+      "checkedAt": "2027-01-01T10:25:23.814Z"
     },
     {
       "id": "simon-willison",
@@ -10694,9 +11058,9 @@ window.__AI_PULSE_DATA__ = {
       "url": "https://simonwillison.net/atom/everything/",
       "state": "ok",
       "count": 10,
-      "latencyMs": 105,
+      "latencyMs": 164,
       "error": null,
-      "checkedAt": "2027-01-01T01:43:55.697Z"
+      "checkedAt": "2027-01-01T10:25:23.839Z"
     },
     {
       "id": "mit-tr-ai",
@@ -10707,9 +11071,9 @@ window.__AI_PULSE_DATA__ = {
       "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
       "state": "ok",
       "count": 10,
-      "latencyMs": 127,
+      "latencyMs": 166,
       "error": null,
-      "checkedAt": "2027-01-01T01:43:55.720Z"
+      "checkedAt": "2027-01-01T10:25:23.841Z"
     },
     {
       "id": "nvidia-blog",
@@ -10720,9 +11084,9 @@ window.__AI_PULSE_DATA__ = {
       "url": "https://blogs.nvidia.com/feed/",
       "state": "ok",
       "count": 18,
-      "latencyMs": 175,
+      "latencyMs": 174,
       "error": null,
-      "checkedAt": "2027-01-01T01:43:55.769Z"
+      "checkedAt": "2027-01-01T10:25:23.851Z"
     },
     {
       "id": "ithome-ai",
@@ -10732,10 +11096,10 @@ window.__AI_PULSE_DATA__ = {
       "homepage": "https://www.ithome.com/",
       "url": "https://www.ithome.com/rss/",
       "state": "ok",
-      "count": 9,
-      "latencyMs": 1055,
+      "count": 8,
+      "latencyMs": 705,
       "error": null,
-      "checkedAt": "2027-01-01T01:43:56.649Z"
+      "checkedAt": "2027-01-01T10:25:24.382Z"
     },
     {
       "id": "solidot-ai",
@@ -10746,9 +11110,9 @@ window.__AI_PULSE_DATA__ = {
       "url": "https://www.solidot.org/index.rss",
       "state": "ok",
       "count": 7,
-      "latencyMs": 2216,
+      "latencyMs": 1828,
       "error": null,
-      "checkedAt": "2027-01-01T01:43:57.811Z"
+      "checkedAt": "2027-01-01T10:25:25.505Z"
     },
     {
       "id": "sspai-ai",
@@ -10758,10 +11122,10 @@ window.__AI_PULSE_DATA__ = {
       "homepage": "https://sspai.com/",
       "url": "https://sspai.com/feed",
       "state": "ok",
-      "count": 3,
-      "latencyMs": 1714,
+      "count": 2,
+      "latencyMs": 1590,
       "error": null,
-      "checkedAt": "2027-01-01T01:43:57.309Z"
+      "checkedAt": "2027-01-01T10:25:25.268Z"
     },
     {
       "id": "yt-huggingface",
@@ -10772,9 +11136,9 @@ window.__AI_PULSE_DATA__ = {
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHlNU7kIZhRgSbhHvFoy72w",
       "state": "ok",
       "count": 8,
-      "latencyMs": 969,
+      "latencyMs": 852,
       "error": null,
-      "checkedAt": "2027-01-01T01:43:56.564Z"
+      "checkedAt": "2027-01-01T10:25:24.530Z"
     },
     {
       "id": "yt-nvidia",
@@ -10785,9 +11149,9 @@ window.__AI_PULSE_DATA__ = {
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHuiy8bXnmK5nisYHUd1J5g",
       "state": "ok",
       "count": 8,
-      "latencyMs": 967,
+      "latencyMs": 856,
       "error": null,
-      "checkedAt": "2027-01-01T01:43:56.563Z"
+      "checkedAt": "2027-01-01T10:25:24.534Z"
     }
   ]
 };
