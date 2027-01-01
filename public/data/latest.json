@@ -1131,8 +1131,242 @@
       "homepage": "https://www.youtube.com/@NVIDIA"
     }
   ],
-  "liveUpdatedAt": "2026-12-31T19:10:26.859Z",
+  "liveUpdatedAt": "2027-01-01T01:43:55.552Z",
   "liveItems": [
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "惨烈！英伟达 2026 股价大跌近 28%、市值蒸发 43.75%，三个月跌去近半个自己",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "NVIDIA",
+      "region": "global",
+      "category": "model",
+      "date": "2027-01-01",
+      "summary": "IT之家 1 月 1 日消息，截至 2026 年最后一个交易日， 英伟达公司 2026 年股价下跌 27.69%，市值蒸发 2.52 万亿美元 （IT之家注：现汇率约合 16.82 万亿元人民币） ，创 2022 年以来最差年度表现。 IT之家发稿前查询英伟达股价，当地时间 2026 年 12 月 31 日美股收盘（北京时间 2027 年 1 月 1 日…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：海外 · NVIDIA",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "NVIDIA"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/050/686.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "emerald",
+      "firstSeenAt": "2027-01-01T01:43:55.552Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "SpaceXSI 开年炸场！Grok 5 模型测试版上线：首次回复快 60%，还复刻了曼哈顿",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "xAI",
+      "region": "global",
+      "category": "model",
+      "date": "2027-01-01",
+      "summary": "IT之家 1 月 1 日消息，北京时间今天（1 日）凌晨，SpaceXSI 正式推出 Grok 5 测试版，首批面向 Ultra 订阅用户和受邀测试者 开放。根据介绍，换用新模型后，Grok Bot 首次回复用户消息的速度提升约 60%。 订阅了 Ultra 的用户可直接体验新模型，其他用户则需前往 Grok 测试版页面，点击“申请测试（Request …",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：海外 · xAI",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "xAI"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/050/682.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2027-01-01T01:43:55.552Z"
+    },
+    {
+      "id": "live-techcrunch-ai-aHR0cHM6Ly90ZW",
+      "title": "AI is coming up with math that even experts find strange",
+      "subtitle": "TechCrunch AI 实时快讯",
+      "company": "海外媒体",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-31",
+      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "bullets": [
+        "信源：TechCrunch AI（实时抓取）",
+        "归类：海外 · 海外媒体",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "TechCrunch AI",
+        "海外媒体"
+      ],
+      "sourceName": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2027-01-01T01:43:55.552Z"
+    },
+    {
+      "id": "live-simon-willison-aHR0cHM6Ly9zaW",
+      "title": "Grok 5 and River-1-Base",
+      "subtitle": "Simon Willison 实时快讯",
+      "company": "xAI",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-31",
+      "summary": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier …",
+      "bullets": [
+        "信源：Simon Willison（实时抓取）",
+        "归类：海外 · xAI",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "Simon Willison",
+        "xAI"
+      ],
+      "sourceName": "Simon Willison",
+      "sourceUrl": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "slate",
+      "firstSeenAt": "2027-01-01T01:43:55.552Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "微软高管承认 Excel AI 上线初期“不出色”，第三方测试算错高达 22.7 万美元",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "Microsoft",
+      "region": "global",
+      "category": "agent",
+      "date": "2026-12-31",
+      "summary": "IT之家 1 月 1 日消息，在与播客主持人 Aakash Gupta 的对话中， 微软 Office 负责人苏米特 · 乔汉（Sumit Chauhan）坦言，Excel 中的 Copilot 在刚推出时，产品表现“并不出色”。 在此之前，这款 AI 功能已以每人每月 30 美元 （IT之家注：现汇率约合 200.3 元人民币） 的价格面向企业用户销售…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：海外 · Microsoft",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "Microsoft"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/050/681.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "blue",
+      "firstSeenAt": "2027-01-01T01:43:55.552Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "IT早报 0101：腾讯客服回应微信聊天云存储 iOS 正测试同步 iCloud ；多手机厂商集体降价；原“死了么”App 获近千万融资 ...",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "quota",
+      "date": "2026-12-31",
+      "summary": "“IT早报”时间，大家好，现在是 2027 年 1 月 1 日星期五，今天的重要科技资讯有： 1. 腾讯客服：微信暂无聊天记录付费云存储功能，iOS 版正小范围测试同步到本人 iCloud IT之家就有关该功能询问腾讯客服并得到回应称，目前没有微信官方的聊天记录云备份功能，微信服务器也不会保存你的聊天记录。iOS 版 WeChat 正在小范围测试同步到个…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "国内快讯"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/050/679.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2027-01-01T01:43:55.552Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "法国国家安全证件局官网遭黑客入侵，护照、驾照办理等服务全面暂停",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "safety",
+      "date": "2026-12-31",
+      "summary": "IT之家 1 月 1 日消息，据彭博社报道，当地时间 2026 年 12 月 31 日，负责管理护照、驾驶证等证件办理系统的法国国家安全证件局（France Titres – ANTS）官网遭到黑客入侵，法国内政部随即 暂停该网站的全部服务 。这也是近期法国遭遇的又一起借助 AI 发动的网络攻击。 法国内政部在声明中透露，此次入侵 可能导致个人数据泄露 …",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "国内快讯"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/050/677.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2027-01-01T01:43:55.552Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "AI 训练条款成导火索：微软与声优谈崩，《神鬼寓言》游戏痛失多语种配音",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "Microsoft",
+      "region": "global",
+      "category": "model",
+      "date": "2026-12-31",
+      "summary": "IT之家 1 月 1 日消息，科技媒体 Notebookcheck 昨日（2026 年 12 月 31 日）发布博文，报道称由于配音演员（声优）和微软在 AI 训练条款上存在分歧， 《神鬼寓言》（Fable）游戏上线后不会提供法语、卡斯蒂利亚西班牙语和意大利语配音。 IT之家查询公开资料，《神鬼寓言》（Fable）是 Playground Games 开…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：海外 · Microsoft",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "Microsoft"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/050/675.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "blue",
+      "firstSeenAt": "2027-01-01T01:43:55.552Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "44/48/64 CU 三箭齐发：AMD RDNA 5 样卡被曝披“马甲”测试，故意锁死 1GHz 隐藏实力",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "model",
+      "date": "2026-12-31",
+      "summary": "IT之家 1 月 1 日消息，科技媒体 Wccftech 昨日（2026 年 12 月 31 日）发布博文， 报道称 AMD 正在秘密研发代号为 AlphaTrion2（简称 AT2）的新一代 GPU。 为避免外界提前窥探进度，部分早期工程样品似乎被伪装成现款 Radeon RX 9070 以及 ATLite 系列产品。 “工程样品”是芯片正式量产前用于…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "国内快讯"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/050/673.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2027-01-01T01:43:55.552Z"
+    },
     {
       "id": "live-qbitai-rss-aHR0cHM6Ly93d3",
       "title": "这年头具身大模型的就业面，属实有点广了啊…",
@@ -10165,6 +10399,17 @@
       "company": "国内快讯",
       "region": "china",
       "date": "2026-12-31",
+      "title": "IT早报 0101：腾讯客服回应微信聊天云存储 iOS 正测试同步 iCloud ；多手机厂商集体降价；原“死了么”App 获近千万融资 ...",
+      "summary": "“IT早报”时间，大家好，现在是 2027 年 1 月 1 日星期五，今天的重要科技资讯有： 1. 腾讯客服：微信暂无聊天记录付费云存储功能，iOS 版正小范围测试同步到本人 iCloud IT之家就有关该功能询问腾讯客服并得到回应称，目前没有微信官方的聊天记录云备份功能，微信服务器也不会保存你的聊天记录。iOS 版 WeChat 正在小范围测试同步到个…",
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/050/679.htm"
+    },
+    {
+      "id": "auto-live-ithome-ai-aHR0cHM6Ly93d3",
+      "newsId": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "company": "国内快讯",
+      "region": "china",
+      "date": "2026-12-31",
       "title": "最高降 600 元，消息称 OPPO 明年 1 月 1 日对部分机型降价",
       "summary": "IT之家 12 月 31 日消息，据证券时报从 OPPO 方面获悉，2027 年 1 月 1 日起，OPPO 将推出新年购机优惠活动，覆盖 Find X10 系列、Reno17 系列等部分机型， 最高降价 600 元 。 据IT之家此前报道， OPPO Find X10 系列于 2026 年 9 月 22 日发布、9 月 24 日开售，包含 Find X…",
       "sourceName": "IT之家 · AI",
@@ -10205,17 +10450,13 @@
     }
   ],
   "growth": {
-    "runCount": 9,
-    "addedLastRun": 18,
-    "addedLast24h": 58,
-    "totalArchivedItems": 309,
+    "runCount": 10,
+    "addedLastRun": 9,
+    "addedLast24h": 38,
+    "totalArchivedItems": 318,
     "totalArchivedVideos": 52,
     "firstArchiveDate": "2025-01-24",
     "dailyStats": [
-      {
-        "date": "2026-12-18",
-        "count": 9
-      },
       {
         "date": "2026-12-19",
         "count": 1
@@ -10266,7 +10507,11 @@
       },
       {
         "date": "2026-12-31",
-        "count": 31
+        "count": 38
+      },
+      {
+        "date": "2027-01-01",
+        "count": 2
       }
     ]
   },
@@ -10280,9 +10525,9 @@
       "url": "https://openai.com/news/rss.xml",
       "state": "ok",
       "count": 25,
-      "latencyMs": 187,
+      "latencyMs": 131,
       "error": null,
-      "checkedAt": "2026-12-31T19:10:27.053Z"
+      "checkedAt": "2027-01-01T01:43:55.689Z"
     },
     {
       "id": "google-ai-rss",
@@ -10293,9 +10538,9 @@
       "url": "https://blog.google/technology/ai/rss/",
       "state": "ok",
       "count": 20,
-      "latencyMs": 1112,
+      "latencyMs": 1057,
       "error": null,
-      "checkedAt": "2026-12-31T19:10:28.000Z"
+      "checkedAt": "2027-01-01T01:43:56.640Z"
     },
     {
       "id": "github-changelog",
@@ -10306,9 +10551,9 @@
       "url": "https://github.blog/changelog/feed/",
       "state": "ok",
       "count": 4,
-      "latencyMs": 1092,
+      "latencyMs": 985,
       "error": null,
-      "checkedAt": "2026-12-31T19:10:27.982Z"
+      "checkedAt": "2027-01-01T01:43:56.569Z"
     },
     {
       "id": "hf-blog-rss",
@@ -10319,9 +10564,9 @@
       "url": "https://huggingface.co/blog/feed.xml",
       "state": "ok",
       "count": 25,
-      "latencyMs": 196,
+      "latencyMs": 128,
       "error": null,
-      "checkedAt": "2026-12-31T19:10:27.087Z"
+      "checkedAt": "2027-01-01T01:43:55.713Z"
     },
     {
       "id": "hn-ai-json",
@@ -10332,9 +10577,9 @@
       "url": "https://hn.algolia.com/api/v1/search_by_date?query=OpenAI%20OR%20Anthropic%20OR%20Gemini%20OR%20DeepSeek%20OR%20Claude&tags=story&hitsPerPage=15",
       "state": "ok",
       "count": 6,
-      "latencyMs": 2209,
+      "latencyMs": 458,
       "error": null,
-      "checkedAt": "2026-12-31T19:10:29.101Z"
+      "checkedAt": "2027-01-01T01:43:56.044Z"
     },
     {
       "id": "qbitai-rss",
@@ -10345,9 +10590,9 @@
       "url": "https://www.qbitai.com/feed",
       "state": "ok",
       "count": 10,
-      "latencyMs": 1927,
+      "latencyMs": 1749,
       "error": null,
-      "checkedAt": "2026-12-31T19:10:28.821Z"
+      "checkedAt": "2027-01-01T01:43:57.336Z"
     },
     {
       "id": "yt-openai",
@@ -10358,9 +10603,9 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A",
       "state": "ok",
       "count": 8,
-      "latencyMs": 327,
+      "latencyMs": 85,
       "error": null,
-      "checkedAt": "2026-12-31T19:10:27.222Z"
+      "checkedAt": "2027-01-01T01:43:55.672Z"
     },
     {
       "id": "yt-google-devs",
@@ -10371,9 +10616,9 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_x5XG1OV2P6uZZ5FSM9Ttw",
       "state": "ok",
       "count": 8,
-      "latencyMs": 305,
+      "latencyMs": 93,
       "error": null,
-      "checkedAt": "2026-12-31T19:10:27.201Z"
+      "checkedAt": "2027-01-01T01:43:55.681Z"
     },
     {
       "id": "yt-deepmind",
@@ -10384,9 +10629,9 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A",
       "state": "ok",
       "count": 8,
-      "latencyMs": 275,
+      "latencyMs": 579,
       "error": null,
-      "checkedAt": "2026-12-31T19:10:27.172Z"
+      "checkedAt": "2027-01-01T01:43:56.168Z"
     },
     {
       "id": "yt-anthropic",
@@ -10397,9 +10642,9 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCrDwWp7EBBv4NwvScIpBDOA",
       "state": "ok",
       "count": 8,
-      "latencyMs": 216,
+      "latencyMs": 81,
       "error": null,
-      "checkedAt": "2026-12-31T19:10:27.114Z"
+      "checkedAt": "2027-01-01T01:43:55.671Z"
     },
     {
       "id": "deepmind-blog",
@@ -10410,9 +10655,9 @@
       "url": "https://deepmind.google/blog/rss.xml",
       "state": "ok",
       "count": 25,
-      "latencyMs": 296,
+      "latencyMs": 115,
       "error": null,
-      "checkedAt": "2026-12-31T19:10:27.195Z"
+      "checkedAt": "2027-01-01T01:43:55.706Z"
     },
     {
       "id": "techcrunch-ai",
@@ -10423,9 +10668,9 @@
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "state": "ok",
       "count": 20,
-      "latencyMs": 298,
+      "latencyMs": 88,
       "error": null,
-      "checkedAt": "2026-12-31T19:10:27.198Z"
+      "checkedAt": "2027-01-01T01:43:55.679Z"
     },
     {
       "id": "verge-ai",
@@ -10436,9 +10681,9 @@
       "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
       "state": "ok",
       "count": 10,
-      "latencyMs": 315,
+      "latencyMs": 86,
       "error": null,
-      "checkedAt": "2026-12-31T19:10:27.216Z"
+      "checkedAt": "2027-01-01T01:43:55.678Z"
     },
     {
       "id": "simon-willison",
@@ -10449,9 +10694,9 @@
       "url": "https://simonwillison.net/atom/everything/",
       "state": "ok",
       "count": 10,
-      "latencyMs": 388,
+      "latencyMs": 105,
       "error": null,
-      "checkedAt": "2026-12-31T19:10:27.289Z"
+      "checkedAt": "2027-01-01T01:43:55.697Z"
     },
     {
       "id": "mit-tr-ai",
@@ -10462,9 +10707,9 @@
       "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
       "state": "ok",
       "count": 10,
-      "latencyMs": 399,
+      "latencyMs": 127,
       "error": null,
-      "checkedAt": "2026-12-31T19:10:27.301Z"
+      "checkedAt": "2027-01-01T01:43:55.720Z"
     },
     {
       "id": "nvidia-blog",
@@ -10475,9 +10720,9 @@
       "url": "https://blogs.nvidia.com/feed/",
       "state": "ok",
       "count": 18,
-      "latencyMs": 470,
+      "latencyMs": 175,
       "error": null,
-      "checkedAt": "2026-12-31T19:10:27.374Z"
+      "checkedAt": "2027-01-01T01:43:55.769Z"
     },
     {
       "id": "ithome-ai",
@@ -10487,10 +10732,10 @@
       "homepage": "https://www.ithome.com/",
       "url": "https://www.ithome.com/rss/",
       "state": "ok",
-      "count": 6,
-      "latencyMs": 775,
+      "count": 9,
+      "latencyMs": 1055,
       "error": null,
-      "checkedAt": "2026-12-31T19:10:27.679Z"
+      "checkedAt": "2027-01-01T01:43:56.649Z"
     },
     {
       "id": "solidot-ai",
@@ -10501,9 +10746,9 @@
       "url": "https://www.solidot.org/index.rss",
       "state": "ok",
       "count": 7,
-      "latencyMs": 1915,
+      "latencyMs": 2216,
       "error": null,
-      "checkedAt": "2026-12-31T19:10:28.820Z"
+      "checkedAt": "2027-01-01T01:43:57.811Z"
     },
     {
       "id": "sspai-ai",
@@ -10514,9 +10759,9 @@
       "url": "https://sspai.com/feed",
       "state": "ok",
       "count": 3,
-      "latencyMs": 2116,
+      "latencyMs": 1714,
       "error": null,
-      "checkedAt": "2026-12-31T19:10:29.021Z"
+      "checkedAt": "2027-01-01T01:43:57.309Z"
     },
     {
       "id": "yt-huggingface",
@@ -10527,9 +10772,9 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHlNU7kIZhRgSbhHvFoy72w",
       "state": "ok",
       "count": 8,
-      "latencyMs": 1165,
+      "latencyMs": 969,
       "error": null,
-      "checkedAt": "2026-12-31T19:10:28.071Z"
+      "checkedAt": "2027-01-01T01:43:56.564Z"
     },
     {
       "id": "yt-nvidia",
@@ -10540,9 +10785,9 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHuiy8bXnmK5nisYHUd1J5g",
       "state": "ok",
       "count": 8,
-      "latencyMs": 1109,
+      "latencyMs": 967,
       "error": null,
-      "checkedAt": "2026-12-31T19:10:28.016Z"
+      "checkedAt": "2027-01-01T01:43:56.563Z"
     }
   ]
 }
