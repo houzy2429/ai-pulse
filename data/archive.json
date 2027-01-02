@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2027-01-02T01:44:46.298Z",
+  "updatedAt": "2027-01-02T09:42:58.258Z",
   "growth": {
-    "runCount": 13,
+    "runCount": 14,
     "addedLastRun": 11,
-    "addedLast24h": 38,
-    "totalArchivedItems": 356,
+    "addedLast24h": 49,
+    "totalArchivedItems": 367,
     "totalArchivedVideos": 52,
     "firstArchiveDate": "2025-01-24",
     "dailyStats": [
@@ -58,11 +58,11 @@
       },
       {
         "date": "2027-01-01",
-        "count": 33
+        "count": 34
       },
       {
         "date": "2027-01-02",
-        "count": 7
+        "count": 17
       }
     ]
   },
@@ -144,9 +144,9 @@
       "url": "https://openai.com/news/rss.xml",
       "state": "ok",
       "count": 25,
-      "latencyMs": 189,
+      "latencyMs": 153,
       "error": null,
-      "checkedAt": "2027-01-02T01:44:46.493Z"
+      "checkedAt": "2027-01-02T09:42:58.418Z"
     },
     {
       "id": "google-ai-rss",
@@ -157,9 +157,9 @@
       "url": "https://blog.google/technology/ai/rss/",
       "state": "ok",
       "count": 20,
-      "latencyMs": 1263,
+      "latencyMs": 800,
       "error": null,
-      "checkedAt": "2027-01-02T01:44:47.580Z"
+      "checkedAt": "2027-01-02T09:42:59.085Z"
     },
     {
       "id": "github-changelog",
@@ -170,9 +170,9 @@
       "url": "https://github.blog/changelog/feed/",
       "state": "ok",
       "count": 4,
-      "latencyMs": 1266,
+      "latencyMs": 746,
       "error": null,
-      "checkedAt": "2027-01-02T01:44:47.584Z"
+      "checkedAt": "2027-01-02T09:42:59.032Z"
     },
     {
       "id": "hf-blog-rss",
@@ -183,9 +183,9 @@
       "url": "https://huggingface.co/blog/feed.xml",
       "state": "ok",
       "count": 25,
-      "latencyMs": 224,
+      "latencyMs": 86,
       "error": null,
-      "checkedAt": "2027-01-02T01:44:46.543Z"
+      "checkedAt": "2027-01-02T09:42:58.373Z"
     },
     {
       "id": "hn-ai-json",
@@ -196,9 +196,9 @@
       "url": "https://hn.algolia.com/api/v1/search_by_date?query=OpenAI%20OR%20Anthropic%20OR%20Gemini%20OR%20DeepSeek%20OR%20Claude&tags=story&hitsPerPage=15",
       "state": "ok",
       "count": 6,
-      "latencyMs": 568,
+      "latencyMs": 348,
       "error": null,
-      "checkedAt": "2027-01-02T01:44:46.887Z"
+      "checkedAt": "2027-01-02T09:42:58.636Z"
     },
     {
       "id": "qbitai-rss",
@@ -209,9 +209,9 @@
       "url": "https://www.qbitai.com/feed",
       "state": "ok",
       "count": 10,
-      "latencyMs": 2061,
+      "latencyMs": 2147,
       "error": null,
-      "checkedAt": "2027-01-02T01:44:48.381Z"
+      "checkedAt": "2027-01-02T09:43:00.437Z"
     },
     {
       "id": "yt-openai",
@@ -222,9 +222,9 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A",
       "state": "ok",
       "count": 8,
-      "latencyMs": 245,
+      "latencyMs": 107,
       "error": null,
-      "checkedAt": "2027-01-02T01:44:46.566Z"
+      "checkedAt": "2027-01-02T09:42:58.397Z"
     },
     {
       "id": "yt-google-devs",
@@ -235,9 +235,9 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_x5XG1OV2P6uZZ5FSM9Ttw",
       "state": "ok",
       "count": 8,
-      "latencyMs": 431,
+      "latencyMs": 218,
       "error": null,
-      "checkedAt": "2027-01-02T01:44:46.753Z"
+      "checkedAt": "2027-01-02T09:42:58.509Z"
     },
     {
       "id": "yt-deepmind",
@@ -248,9 +248,9 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A",
       "state": "ok",
       "count": 8,
-      "latencyMs": 248,
+      "latencyMs": 108,
       "error": null,
-      "checkedAt": "2027-01-02T01:44:46.570Z"
+      "checkedAt": "2027-01-02T09:42:58.400Z"
     },
     {
       "id": "yt-anthropic",
@@ -261,9 +261,9 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCrDwWp7EBBv4NwvScIpBDOA",
       "state": "ok",
       "count": 8,
-      "latencyMs": 251,
+      "latencyMs": 144,
       "error": null,
-      "checkedAt": "2027-01-02T01:44:46.575Z"
+      "checkedAt": "2027-01-02T09:42:58.438Z"
     },
     {
       "id": "deepmind-blog",
@@ -274,9 +274,9 @@
       "url": "https://deepmind.google/blog/rss.xml",
       "state": "ok",
       "count": 25,
-      "latencyMs": 394,
+      "latencyMs": 160,
       "error": null,
-      "checkedAt": "2027-01-02T01:44:46.718Z"
+      "checkedAt": "2027-01-02T09:42:58.455Z"
     },
     {
       "id": "techcrunch-ai",
@@ -287,9 +287,9 @@
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "state": "ok",
       "count": 20,
-      "latencyMs": 411,
+      "latencyMs": 170,
       "error": null,
-      "checkedAt": "2027-01-02T01:44:46.736Z"
+      "checkedAt": "2027-01-02T09:42:58.466Z"
     },
     {
       "id": "verge-ai",
@@ -300,9 +300,9 @@
       "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
       "state": "ok",
       "count": 10,
-      "latencyMs": 500,
+      "latencyMs": 173,
       "error": null,
-      "checkedAt": "2027-01-02T01:44:46.825Z"
+      "checkedAt": "2027-01-02T09:42:58.469Z"
     },
     {
       "id": "simon-willison",
@@ -313,9 +313,9 @@
       "url": "https://simonwillison.net/atom/everything/",
       "state": "ok",
       "count": 11,
-      "latencyMs": 553,
+      "latencyMs": 241,
       "error": null,
-      "checkedAt": "2027-01-02T01:44:46.879Z"
+      "checkedAt": "2027-01-02T09:42:58.538Z"
     },
     {
       "id": "mit-tr-ai",
@@ -326,9 +326,9 @@
       "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
       "state": "ok",
       "count": 10,
-      "latencyMs": 567,
+      "latencyMs": 253,
       "error": null,
-      "checkedAt": "2027-01-02T01:44:46.895Z"
+      "checkedAt": "2027-01-02T09:42:58.552Z"
     },
     {
       "id": "nvidia-blog",
@@ -339,9 +339,9 @@
       "url": "https://blogs.nvidia.com/feed/",
       "state": "ok",
       "count": 18,
-      "latencyMs": 632,
+      "latencyMs": 403,
       "error": null,
-      "checkedAt": "2027-01-02T01:44:46.961Z"
+      "checkedAt": "2027-01-02T09:42:58.702Z"
     },
     {
       "id": "ithome-ai",
@@ -352,9 +352,9 @@
       "url": "https://www.ithome.com/rss/",
       "state": "ok",
       "count": 10,
-      "latencyMs": 1208,
+      "latencyMs": 852,
       "error": null,
-      "checkedAt": "2027-01-02T01:44:47.537Z"
+      "checkedAt": "2027-01-02T09:42:59.152Z"
     },
     {
       "id": "solidot-ai",
@@ -365,9 +365,9 @@
       "url": "https://www.solidot.org/index.rss",
       "state": "ok",
       "count": 9,
-      "latencyMs": 2247,
+      "latencyMs": 2047,
       "error": null,
-      "checkedAt": "2027-01-02T01:44:48.576Z"
+      "checkedAt": "2027-01-02T09:43:00.347Z"
     },
     {
       "id": "sspai-ai",
@@ -377,10 +377,10 @@
       "homepage": "https://sspai.com/",
       "url": "https://sspai.com/feed",
       "state": "ok",
-      "count": 2,
-      "latencyMs": 2149,
+      "count": 1,
+      "latencyMs": 2080,
       "error": null,
-      "checkedAt": "2027-01-02T01:44:48.479Z"
+      "checkedAt": "2027-01-02T09:43:00.381Z"
     },
     {
       "id": "yt-huggingface",
@@ -391,9 +391,9 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHlNU7kIZhRgSbhHvFoy72w",
       "state": "ok",
       "count": 8,
-      "latencyMs": 1257,
+      "latencyMs": 726,
       "error": null,
-      "checkedAt": "2027-01-02T01:44:47.587Z"
+      "checkedAt": "2027-01-02T09:42:59.027Z"
     },
     {
       "id": "yt-nvidia",
@@ -404,12 +404,272 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHuiy8bXnmK5nisYHUd1J5g",
       "state": "ok",
       "count": 8,
-      "latencyMs": 1205,
+      "latencyMs": 782,
       "error": null,
-      "checkedAt": "2027-01-02T01:44:47.535Z"
+      "checkedAt": "2027-01-02T09:42:59.084Z"
     }
   ],
   "items": [
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "Anthropic 在美三州试点注册年龄核验，未满 18 岁无法使用 Claude",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "Anthropic",
+      "region": "global",
+      "category": "model",
+      "date": "2027-01-02",
+      "summary": "IT之家 1 月 2 日消息，Anthropic 今日更新了 Claude 帮助中心的《Age assurance on Claude》文档：为应对美国加利福尼亚州、科罗拉多州和纽约州的新监管要求，自 2027 年 1 月 1 日起，这三个州的部分用户在注册新账号后、发出第一条消息前， 可能需要先通过年龄核验 。 需要说明的是，18 岁以上才能使用 Cl…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：海外 · Anthropic",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "Anthropic"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/050/973.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "terracotta",
+      "firstSeenAt": "2027-01-02T09:42:58.258Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "领取你的「IT之家 2026 年度报告」",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "model",
+      "date": "2027-01-02",
+      "summary": "2026 年过去了，IT之家感谢这一年有你的陪伴。 这一年，你读过多少篇文章，写下多少条评论，哪个话题你追了一整年，观点收获了多少赞同 —— 这些问题的答案，都在你的「 IT之家 2026 年度报告 」里（ 点此领取 ）。 2026 年，IT之家和你都在拥抱 AI，水评座、搜索雷达…… 好玩的新功能一直在等你发现。打开年度报告，首次点亮你的 AI 探索印…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "国内快讯"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/050/960.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2027-01-02T09:42:58.258Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "游戏 UI 数据库遭抓取后 AI 重绘：原作者称 6 年心血被拿走，连站名都没改",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "model",
+      "date": "2027-01-02",
+      "summary": "IT之家 1 月 2 日消息，据 PC Gamer 网站 2026 年 12 月 31 日报道，游戏 UI 数据库 Game UI Database 2.0 的创建者 Edd Coates 指控，有人抓取其站点数月， 用 AI 改动截图后 ，以同名上线了另一个数据库“OpenGame Game UI Database”。 Coates 称自己是在 12 …",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "国内快讯"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/050/969.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2027-01-02T09:42:58.258Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "Grok 5 首批 3D 编程盲测成绩力压Opus 5.6、GPT-6.3 登顶：马斯克宣布扩大 10 倍内测规模，Epic CEO 称其比谷歌 Gemini 4 Neon 更可靠",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "OpenAI",
+      "region": "global",
+      "category": "model",
+      "date": "2027-01-02",
+      "summary": "IT之家 1 月 2 日消息，马斯克于当地时间 1 月 1 日宣布，Grok 5 Beta 的测试规模正从 1000 人扩大至 1 万人，团队每天都会多次修复 Bug，本周晚些时候还将为大家带来更好的游戏画面和音效。 与此同时，首批开发者及测试用户的体验反馈也陆续出炉。Epic Games 创始人兼 CEO 蒂姆 · 斯威尼（Tim Sweeney）今日…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：海外 · OpenAI",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "OpenAI"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/050/968.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "emerald",
+      "firstSeenAt": "2027-01-02T09:42:58.258Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "美国俄亥俄州立大学大力加码 AI，校长坦言学生是时代的“小白鼠”",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "model",
+      "date": "2027-01-02",
+      "summary": "IT之家 1 月 2 日消息，当地时间 2025 年 12 月 28 日，据《华尔街日报》报道，为了不被时代淘汰，俄亥俄州立大学校长拉维 · 贝拉姆孔达决定加码推广 AI。 尽管承认把 AI 引入大学课堂存在诸多隐患，贝拉姆孔达仍认为高校应该主动拥抱 AI。“学生们确实成了小白鼠， 可把他们当小白鼠的不是我，而是这个时代 。我们不能等上四年，盼着一切尘埃…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "国内快讯"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/050/962.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2027-01-02T09:42:58.258Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "OpenAI 被曝单季亏损 135 亿美元，有投资人私下讨论换掉 CEO 奥尔特曼",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "OpenAI",
+      "region": "global",
+      "category": "model",
+      "date": "2027-01-02",
+      "summary": "IT之家 1 月 2 日消息，据《金融时报》当地时间 2026 年 12 月 28 日报道，OpenAI 正在冲刺 2027 年上半年的 IPO 计划，但部分投资人已私下讨论更换首席执行官萨姆 · 奥尔特曼（Sam Altman）的可能性，联合创始人兼总裁格雷格 · 布罗克曼（Greg Brockman）被视为最有可能的接班人。 一位风险投资人向《金融时…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：海外 · OpenAI",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "OpenAI"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/050/961.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "emerald",
+      "firstSeenAt": "2027-01-02T09:42:58.258Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "英伟达 RTX 2070 Super 显卡成功开核，CUDA 核心数追平 RTX 2080 Super",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "NVIDIA",
+      "region": "global",
+      "category": "model",
+      "date": "2027-01-02",
+      "summary": "IT之家 1 月 2 日消息，近期，一款免费工具 nv-uefi-unlocker 横空出世，可以帮助用户 解锁 GPU 中被屏蔽的核心 。继成功“开核”英伟达 RTX 40 系列和 GTX 1650 显卡之后，有玩家利用该工具再下一城，证明 RTX 2070 Super 仍有不小的性能潜力可挖。 2026 年 12 月 31 日，GitHub 用户 j…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：海外 · NVIDIA",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "NVIDIA"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/050/954.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "emerald",
+      "firstSeenAt": "2027-01-02T09:42:58.258Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "AI 录音设备厂商 Plaud 确认数据泄露，部分用户转写与摘要被访问",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "quota",
+      "date": "2027-01-02",
+      "summary": "IT之家 1 月 2 日消息，AI 录音设备厂商 Plaud 于 2026 年 12 月 31 日在该公司的安全公告页上确认， 部分用户的录音、转写文字和 AI 摘要被未授权方访问 ，受影响人数尚未公布。 据官方公告，Plaud 于 2026 年 12 月 15 日发现其 AWS 云存储的“有限部分”存在疑似未授权活动；随后，公司启动调查、切断访问、通报…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "国内快讯"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/050/952.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2027-01-02T09:42:58.258Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "直面 AI 网络攻防战：FydeOS 将浏览器与系统更新解耦，用户可快速部署安全补丁",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "safety",
+      "date": "2027-01-02",
+      "summary": "IT之家 1 月 2 日消息，FydeOS 于 2026 年（去年）12 月 28 日在官网发文，宣布在 v23.2 版本中重点调整了浏览器与操作系统之间的架构关系，实现浏览器和 fyDroid Android 子系统独立于操作系统升级。 用户无需等待新版本操作系统发布，即可单独获取浏览器功能更新 。 在 AI 技术快速发展当下，如今大量黑客 利用恶意网…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "国内快讯"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/050/949.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2027-01-02T09:42:58.258Z"
+    },
+    {
+      "id": "live-ithome-ai-aHR0cHM6Ly93d3",
+      "title": "马斯克、杨立昆罕见达成共识：没有任何 AI 大模型能实时控制机器人",
+      "subtitle": "IT之家 · AI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "model",
+      "date": "2027-01-02",
+      "summary": "IT之家 1 月 2 日消息，特斯拉 CEO 埃隆 · 马斯克与图灵奖得主杨立昆，常常会打起“嘴仗”。不过，时间来到美国当地时间 1 日（北京时间 1 月 2 日凌晨），两人在 X 平台讨论人形机器人 Optimus 的技术架构时达成共识： 没有任何 AI 大模型能实时控制机器人 。 马斯克写道：“没有哪个大模型能把运行功耗和延迟压得足够低，低到可以实时…",
+      "bullets": [
+        "信源：IT之家 · AI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "IT之家 · AI",
+        "国内快讯"
+      ],
+      "sourceName": "IT之家 · AI",
+      "sourceUrl": "https://www.ithome.com/1/050/945.htm",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2027-01-02T09:42:58.258Z"
+    },
     {
       "id": "live-ithome-ai-aHR0cHM6Ly93d3",
       "title": "上汽 MG：因关键零部件涨价，全系车型自 2 月起下定将取消无门槛置换补贴政策",
@@ -591,6 +851,32 @@
       "isLive": true,
       "visualTheme": "emerald",
       "firstSeenAt": "2027-01-02T01:44:46.298Z"
+    },
+    {
+      "id": "live-qbitai-rss-aHR0cHM6Ly93d3",
+      "title": "爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力",
+      "subtitle": "量子位 QbitAI 实时快讯",
+      "company": "国内快讯",
+      "region": "china",
+      "category": "model",
+      "date": "2027-01-01",
+      "summary": "全模态大模型企业爱思科技（Agnes AI）正式发布 Agnes 3.1 系列大模型",
+      "bullets": [
+        "信源：量子位 QbitAI（实时抓取）",
+        "归类：国内 · 国内快讯",
+        "点击下方「阅读原文」前往官方页面查看完整细节。"
+      ],
+      "tags": [
+        "实时抓取",
+        "量子位 QbitAI",
+        "国内快讯"
+      ],
+      "sourceName": "量子位 QbitAI",
+      "sourceUrl": "https://www.qbitai.com/2027/01/520632.html",
+      "featured": false,
+      "isLive": true,
+      "visualTheme": "amber",
+      "firstSeenAt": "2027-01-02T09:42:58.258Z"
     },
     {
       "id": "live-verge-ai-aHR0cHM6Ly93d3",
